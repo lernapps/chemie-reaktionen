@@ -132,18 +132,18 @@ blocks:
                 - { de: blaues Kupfer­sulfat, en: blue copper sulfate }
                 - de: |-
                     weißes Kupfer­sulfat\
-                    Wasser
+                    + Wasser
                   en: |-
                     white copper sulfate\
-                    water
+                    + water
               - - { de: Farbe, en: Colour }
                 - { de: blau, en: blue }
                 - de: |-
                     weiß\
-                    farblos
+                    + farblos
                   en: |-
                     white\
-                    colourless
+                    + colourless
           - type: text
             text:
               de: "**Wortgleichung:** blaues Kupfersulfat ⇌ weißes Kupfersulfat + Wasser\n\nErhitzen treibt die Hinreaktion an. Gibst du Wasser zu, läuft die Rückreaktion. Deshalb zeigt weißes Kupfersulfat Wasser an."
@@ -162,18 +162,14 @@ blocks:
                 - { de: Wasser, en: water }
                 - de: |-
                     Wasser­stoff\
-                    Sauerstoff
+                    + Sauerstoff
                   en: |-
                     hydrogen\
-                    oxygen
+                    + oxygen
               - - { de: Zustand bei 20 °C, en: State at 20 °C }
                 - { de: flüssig, en: liquid }
-                - de: |-
-                    Gas\
-                    Gas
-                  en: |-
-                    gas\
-                    gas
+                - de: beide Gas
+                  en: both gas
           - type: text
             text:
               de: "**Wortgleichung:** Wasser ⇌ Wasserstoff + Sauerstoff\n\nDas Zerlegen mit Strom ist eine [Analyse](/verbinden-zerlegen/synthese-analyse/). Zurück geht es, wenn man das Gasgemisch zündet: Es knallt, und Wasser entsteht. Dieses Gemisch heißt Knallgas. Es ist explosiv, deshalb zeigt das nur eine Lehrkraft."
@@ -182,6 +178,103 @@ blocks:
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
+      - type: matching
+        id: richtung-bedingung
+        hint:
+          de: "Was hat die Lehrkraft oder das Beispiel jeweils getan, damit sich etwas änderte?"
+          en: "What was done in each case to make something change?"
+        text:
+          de: Was lässt jede Richtung ablaufen?
+          en: What makes each direction run?
+        pairs:
+          - left: { de: "blaues → weißes Kupfersulfat + Wasser", en: "blue → white copper sulfate + water" }
+            right: { de: erhitzen, en: heating }
+          - left: { de: "weißes Kupfersulfat + Wasser → blaues", en: "white copper sulfate + water → blue" }
+            right: { de: Wasser zugeben, en: adding water }
+          - left: { de: "Wasser → Wasserstoff + Sauerstoff", en: "water → hydrogen + oxygen" }
+            right: { de: elektrischer Strom, en: electric current }
+          - left: { de: "Wasserstoff + Sauerstoff → Wasser", en: "hydrogen + oxygen → water" }
+            right: { de: zünden, en: igniting }
+        explanation:
+          de: Hin- und Rückreaktion brauchen oft verschiedene Bedingungen.
+          en: Forward and reverse reaction often need different conditions.
+      - type: true-false
+        id: wasser-weg
+        hint:
+          de: "Was hat sich oben am kühlen Glas gesammelt?"
+          en: "What collected on the cool glass at the top?"
+        text:
+          de: Beim Erhitzen verschwindet das Wasser aus dem blauen Kupfersulfat. Danach ist es nicht mehr da.
+          en: On heating, the water disappears from blue copper sulfate. After that it is gone.
+        answer: false
+        explanation:
+          de: Das Wasser geht als Dampf weg und setzt sich oben am kühlen Glas als Tropfen ab. Kein Stoff verschwindet.
+          en: The water leaves as vapour and settles as drops on the cool glass at the top. No substance disappears.
+      - type: multiple-choice
+        id: umkehren-oder-zustand
+        text:
+          de: Bei welchen Beispielen wird eine chemische Reaktion umgekehrt?
+          en: In which examples is a chemical reaction reversed?
+        options:
+          - text: { de: Eis schmilzt und gefriert wieder., en: Ice melts and freezes again. }
+            correct: false
+            info:
+              {
+                de: "Es bleibt Wasser. Das ist eine Zustandsänderung, keine Reaktion.",
+                en: "It stays water. This is a change of state, not a reaction.",
+              }
+          - text:
+              {
+                de: Aus den Gasen der Zerlegung wird wieder Wasser.,
+                en: The gases from splitting water become water again.,
+              }
+            correct: true
+            info:
+              {
+                de: "Aus zwei Gasen entsteht ein Stoff mit anderem Steckbrief, und zwar der vom Anfang.",
+                en: "Two gases form a substance with a different profile, the one from the start.",
+              }
+          - text:
+              {
+                de: Weißes Kupfersulfat wird mit Wasser wieder blau.,
+                en: White copper sulfate turns blue again with water.,
+              }
+            correct: true
+            info:
+              {
+                de: "Es entsteht wieder der blaue Stoff vom Anfang.",
+                en: "The blue substance from the start is formed again.",
+              }
+          - text:
+              {
+                de: "Kochsalz (Natriumchlorid) wird gelöst und durch Eindampfen zurückgewonnen.",
+                en: "Table salt (sodium chloride) is dissolved and recovered by evaporating.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Kochsalz war die ganze Zeit Kochsalz, nur verteilt. Es gab keine Reaktion.",
+                en: "The salt was salt all along, only spread out. There was no reaction.",
+              }
+        explanation:
+          de: Umkehren heißt, aus Produkten wieder die Ausgangsstoffe zu machen. Zurück nach einer Zustandsänderung zählt nicht.
+          en: Reversing means turning products back into starting substances. Going back after a change of state does not count.
+      - type: ordering
+        id: nachweis-reihenfolge
+        hint:
+          de: "Womit vergleichst du am Ende die Farbe?"
+          en: "What do you compare the colour with at the end?"
+        text:
+          de: Du willst zeigen, dass die Reaktion mit blauem Kupfersulfat umkehrbar ist. Verschiebe die Schritte in die richtige Reihenfolge.
+          en: You want to show that the reaction of blue copper sulfate is reversible. Move the steps into the right order.
+        items:
+          - { de: Farbe notieren, en: Note colour }
+          - { de: Stoff erhitzen, en: Heat it }
+          - { de: Wasser zugeben, en: Add water }
+          - { de: Farbe prüfen, en: Check colour }
+        explanation:
+          de: Ohne Notiz vom Anfang kannst du nicht prüfen, ob der Ausgangsstoff zurück ist.
+          en: Without a note from the start you cannot check whether the starting substance is back.
       - type: single-choice
         id: dose-blau
         text:
@@ -226,94 +319,6 @@ blocks:
         links:
           - title: { de: Kupfersulfat (Wikipedia), en: "Copper sulfate (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Kupfersulfat
-      - type: true-false
-        id: wasser-weg
-        text:
-          de: Beim Erhitzen verschwindet das Wasser aus dem blauen Kupfersulfat. Danach ist es nicht mehr da.
-          en: On heating, the water disappears from blue copper sulfate. After that it is gone.
-        answer: false
-        explanation:
-          de: Das Wasser geht als Dampf weg und setzt sich oben am kühlen Glas als Tropfen ab. Kein Stoff verschwindet.
-          en: The water leaves as vapour and settles as drops on the cool glass at the top. No substance disappears.
-      - type: matching
-        id: richtung-bedingung
-        text:
-          de: Was lässt jede Richtung ablaufen?
-          en: What makes each direction run?
-        pairs:
-          - left: { de: "blaues → weißes Kupfersulfat + Wasser", en: "blue → white copper sulfate + water" }
-            right: { de: erhitzen, en: heating }
-          - left: { de: "weißes Kupfersulfat + Wasser → blaues", en: "white copper sulfate + water → blue" }
-            right: { de: Wasser zugeben, en: adding water }
-          - left: { de: "Wasser → Wasserstoff + Sauerstoff", en: "water → hydrogen + oxygen" }
-            right: { de: elektrischer Strom, en: electric current }
-          - left: { de: "Wasserstoff + Sauerstoff → Wasser", en: "hydrogen + oxygen → water" }
-            right: { de: zünden, en: igniting }
-        explanation:
-          de: Hin- und Rückreaktion brauchen oft verschiedene Bedingungen.
-          en: Forward and reverse reaction often need different conditions.
-      - type: multiple-choice
-        id: umkehren-oder-zustand
-        text:
-          de: Bei welchen Beispielen wird eine chemische Reaktion umgekehrt?
-          en: In which examples is a chemical reaction reversed?
-        options:
-          - text: { de: Eis schmilzt und gefriert wieder., en: Ice melts and freezes again. }
-            correct: false
-            info:
-              {
-                de: "Es bleibt Wasser. Das ist eine Zustandsänderung, keine Reaktion.",
-                en: "It stays water. This is a change of state, not a reaction.",
-              }
-          - text:
-              {
-                de: Aus den Gasen der Zerlegung wird wieder Wasser.,
-                en: The gases from splitting water become water again.,
-              }
-            correct: true
-            info:
-              {
-                de: "Aus zwei Gasen entsteht ein Stoff mit anderem Steckbrief, und zwar der vom Anfang.",
-                en: "Two gases form a substance with a different profile, the one from the start.",
-              }
-          - text:
-              {
-                de: Weißes Kupfersulfat wird mit Wasser wieder blau.,
-                en: White copper sulfate turns blue again with water.,
-              }
-            correct: true
-            info:
-              {
-                de: "Es entsteht wieder der blaue Stoff vom Anfang.",
-                en: "The blue substance from the start is formed again.",
-              }
-          - text:
-              {
-                de: Salz wird gelöst und durch Eindampfen zurückgewonnen.,
-                en: Salt is dissolved and recovered by evaporating.,
-              }
-            correct: false
-            info:
-              {
-                de: "Das Salz war die ganze Zeit Salz, nur verteilt. Es gab keine Reaktion.",
-                en: "The salt was salt all along, only spread out. There was no reaction.",
-              }
-        explanation:
-          de: Umkehren heißt, aus Produkten wieder die Ausgangsstoffe zu machen. Zurück nach einer Zustandsänderung zählt nicht.
-          en: Reversing means turning products back into starting substances. Going back after a change of state does not count.
-      - type: ordering
-        id: nachweis-reihenfolge
-        text:
-          de: Du willst zeigen, dass die Reaktion umkehrbar ist. Ordne deine Schritte.
-          en: You want to show that the reaction is reversible. Order your steps.
-        items:
-          - { de: Blaue Farbe notieren, en: Note the blue colour }
-          - { de: Kristalle erhitzen, en: Heat the crystals }
-          - { de: Wasser zugeben, en: Add water }
-          - { de: Farbe prüfen, en: Check the colour }
-        explanation:
-          de: Ohne Notiz vom Anfang kannst du nicht prüfen, ob der Ausgangsstoff zurück ist.
-          en: Without a note from the start you cannot check whether the starting substance is back.
       - type: text
         text:
           de: "Dein Eintrag steht: Reaktionen können rückwärts laufen. Als Nächstes schaust du, [was Reaktionen schneller macht](/umkehren-beschleunigen/reaktionsgeschwindigkeit/)."

@@ -74,13 +74,13 @@ blocks:
       - type: text
         text:
           de: |
-            Die Wärme muss den Stoff heiß genug machen. Das geht auf zwei Wegen: Wird alles bis zur **Zündtemperatur** erhitzt, fängt es von selbst an. Oder ein Funke bringt mit seiner **Zündenergie** nur eine kleine Stelle zum Brennen. Die Flamme hält sich dann selbst. Manche Bilder schreiben deshalb „Zündenergie“ an die dritte Seite.
+            Ein Brand beginnt auf zwei Wegen. Entweder wird der Stoff so heiß, dass er ohne Flamme und Funke anfängt (**Zündtemperatur**). Oder ein Funke oder eine Flamme liefert an einer Stelle Energie ([**Zündenergie**](https://de.wikipedia.org/wiki/Z%C3%BCndenergie)). Die Flamme hält sich dann selbst. Manche Bilder schreiben deshalb „Zündenergie“ an die dritte Seite.
           en: |
-            The heat must make the substance hot enough. There are two ways: if all of it is heated to the **ignition temperature**, it starts by itself. Or a spark, with its **ignition energy**, sets only a small spot alight. The flame then keeps itself going. That is why some pictures write “ignition energy” on the third side.
+            A fire starts in two ways. Either the substance gets so hot that it starts without a flame or spark (**ignition temperature**). Or a spark or flame delivers energy at one spot ([**ignition energy**](https://de.wikipedia.org/wiki/Z%C3%BCndenergie)). The flame then keeps itself going. That is why some pictures write “ignition energy” on the third side.
       - type: text
         text:
-          de: "**Löschen** heißt: eine Seite wegnehmen. Deckel drauf nimmt den Sauerstoff, Wasser auf brennendes Holz kühlt, und ein zugedrehter Gashahn nimmt den Brennstoff."
-          en: "**Putting out** means taking one side away. A lid takes away the oxygen, water on burning wood cools it, and a closed gas tap takes away the fuel."
+          de: "**Löschen** heißt: eine Seite wegnehmen. Deckel drauf nimmt den Sauerstoff, Wasser auf brennendes Holz kühlt, und ein zugedrehter Gashahn nimmt den Brennstoff. Bei einem Feuer holst du immer sofort Erwachsene."
+          en: "**Putting out** means taking one side away. A lid takes away the oxygen, water on burning wood cools it, and a closed gas tap takes away the fuel. With any fire, get an adult at once."
   - type: section
     id: beispiel
     title:
@@ -94,15 +94,15 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Stahlwolle ist Eisen in feinen Fäden. Beim Verbrennen entsteht daraus Eisenoxid. Die Lehrkraft wiegt zweimal: im offenen und im fest verschlossenen Kolben. Achte auf die Waage (Beispielwerte). Ein geschlossenes Gefäß darfst du niemals selbst erhitzen, weil darin Druck entsteht."
-              en: "Steel wool is iron in fine threads. Burning turns it into iron oxide. The teacher weighs twice: in an open flask and in a tightly closed one. Watch the balance (example values). Never heat a closed vessel yourself, because pressure builds up inside."
+              de: "Stahlwolle ist Eisen in feinen Fäden. Beim Verbrennen entsteht daraus Eisenoxid. Die Lehrkraft wiegt sie im offenen Kolben. Achte auf die Waage (Beispielwerte). Mach das nicht selbst."
+              en: "Steel wool is iron in fine threads. Burning turns it into iron oxide. The teacher weighs it in an open flask. Watch the balance (example values). Do not do this yourself."
           - type: vue-component
             component: VersuchAnzeige
             props:
               gefaess: erlenmeyerkolben
               geraete: [waage]
               sicherheit: [schutzbrille]
-              texte: &waage
+              texte:
                 bild:
                   de: Ein Kolben mit Stahlwolle auf einer Waage. Was man sieht, steht im Satz darunter.
                   en: A flask with steel wool on a balance. The sentence below says what you see.
@@ -115,16 +115,19 @@ blocks:
                 waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
                 dezimal: { de: ",", en: "." }
                 offen: { de: Der Kolben ist offen, en: The flask is open }
-                stopfen: { de: Ein Stopfen verschließt den Kolben, en: A stopper closes the flask }
               schritte:
                 - satz:
                     {
-                      de: "Offen: Graue Stahlwolle liegt im Kolben. Die Waage zeigt 120,0 g.",
-                      en: "Open: grey steel wool lies in the flask. The balance shows 120.0 g.",
+                      de: "Graue Stahlwolle liegt im offenen Kolben. Die Waage zeigt 120,0 g.",
+                      en: "Grey steel wool lies in the open flask. The balance shows 120.0 g.",
                     }
                   inhalt: { feststoff: grau }
                   stand: { waage: 120 }
-                - satz: { de: Die Stahlwolle glüht., en: The steel wool glows. }
+                - satz:
+                    {
+                      de: Die Lehrkraft hat die Stahlwolle angezündet. Sie glüht.,
+                      en: The teacher has lit the steel wool. It glows.,
+                    }
                   inhalt: { feststoff: grau, glut: true }
                   stand: { waage: 120.2 }
                 - satz:
@@ -137,46 +140,14 @@ blocks:
             nojs:
               de: "Bild: Stahlwolle im offenen Kolben auf der Waage. Sie glüht und wird schwarz. Die Waage zeigt erst 120,0 g, dann 120,4 g."
               en: "Picture: steel wool in an open flask on the balance. It glows and turns black. The balance shows 120.0 g, then 120.4 g."
-          - type: vue-component
-            component: VersuchAnzeige
-            props:
-              gefaess: erlenmeyerkolben
-              geraete: [waage]
-              sicherheit: [schutzbrille]
-              texte: *waage
-              schritte:
-                - satz:
-                    {
-                      de: "Geschlossen: Ein Stopfen verschließt den Kolben. Die Waage zeigt 135,0 g.",
-                      en: "Closed: a stopper closes the flask. The balance shows 135.0 g.",
-                    }
-                  inhalt: { feststoff: grau }
-                  stand: { waage: 135, stopfen: true }
-                - satz:
-                    {
-                      de: Die Stahlwolle glüht. Der Stopfen bleibt im Kolben.,
-                      en: The steel wool glows. The stopper stays in the flask.,
-                    }
-                  inhalt: { feststoff: grau, glut: true }
-                  stand: { waage: 135, stopfen: true }
-                - satz:
-                    {
-                      de: "Sie glüht nicht mehr und ist schwarz. Die Waage zeigt 135,0 g.",
-                      en: "It no longer glows and is black. The balance shows 135.0 g.",
-                    }
-                  inhalt: { feststoff: schwarz }
-                  stand: { waage: 135, stopfen: true }
-            nojs:
-              de: "Bild: Stahlwolle im Kolben mit Stopfen auf der Waage. Sie glüht und wird schwarz. Die Waage zeigt vorher und nachher 135,0 g."
-              en: "Picture: steel wool in a flask with a stopper on the balance. It glows and turns black. The balance shows 135.0 g before and after."
           - type: text
             text:
               de: |
-                Offen wird die Stahlwolle schwerer, weil Sauerstoff aus der Luft dazukommt. Geschlossen bleibt alles gleich, weil der Sauerstoff schon im Kolben war: [Massenerhaltung](/reaktionen/massenerhaltung/).
+                Die Stahlwolle wird schwerer, weil Sauerstoff aus der Luft dazukommt. Rechnet man diesen Sauerstoff mit, bleibt die Gesamtmasse gleich. Das zeigt ein Versuch im verschlossenen Gefäß, ohne Erhitzen: [Massenerhaltung](/reaktionen/massenerhaltung/).
 
                 **Wortgleichung:** Eisen + Sauerstoff → Eisenoxid
               en: |
-                Open, the steel wool gets heavier because oxygen from the air is added. Closed, everything stays the same because the oxygen was already in the flask: [conservation of mass](/reaktionen/massenerhaltung/).
+                The steel wool gets heavier because oxygen from the air is added. If you count this oxygen, the total mass stays the same. An experiment in a closed vessel shows this, without heating: [conservation of mass](/reaktionen/massenerhaltung/).
 
                 **Word equation:** iron + oxygen → iron oxide
       - type: note
@@ -204,26 +175,60 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: true-false
+        id: glut-verbrennung
+        hint:
+          de: "Lies die Erklärung des Begriffs: Womit reagiert der Stoff bei einer Verbrennung?"
+          en: "Think of the definition: what does the substance react with in a combustion?"
+        text:
+          de: "Glühende Stahlwolle zeigt keine Flamme. Deshalb ist das keine Verbrennung."
+          en: "Glowing steel wool shows no flame. So this is not a combustion."
+        answer: false
+        explanation:
+          de: Entscheidend ist die Reaktion mit Sauerstoff, bei der neue Stoffe entstehen. Eine Flamme ist nicht nötig, auch Glut zählt.
+          en: What counts is the reaction with oxygen that forms new substances. A flame is not needed, a glow counts too.
       - type: matching
         id: loeschen-seite
+        hint:
+          de: "Frage bei jeder Handlung: Fehlt danach Luft, Brennbares oder Wärme?"
+          en: "Ask for each action: is air, fuel or heat missing afterwards?"
         text:
           de: "Welche Seite des Dreiecks nimmst du weg?"
           en: "Which side of the triangle do you take away?"
         pairs:
           - left: { de: Sand auf brennende Holzreste schütten, en: Pouring sand on burning wood scraps }
             right: { de: Sauerstoff, en: oxygen }
-          - left: { de: Die Gasflasche zudrehen, en: Closing the gas cylinder }
+          - left: { de: Den Gashahn zudrehen, en: Closing the gas tap }
             right: { de: Brennstoff, en: fuel }
           - left: { de: Brennendes Holz mit Wasser übergießen, en: Pouring water over burning wood }
             right: { de: Wärme, en: heat }
         explanation:
-          de: Sand deckt zu und hält Luft fern. Das Ventil stoppt den Nachschub. Wasser kühlt unter die nötige Temperatur.
-          en: Sand covers and keeps air away. The valve stops the supply. Water cools below the temperature that is needed.
+          de: Sand deckt zu und hält Luft fern. Der Hahn stoppt den Nachschub. Wasser kühlt unter die nötige Temperatur.
+          en: Sand covers and keeps air away. The tap stops the supply. Water cools below the temperature that is needed.
         links:
           - title:
               de: Verbrennungsdreieck (Wikipedia)
               en: Fire triangle (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Verbrennungsdreieck
+      - type: number
+        id: sauerstoff-aufgenommen
+        hint:
+          de: "Vergleiche die Masse vorher und nachher. Was kam dazu?"
+          en: "Compare the mass before and after. What was added?"
+        text:
+          de: "Eine Schale mit Stahlwolle wiegt vor dem Verbrennen 50,0 g, nachher 50,6 g. Nichts fällt heraus. Wie viel Gramm Sauerstoff kamen dazu?"
+          en: "A dish with steel wool weighs 50.0 g before burning and 50.6 g after. Nothing falls out. How many grams of oxygen were added?"
+        answer: 0.6
+        tolerance: 0
+        unit: { de: g, en: g }
+        mistakes:
+          - answer: 50.6
+            message:
+              de: Das ist die Masse am Ende. Gefragt ist, was dazugekommen ist.
+              en: That is the mass at the end. The question is what was added.
+        explanation:
+          de: Der Unterschied zwischen nachher und vorher ist der Sauerstoff, 50,6 g − 50,0 g = 0,6 g.
+          en: The difference between after and before is the oxygen, 50.6 g − 50.0 g = 0.6 g.
       - type: single-choice
         id: zuendung-ohne-funke
         text:
@@ -259,31 +264,6 @@ blocks:
               de: Zündtemperatur (Wikipedia)
               en: Autoignition temperature (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Z%C3%BCndtemperatur
-      - type: number
-        id: sauerstoff-aufgenommen
-        text:
-          de: "Eine Schale mit Stahlwolle wiegt vor dem Verbrennen 50,0 g, nachher 50,6 g. Nichts fällt heraus. Wie viel Gramm Sauerstoff kamen dazu?"
-          en: "A dish with steel wool weighs 50.0 g before burning and 50.6 g after. Nothing falls out. How many grams of oxygen were added?"
-        answer: 0.6
-        tolerance: 0
-        unit: { de: g, en: g }
-        mistakes:
-          - answer: 50.6
-            message:
-              de: Das ist die Masse am Ende. Gefragt ist, was dazugekommen ist.
-              en: That is the mass at the end. The question is what was added.
-        explanation:
-          de: Der Unterschied zwischen nachher und vorher ist der Sauerstoff, 50,6 g − 50,0 g = 0,6 g.
-          en: The difference between after and before is the oxygen, 50.6 g − 50.0 g = 0.6 g.
-      - type: true-false
-        id: geschlossen-schwerer
-        text:
-          de: "Im fest verschlossenen Kolben nimmt die Stahlwolle Sauerstoff auf. Deshalb zeigt die Waage nachher mehr an."
-          en: "In the tightly closed flask the steel wool takes up oxygen. So the balance shows more afterwards."
-        answer: false
-        explanation:
-          de: Der Sauerstoff war schon im Kolben und wurde vorher mitgewogen. Von außen kommt nichts dazu.
-          en: The oxygen was already in the flask and was weighed before. Nothing is added from outside.
       - type: multiple-choice
         id: kerze-glas
         text:
@@ -314,6 +294,43 @@ blocks:
         explanation:
           de: Das Glas nimmt die Seite Sauerstoff weg.
           en: The glass takes away the oxygen side.
+      - type: single-choice
+        id: schneise
+        text:
+          de: Bei einem Waldbrand fällt die Feuerwehr vor dem Feuer alle Bäume in einem breiten Streifen und räumt sie weg. Warum kommt das Feuer dort meist nicht weiter?
+          en: In a forest fire the fire brigade fells all trees in a wide strip ahead of the fire and clears them away. Why does the fire usually not get across?
+        options:
+          - text:
+              de: Im Streifen fehlt der Brennstoff. Damit fehlt eine Seite des Dreiecks.
+              en: The strip has no fuel. So one side of the triangle is missing.
+            correct: true
+            info:
+              de: Ohne Holz und Laub kann das Feuer dort nicht weiterbrennen.
+              en: Without wood and leaves the fire cannot keep burning there.
+          - text:
+              de: Im Streifen ohne Bäume gibt es keinen Sauerstoff mehr.
+              en: There is no oxygen left in the strip without trees.
+            correct: false
+            info:
+              de: Auf freier Fläche ist überall Luft. Überlege, was weggeräumt wurde.
+              en: There is air everywhere in open space. Think about what was cleared away.
+          - text:
+              de: Die gefällten Bäume senken die Zündtemperatur von Holz.
+              en: The felled trees lower the ignition temperature of wood.
+            correct: false
+            info:
+              de: Das Fällen ändert nicht, ab welcher Temperatur Holz zu brennen beginnt.
+              en: Felling does not change the temperature from which wood starts to burn.
+          - text:
+              de: Der Streifen kühlt das Feuer so wie Löschwasser.
+              en: The strip cools the fire like water does.
+            correct: false
+            info:
+              de: Freie Fläche entzieht dem Feuer keine Wärme wie Wasser. Frage, was dort fehlt.
+              en: Open ground does not take heat away like water. Ask what is missing there.
+        explanation:
+          de: Die Schneise nimmt den Brennstoff weg. Funken können trotzdem hinüberfliegen, deshalb bleibt die Feuerwehr wachsam.
+          en: The firebreak takes away the fuel. Sparks can still fly across, so the fire brigade stays alert.
       - type: text
         text:
           de: "Ob sich eine Reaktion auch zurückdrehen lässt, siehst du im Kapitel [Reaktionen umkehren](/umkehren-beschleunigen/umkehrbarkeit/)."

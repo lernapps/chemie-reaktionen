@@ -6,6 +6,8 @@ description:
   de: Jedes Element hat ein Symbol, jede Verbindung eine Formel. So liest du sie, bevor du Reaktionsgleichungen aufstellst.
   en: Every element has a symbol, every compound a formula. This is how you read them before you write reaction equations.
 recap: chemie/formeln-von-verbindungen
+recapTitles:
+  chemie/formeln-von-verbindungen: { de: "Formeln von Verbindungen", en: "Chemical formulas of compounds" }
 blocks:
   - type: text
     text:
@@ -46,15 +48,15 @@ blocks:
             The formula of water is $\ce{H2O}$: one molecule has 2 hydrogen atoms (H) and 1 oxygen atom (O). If there is no index, it is 1 atom.
       - type: table
         caption:
-          de: Einige Formeln und ihre Atome
-          en: Some formulas and their atoms
+          de: "Formel · Einige Formeln und ihre Atome"
+          en: "Formula · Some formulas and their atoms"
         header:
           - de: Stoff
             en: Substance
           - de: Formel
             en: Formula
-          - de: Atome in einem Teilchen
-            en: Atoms in one particle
+          - de: Atome
+            en: Atoms
         rowHeaders: true
         rows:
           - - de: Wasser
@@ -101,6 +103,32 @@ blocks:
           - type: text
             text:
               de: |
-                Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methanmolekül hat zusammen 5 Atome.
+                Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methan-Molekül hat zusammen 5 Atome.
               en: |
                 Methane has the formula $\ce{CH4}$. C stands for carbon, H for hydrogen. The 4 says: for 1 carbon atom there are 4 hydrogen atoms. A methane molecule has 5 atoms in total.
+      - type: self-test
+        question:
+          de: "Wie viele Atome hat ein Teilchen NH₃ zusammen?"
+          en: "How many atoms does one particle of NH₃ have in total?"
+        options:
+          - text:
+              de: "4"
+              en: "4"
+            correct: true
+            info:
+              de: "1 N und 3 H."
+              en: "1 N and 3 H."
+          - text:
+              de: "3"
+              en: "3"
+            correct: false
+            info:
+              de: "Zähle auch das Atom ohne Index."
+              en: "Count the atom without an index too."
+          - text:
+              de: "2"
+              en: "2"
+            correct: false
+            info:
+              de: "Der Index 3 zählt die H-Atome."
+              en: "The index 3 counts the H atoms."

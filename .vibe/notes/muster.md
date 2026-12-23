@@ -25,7 +25,8 @@ Glossar: hier stehen „Chemische Reaktion“, „Ausgangsstoff“, „Produkt�
 ## Quellen und Ungeprüftes
 
 - Schutzbrille, Abzug: RiSU (KMK, Stand 2023), allgemeine Regeln, nicht speziell zu diesem Versuch.
-- **Unbelegt:** Zeichen ghs07 „Schwefel reizt die Haut“ (Wert aus `konzepte/daten/stoffe.yaml`).
+- ghs07 „Schwefel reizt die Haut“: Sicherheitsdatenblatt Carl Roth, Schwefel, Art. 4669, 09.02.2017 (Skin Irrit. 2,
+  H315), Kopie TH Köln, ganz gelesen. Der erste Eintrag stammte aus einer GESTIS-Abfrage mit fremdem Token und wurde neu belegt.
 - **Unbelegt:** „Das Kupfer glüht auf“.
 - Farbe und Form: Wikipedia Kupfer, Kupfer(I)- und Kupfer(II)-sulfid; Silberlöffel: Wikipedia Silbersulfid
   (Eigelb als Auslöser ist nicht belegt).

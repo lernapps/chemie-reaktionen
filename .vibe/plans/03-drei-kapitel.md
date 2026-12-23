@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 3
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 7, explainer-readable-without-js: 1, pages-reachable: 1 }
+failedChecks: { accessible: 1, checks-pass: 8, explainer-readable-without-js: 1, pages-reachable: 1 }
 ---
 
 # Increment: drei-kapitel
@@ -45,7 +45,9 @@ Verbrennung unterscheiden, Umkehrbarkeit und Einfluss der Temperatur erklären.
 - Rule, experiments: chapter 3 extends C-01 (collisions, temperature `regler`, stopwatch); a table of values is not
   enough. Session #420 extends C-01 with `atom`/`ion` at the same time: keep our change separate and small, in its own
   commit, and report it to the orchestrator.
-- Rule, mass: steel wool is weighed open and closed, as an experiment. Equal mass is shown with a rigid closed vessel:
+- Changed after the subject check (deviates from #419): steel wool is weighed open only; no stoppered vessel is heated
+  (no open source backs it). Equal mass is shown without heating (precipitation).
+- Rule, mass (superseded for the heated case): steel wool is weighed open and closed, as an experiment. Equal mass is shown with a rigid closed vessel:
   an inflated balloon displaces more air, so the balance shows slightly less. The balloon is for making gas visible.
 - Rule, checks: the sample page is checked by a fresh agent as a learner. Before the PR two new agents: one as a child
   of the target level (de and en), one for chemistry, safety and image rights.
@@ -242,10 +244,10 @@ Reaktion, Reaktionsgeschwindigkeit.
 - [x] Component, before slice temperatur-und-reaktionsgeschwindigkeit: extend C-01 (collisions, temperature regler, stopwatch; sketch .vibe/sketches/c-01-stoesse.md), small, with tests, own commit; report it (#420 extends C-01 too). Sub-agent chapter 3
 - [x] Experiment, with slice verbrennung: weigh steel wool open and closed (C-02); equal mass with a rigid closed vessel (add a stopper to C-02, own commit, report it), balloon only to show gas. Sub-agent chapter 2
 <!-- tasks: slices (10 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).

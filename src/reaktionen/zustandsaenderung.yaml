@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Dein Laborbuch bekommt zwei neue Einträge: In beiden Versuchen scheint etwas zu verschwinden oder sich zu verwandeln. Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs."
-          en: "Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax."
+          de: "Dein Laborbuch bekommt zwei neue Einträge: In beiden Versuchen scheint etwas zu verschwinden oder sich zu verwandeln. Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen."
+          en: "Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire."
       - type: self-test
         question:
           de: "Rate zuerst: Was liegt im Glas, wenn das Wachs wieder kalt ist?"
@@ -41,8 +41,7 @@ blocks:
         component: VersuchAnzeige
         props:
           gefaess: becherglas
-          geraete:
-            - brenner
+          geraete: []
           sicherheit:
             - schutzbrille
           texte:
@@ -65,38 +64,29 @@ blocks:
               schutzbrille:
                 de: Schutzbrille tragen
                 en: Wear safety goggles
-            brennerAn:
-              de: Brenner an
-              en: Burner on
-            brennerAus:
-              de: Brenner aus
-              en: Burner off
           schritte:
             - satz:
                 de: Im Becherglas liegt festes, weißes Kerzenwachs.
                 en: Solid white candle wax lies in the beaker.
               inhalt:
                 feststoff: weiss
-              stand:
-                brenner: false
+              stand: {}
             - satz:
-                de: Der Brenner ist an. Das Wachs wird flüssig und klar.
-                en: The burner is on. The wax becomes liquid and clear.
+                de: Das Glas steht nun in heißem Wasser (Wasserbad, nicht gezeichnet). Das Wachs wird flüssig und klar.
+                en: The beaker now stands in hot water (water bath, not drawn). The wax becomes liquid and clear.
               inhalt:
                 fluessig: 0.3
                 farbe: farblos
-              stand:
-                brenner: true
+              stand: {}
             - satz:
-                de: Der Brenner ist aus. Nach einer Weile ist das Wachs wieder fest und weiß.
-                en: The burner is off. After a while the wax is solid and white again.
+                de: Das Glas steht wieder auf dem Tisch. Nach einer Weile ist das Wachs wieder fest und weiß.
+                en: The beaker is back on the table. After a while the wax is solid and white again.
               inhalt:
                 feststoff: weiss
-              stand:
-                brenner: false
+              stand: {}
         nojs:
-          de: "Bild: Weißes, festes Kerzenwachs in einem Becherglas über einem Brenner. Beim Erwärmen wird es flüssig und klar. Ohne Brenner wird es nach einer Weile wieder fest und weiß."
-          en: "Picture: solid white candle wax in a beaker above a burner. Warmed, it becomes liquid and clear. Without the burner it is solid and white again after a while."
+          de: "Bild: Weißes, festes Kerzenwachs in einem Becherglas. Im heißen Wasserbad wird es flüssig und klar. Wieder auf dem Tisch wird es nach einer Weile fest und weiß."
+          en: "Picture: solid white candle wax in a beaker. In a hot water bath it becomes liquid and clear. Back on the table it is solid and white again after a while."
       - type: text
         text:
           de: Jetzt kommt eine Brausetablette in Wasser.
@@ -235,30 +225,26 @@ blocks:
                   en: Name
                 - de: |-
                     Wachs\
-                    Sauer­stoff
+                    + Sauer­stoff
                   en: |-
                     wax\
-                    oxygen
+                    + oxygen
                 - de: |-
                     Kohlen­stoff­di­oxid\
-                    Wasser
+                    + Wasser
                   en: |-
                     carbon di­oxide\
-                    water
+                    + water
               - - de: Zustand
                   en: State
                 - de: |-
                     fest\
-                    Gas
+                    + Gas
                   en: |-
                     solid\
-                    gas
-                - de: |-
-                    Gas\
-                    Gas
-                  en: |-
-                    gas\
-                    gas
+                    + gas
+                - de: beide Gas
+                  en: both gas
           - type: text
             text:
               de: "Unter der Flamme schmilzt das Wachs nur: Es bleibt Wachs. In der Flamme verdampft es und verbrennt mit Sauerstoff aus der Luft. Dabei entstehen neue Stoffe. An derselben Kerze laufen also eine Zustandsänderung und eine Reaktion ab."
@@ -270,7 +256,7 @@ blocks:
       en: Practice
     blocks:
       - type: multiple-choice
-        id: vorgang-art
+        id: vorgang-neuer-stoff
         text:
           de: Bei welchen Vorgängen entsteht ein neuer Stoff?
           en: In which processes is a new substance formed?
@@ -312,7 +298,7 @@ blocks:
               en: Chemical reaction (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: single-choice
-        id: kerzenwachs
+        id: wachs-beweis
         text:
           de: Kerzenwachs wird in einem Topf warm und flüssig. Womit beweist du am besten, dass es eine Zustandsänderung war?
           en: Candle wax becomes warm and liquid in a pot. What proves best that it was a change of state?
@@ -348,6 +334,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Aggregatzustand
       - type: true-false
         id: zucker-braun
+        hint:
+          de: "Betrachte den ganzen Vorgang: Wie sehen Farbe und Geruch am Ende aus?"
+          en: "Look at the whole process: what are colour and smell like at the end?"
         text:
           de: Zucker wird in der Pfanne erst flüssig, dann braun und riecht nach Karamell. Weil er zuerst schmilzt, ist alles zusammen nur eine Zustandsänderung.
           en: In a pan sugar first becomes liquid, then brown, and smells of caramel. Because it melts first, all of it is only a change of state.
@@ -362,6 +351,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Karamellisierung
       - type: matching
         id: steckbrief-pruefen
+        hint:
+          de: "Frage zuerst: Ist nachher noch derselbe Stoff da? Dann: Von welchem Zustand in welchen?"
+          en: "First ask: is it still the same substance? Then: from which state to which?"
         text:
           de: Welcher Eintrag ins Laborbuch passt zu welchem Vorgang?
           en: Which lab notebook entry fits which process?
@@ -370,26 +362,29 @@ blocks:
               de: Butter wird in der Sonne weich
               en: Butter turns soft in the sun
             right:
-              de: "Schmelzen: noch Butter"
-              en: "Melting: still butter"
+              de: "Schmelzen, Stoff bleibt"
+              en: "Melting, same substance"
           - left:
               de: Wasser im Gefrierfach
               en: Water in the freezer
             right:
-              de: "Erstarren: noch Wasser"
-              en: "Freezing: still water"
+              de: "Erstarren, Stoff bleibt"
+              en: "Freezing, same substance"
           - left:
               de: Holz wird zu Asche und Gasen
               en: Wood turns into ash and gases
             right:
-              de: Neue Stoffe
-              en: New substances
+              de: Neue Stoffe entstehen
+              en: New substances form
           - left:
               de: Die Pfütze trocknet
               en: A puddle dries
             right:
-              de: "Verdampft: noch Wasser"
-              en: "Vapour: still water"
+              de: "Verdampfen, Stoff bleibt"
+              en: "Evaporating, same substance"
+        distractors:
+          - de: "Kondensieren, Stoff bleibt"
+            en: "Condensing, same substance"
         explanation:
           de: Jeder Eintrag sagt, was der Vergleich der Stoffe zeigt. Ein anderer Zustand allein ist noch kein neuer Stoff.
           en: Each entry says what comparing the substances shows. A different state alone is not a new substance.

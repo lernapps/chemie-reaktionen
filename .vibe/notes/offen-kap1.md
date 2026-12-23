@@ -16,3 +16,5 @@
 - Übungen mit geändertem Inhalt bei gleicher id: `vorgang-art`, `kerzenwachs`, `zucker-braun`, `waage-geschlossen`,
   `stahlwolle-offen` (jetzt Kerze auf der Waage), `masse-magnesium`, `atome-entstehen` (jetzt ohne Atommodell).
 - Kein Lerner-Check der drei Seiten durch einen frischen Agenten.
+
+Nachtrag nach der Fachprüfung: Die Blendung durch brennendes Magnesium ist belegt (RiSU, II-2.4.2).

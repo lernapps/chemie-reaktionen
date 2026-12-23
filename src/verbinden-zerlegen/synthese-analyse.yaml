@@ -129,19 +129,19 @@ blocks:
               - - { de: Name, en: Name }
                 - de: |-
                     Kupfer\
-                    Schwefel
+                    + Schwefel
                   en: |-
                     copper\
-                    sulfur
-                - { de: Kupfersulfid, en: copper sulfide }
+                    + sulfur
+                - { de: Kupfer­sulfid, en: copper sulfide }
               - - { de: Farbe, en: Colour }
                 - de: |-
                     rötlich\
-                    gelb
+                    + gelb
                   en: |-
                     reddish\
-                    yellow
-                - { de: blauschwarz, en: blue-black }
+                    + yellow
+                - { de: blau­schwarz, en: blue-black }
           - type: table
             caption:
               de: "Stoff · Analyse: Silberoxid wird erhitzt"
@@ -156,18 +156,18 @@ blocks:
                 - { de: Silberoxid, en: silver oxide }
                 - de: |-
                     Silber\
-                    Sauerstoff
+                    + Sauerstoff
                   en: |-
                     silver\
-                    oxygen
+                    + oxygen
               - - { de: Farbe, en: Colour }
                 - { de: braun, en: brown }
                 - de: |-
                     grau\
-                    farblos
+                    + farblos
                   en: |-
                     grey\
-                    colourless
+                    + colourless
           - type: text
             text:
               de: |
@@ -184,6 +184,30 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: matching
+        id: tafel-art
+        hint:
+          de: "Prüfe zuerst, ob ein neuer Stoff entsteht. Zähle dann die Stoffe links und rechts."
+          en: "First check whether a new substance is formed. Then count the substances on each side."
+        text:
+          de: Zu welcher Art gehört welche Tafel?
+          en: Which kind does each board belong to?
+        pairs:
+          - left:
+              de: "Links Eisen und Schwefel, rechts Eisensulfid"
+              en: "Left iron and sulfur, right iron sulfide"
+            right: { de: Synthese, en: synthesis }
+          - left:
+              de: "Links ein roter Stoff, rechts ein Metall und ein Gas"
+              en: "Left a red substance, right a metal and a gas"
+            right: { de: Analyse, en: decomposition }
+          - left:
+              de: "Links Eis, rechts Wasser"
+              en: "Left ice, right water"
+            right: { de: keine Reaktion, en: no reaction }
+        explanation:
+          de: Zähle zuerst, ob neue Stoffe entstehen. Eis und Wasser sind derselbe Stoff. Danach zählst du die Stoffe links und rechts.
+          en: First check whether new substances are formed. Ice and water are the same substance. Then count the substances on both sides.
       - type: multiple-choice
         id: welche-analyse
         text:
@@ -205,11 +229,11 @@ blocks:
               de: Aus zwei Stoffen wird einer. Das ist eine Synthese.
               en: Two substances become one. That is a synthesis.
           - text:
-              de: Salzwasser wird eingedampft, und Salz bleibt zurück.
-              en: Salt water is evaporated and salt stays behind.
+              de: Wasser mit Kochsalz (Natriumchlorid) wird eingedampft, und Kochsalz bleibt zurück.
+              en: Water with table salt (sodium chloride) is evaporated and the salt stays behind.
             correct: false
             info:
-              de: Salz und Wasser waren nur gemischt. Es entsteht kein neuer Stoff, also ist es keine Reaktion.
+              de: Kochsalz und Wasser waren nur gemischt. Es entsteht kein neuer Stoff, also ist es keine Reaktion.
               en: Salt and water were only mixed. No new substance is formed, so it is not a reaction.
           - text:
               de: Elektrischer Strom macht aus Wasser zwei Gase.
@@ -258,6 +282,9 @@ blocks:
           en: If a substance splits into new substances, it was a compound.
       - type: true-false
         id: wasser-gase-darin
+        hint:
+          de: "Ist Wasser ein Gemisch oder eine Verbindung?"
+          en: "Is water a mixture or a compound?"
         text:
           de: "Zerlegt man Wasser mit Strom, kommen nur Gase heraus, die vorher als Gase im Wasser eingeschlossen waren."
           en: "When water is split with current, only gases come out that were trapped in the water as gases before."
@@ -289,28 +316,7 @@ blocks:
         explanation:
           de: Die Gesamtmasse bleibt gleich. Deshalb ist der Sauerstoff die Differenz 23,2 g − 21,6 g = 1,6 g.
           en: The total mass stays the same. So the oxygen is the difference 23.2 g − 21.6 g = 1.6 g.
-      - type: matching
-        id: tafel-art
-        text:
-          de: Zu welcher Art gehört welche Tafel?
-          en: Which kind does each board belong to?
-        pairs:
-          - left:
-              de: "Links Eisen und Schwefel, rechts Eisensulfid"
-              en: "Left iron and sulfur, right iron sulfide"
-            right: { de: Synthese, en: synthesis }
-          - left:
-              de: "Links ein roter Stoff, rechts ein Metall und ein Gas"
-              en: "Left a red substance, right a metal and a gas"
-            right: { de: Analyse, en: decomposition }
-          - left:
-              de: "Links Eis, rechts Wasser"
-              en: "Left ice, right water"
-            right: { de: keine Reaktion, en: no reaction }
-        explanation:
-          de: Zähle zuerst, ob neue Stoffe entstehen. Eis und Wasser sind derselbe Stoff. Danach zählst du die Stoffe links und rechts.
-          en: First check whether new substances are formed. Ice and water are the same substance. Then count the substances on both sides.
       - type: text
         text:
-          de: "Weiter geht es mit einer Synthese, die heiß und hell werden kann: der [Verbrennung](/verbinden-zerlegen/verbrennung/)."
-          en: "Next comes a synthesis that can get hot and bright: [combustion](/verbinden-zerlegen/verbrennung/)."
+          de: "Weiter geht es mit Reaktionen, die heiß und hell werden können: [Verbrennungen](/verbinden-zerlegen/verbrennung/)."
+          en: "Next come reactions that can get hot and bright: [combustions](/verbinden-zerlegen/verbrennung/)."

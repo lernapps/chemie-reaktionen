@@ -1,13 +1,18 @@
 # Chemie: Chemische Reaktionen
 
-Chemische Reaktionen erkennen und einfache Reaktionsgleichungen aufstellen: <https://lernapps.net/chemie-reaktionen/>. Teil von [lernapps.net](https://lernapps.net/).
+Chemische Reaktionen beobachten, erkennen und beschreiben: <https://lernapps.net/chemie-reaktionen/>. Teil von [lernapps.net](https://lernapps.net/).
 
-Die App gehört zum Strang **Chemische Reaktion** der Lernlandkarte Chemie (`strand: chemie/chemische-reaktion`) und
-soll entlang dieses Strangs wachsen. Bisher hat sie zwei Übungsseiten im Kapitel `reaktionen` (Chemische Reaktionen;
-Reaktionsgleichungen) und das Kapitel `vorwissen` mit vier kurzen Wiederholungsseiten (Stoffeigenschaften,
-Aggregatzustände, Teilchenmodell, Symbole und Formeln), die Voraussetzungen aus dem Strang Stoffe und Teilchen
-wiederholen. Jede Übungsseite nennt die Bausteine der Lernlandkarte, die sie übt (`competencies`), jede
-Wiederholungsseite den, den sie wiederholt (`recap`).
+Die App gehört zum Strang **Chemische Reaktion** der Lernlandkarte Chemie (`strand: chemie/chemische-reaktion`). Sie hat
+drei Kapitel mit Übungsseiten und ein Kapitel mit Wiederholungen:
+
+- `vorwissen`: Stoffeigenschaften, Aggregatzustände, Teilchenmodell, Symbole und Formeln.
+- `reaktionen` (Neue Stoffe entstehen): Reaktionen erkennen, Zustandsänderungen abgrenzen, Wortgleichung,
+  Massenerhaltung, Reaktionsgleichungen.
+- `verbinden-zerlegen`: Elemente und Verbindungen (Wiederholung), Synthese und Analyse, Verbrennung.
+- `umkehren-beschleunigen`: Umkehrbarkeit, Temperatur und Geschwindigkeit.
+
+Jede Übungsseite nennt die Bausteine der Lernlandkarte, die sie übt (`competencies`), jede Wiederholungsseite den, den
+sie wiederholt (`recap`).
 
 Jede Seite erklärt eine Sache mit Regel und Beispiel; die Übungsseiten enden mit Aufgaben, die sofort sagen, ob das
 Ergebnis stimmt. Jede Seite ist ohne JavaScript lesbar. Kein Server, kein Tracking, keine Anfrage an fremde Server.

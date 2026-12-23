@@ -6,6 +6,9 @@ description:
   de: "Fest, flüssig, gasförmig: Daran erkennst du, ob sich bei einem Vorgang nur der Zustand ändert."
   en: "Solid, liquid, gaseous: this is how you tell whether only the state changes in a process."
 recap: chemie/aggregatzustaende-beschreiben
+recapTitles:
+  chemie/aggregatzustaende-beschreiben:
+    { de: "Aggregatzustände und Übergänge", en: "States of matter and changes of state" }
 blocks:
   - type: text
     text:
@@ -20,29 +23,33 @@ blocks:
       - type: text
         text:
           de: |
-            Drei Eigenschaften helfen beim Ordnen:
+            Drei Eigenschaften helfen, Stoffe zu beschreiben und zu unterscheiden:
             - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
             - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
             - Die **Siedetemperatur**: Ab dieser Temperatur wird ein flüssiger Stoff gasförmig.
+
+            Die Übergänge heißen: schmelzen (fest → flüssig), erstarren (flüssig → fest), verdampfen (flüssig → gasförmig), kondensieren (gasförmig → flüssig) und sublimieren (fest → gasförmig).
           en: |
-            Three properties help to sort substances:
+            Three properties help to describe and tell apart substances:
             - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
             - The **melting point**: from this temperature a solid becomes liquid.
             - The **boiling point**: from this temperature a liquid becomes gaseous.
+
+            The changes are called: melting (solid → liquid), freezing (liquid → solid), evaporating (liquid → gas), condensing (gas → liquid) and subliming (solid → gas).
       - type: definition
         term:
           de: Schmelztemperatur
           en: Melting point
         explanation:
-          de: Die Temperatur, bei der ein fester Stoff flüssig wird. Für einen Reinstoff ist sie immer gleich.
-          en: The temperature at which a solid becomes liquid. For a pure substance it is always the same.
+          de: Die Temperatur, bei der ein fester Stoff flüssig wird. Für einen Reinstoff (ein einziger Stoff, kein Gemisch) ist sie bei normalem Luftdruck immer gleich.
+          en: The temperature at which a solid becomes liquid. For a pure substance (one single substance, not a mixture) it is always the same at normal air pressure.
       - type: definition
         term:
           de: Siedetemperatur
           en: Boiling point
         explanation:
-          de: Die Temperatur, bei der ein flüssiger Stoff gasförmig wird. Für einen Reinstoff ist sie immer gleich.
-          en: The temperature at which a liquid becomes gaseous. For a pure substance it is always the same.
+          de: Die Temperatur, bei der ein flüssiger Stoff gasförmig wird. Für einen Reinstoff ist sie bei normalem Luftdruck immer gleich.
+          en: The temperature at which a liquid becomes gaseous. For a pure substance it is always the same at normal air pressure.
       - type: note
         title:
           de: Merkhilfe
@@ -71,3 +78,29 @@ blocks:
                 Wasser schmilzt bei 0 °C und siedet bei 100 °C. Zimmertemperatur (20 °C) liegt dazwischen. Darum ist Wasser bei 20 °C flüssig.
               en: |
                 Water melts at 0 °C and boils at 100 °C. Room temperature (20 °C) lies in between. That is why water is liquid at 20 °C.
+      - type: self-test
+        question:
+          de: "Ein Stoff schmilzt bei 30 °C. Wie ist er bei 20 °C?"
+          en: "A substance melts at 30 °C. What is it like at 20 °C?"
+        options:
+          - text:
+              de: "fest"
+              en: "solid"
+            correct: true
+            info:
+              de: "20 °C liegt unter der Schmelztemperatur."
+              en: "20 °C is below the melting point."
+          - text:
+              de: "flüssig"
+              en: "liquid"
+            correct: false
+            info:
+              de: "Vergleiche 20 °C mit der Schmelztemperatur."
+              en: "Compare 20 °C with the melting point."
+          - text:
+              de: "gasförmig"
+              en: "gaseous"
+            correct: false
+            info:
+              de: "Gasförmig wird er erst über der Siedetemperatur."
+              en: "It only becomes a gas above the boiling point."

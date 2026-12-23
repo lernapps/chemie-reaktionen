@@ -14,16 +14,12 @@ pages:
 selfAssessment:
   pages:
     - exercises:
-        - /reaktionen/reaktionen/#beobachtung-hinweis
-        - /reaktionen/reaktionen/#sicheres-zeichen
         - /reaktionen/reaktionen/#silberloeffel-tafel
-        - /reaktionen/zustandsaenderung/#vorgang-art
-        - /reaktionen/zustandsaenderung/#kerzenwachs
+        - /reaktionen/reaktionen/#zucker-zeichen
+        - /reaktionen/zustandsaenderung/#vorgang-neuer-stoff
+        - /reaktionen/zustandsaenderung/#wachs-beweis
+    - exercises:
         - /reaktionen/wortgleichung/#gleichung-wahl
         - /reaktionen/wortgleichung/#linke-seite
-    - exercises:
-        - /reaktionen/massenerhaltung/#waage-geschlossen
-        - /reaktionen/massenerhaltung/#masse-magnesium
-        - /reaktionen/massenerhaltung/#gas-entweicht
-        - /reaktionen/reaktionsgleichungen/#koeffizient-wasser
-        - /reaktionen/reaktionsgleichungen/#koeffizient-methan
+        - /reaktionen/massenerhaltung/#magnesium-sauerstoff
+        - /reaktionen/massenerhaltung/#waage-beide-gase

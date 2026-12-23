@@ -6,6 +6,8 @@ description:
   de: "Farbe, Geruch, Härte, Dichte: Daran erkennst du einen Stoff. So beschreibst du ihn."
   en: "Colour, smell, hardness, density: this is how you recognise a substance. This is how you describe it."
 recap: chemie/stoffeigenschaften-beschreiben
+recapTitles:
+  chemie/stoffeigenschaften-beschreiben: { de: "Stoffeigenschaften", en: "Properties of substances" }
 blocks:
   - type: section
     id: regel
@@ -43,3 +45,22 @@ blocks:
                 Kupfer ist rötlich glänzend und fest, geruchlos und leitet den elektrischen Strom gut. Deshalb erkennst du es an diesen Eigenschaften zusammen und nutzt es für Stromkabel.
               en: |
                 Copper is reddish and shiny and solid, odourless and conducts electric current well. That is why you recognise it by these properties together and use it for power cables.
+      - type: self-test
+        question:
+          de: "Zwei Pulver sind weiß und geruchlos. Weißt du damit, dass es derselbe Stoff ist?"
+          en: "Two powders are white and odourless. Does this tell you they are the same substance?"
+        options:
+          - text:
+              de: "Nein, ich brauche weitere Eigenschaften."
+              en: "No, I need more properties."
+            correct: true
+            info:
+              de: "Viele Stoffe sind weiß und geruchlos."
+              en: "Many substances are white and odourless."
+          - text:
+              de: "Ja, Farbe und Geruch reichen."
+              en: "Yes, colour and smell are enough."
+            correct: false
+            info:
+              de: "Überlege, wie viele Stoffe weiß und geruchlos sind."
+              en: "Think how many substances are white and odourless."

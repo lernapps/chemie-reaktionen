@@ -69,30 +69,30 @@ blocks:
                   en: Name
                 - de: |-
                     Magne­sium\
-                    Sauer­stoff
+                    + Sauer­stoff
                   en: |-
                     magne­sium\
-                    oxygen
+                    + oxygen
                 - de: Magne­sium­oxid
                   en: magne­sium oxide
               - - de: Farbe
                   en: Colour
                 - de: |-
                     silbrig\
-                    farblos
+                    + farblos
                   en: |-
                     silvery\
-                    colourless
+                    + colourless
                 - de: weiß
                   en: white
               - - de: Zustand
                   en: State
                 - de: |-
                     fest\
-                    Gas
+                    + Gas
                   en: |-
                     solid\
-                    gas
+                    + gas
                 - de: fest
                   en: solid
           - type: text
@@ -195,6 +195,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: true-false
         id: pfeil-richtung
+        hint:
+          de: "Zähle die Stoffe links und rechts vom Pfeil. Welche Seite ist vorher?"
+          en: "Count the substances left and right of the arrow. Which side is before?"
         text:
           de: "Die Wortgleichung „Quecksilberoxid → Quecksilber + Sauerstoff“ sagt: Aus zwei Stoffen entsteht ein neuer."
           en: "The word equation “mercury oxide → mercury + oxygen” says: two substances form one new substance."
@@ -209,14 +212,15 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: ordering
         id: gleichung-bauen
+        hint:
+          de: "Du schreibst erst, wenn du weißt, was da ist. Dann in Leserichtung."
+          en: "You only write once you know what is there. Then in reading direction."
         text:
-          de: Du willst zu einem Versuch die Wortgleichung aufschreiben. Bringe die Schritte in eine sinnvolle Reihenfolge.
-          en: You want to write the word equation for an experiment. Put the steps in a sensible order.
+          de: Du willst zu einem Versuch die Wortgleichung aufschreiben, von links nach rechts. Verschiebe die Schritte in die richtige Reihenfolge.
+          en: You want to write the word equation for an experiment, from left to right. Move the steps into the right order.
         items:
-          - de: Vorher-Stoffe notieren
-            en: Note what is there
-          - de: Nachher-Stoffe prüfen
-            en: Check what is new
+          - de: Alle Stoffe prüfen
+            en: Check all items
           - de: "Links: Stoffe mit +"
             en: "Left side, with +"
           - de: Pfeil setzen
@@ -224,7 +228,7 @@ blocks:
           - de: "Rechts: Produkte"
             en: "Right: products"
         explanation:
-          de: "Erst untersuchst du, was vorher und was nachher da ist. Danach schreibst du in Leserichtung: Ausgangsstoffe, Pfeil, Produkte."
+          de: "Erst prüfst du, welche Stoffe vorher und nachher da sind. Danach schreibst du in Leserichtung: Ausgangsstoffe, Pfeil, Produkte."
           en: "First you find out what is there before and after. Then you write in reading direction: starting substances, arrow, products."
         links:
           - title:

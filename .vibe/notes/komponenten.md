@@ -51,19 +51,19 @@ Full READMEs: `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (an
 ### Stopper: the rigid closed vessel on the balance
 
 `stand.stopfen: true` puts a stopper into flask or test tube (not beaker; a `ballon` in the same step wins). `texte` needs
-`stopfen`; it is read instead of `offen`. A heated closed glass vessel builds up pressure: check with a safety data
-sheet, ECHA or RiSU (open, unsourced).
+`stopfen`; it is read instead of `offen`. **Never show a stoppered vessel being heated** (no open source backs it): use
+a reaction without heating, e.g. a precipitation.
 
 ```yaml
     texte: # plus bild, ebene, schritt, zurueck, weiter, sicherheit, waage, dezimal as above
       stopfen: { de: Ein Stopfen verschließt den Kolben, en: A stopper closes the flask }
     schritte:
-      - satz: { de: "Ein Stopfen verschließt den Kolben mit der Stahlwolle. Die Waage zeigt 135,0 g.", en: "A stopper closes the flask with the steel wool. The balance shows 135.0 g." }
-        inhalt: { feststoff: grau }
-        stand: { waage: 135, stopfen: true }
-      - satz: { de: "Die Stahlwolle glüht nicht mehr und ist schwarz. Die Waage zeigt 135,0 g.", en: "The steel wool no longer glows and is black. The balance shows 135.0 g." }
-        inhalt: { feststoff: schwarz }
-        stand: { waage: 135, stopfen: true }
+      - satz: { de: "Im verschlossenen Kolben sind zwei Lösungen. Die Waage zeigt 150,0 g.", en: "The closed flask holds two solutions. The balance shows 150.0 g." }
+        inhalt: { fluessig: 0.4, farbe: farblos }
+        stand: { waage: 150, stopfen: true }
+      - satz: { de: "Am Boden liegt ein weißer Feststoff. Die Waage zeigt 150,0 g.", en: "A white solid lies at the bottom. The balance shows 150.0 g." }
+        inhalt: { fluessig: 0.5, farbe: farblos, feststoff: weiss }
+        stand: { waage: 150, stopfen: true }
 ```
 
 ## C-01 `TeilchenAnzeige`: particles as balls (Teilchen)

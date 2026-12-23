@@ -46,6 +46,11 @@ Je Seite ein Baustein, Datei `src/<kapitel>/<seite>.yaml`. Pages, files and stat
 - Misconceptions are the distractors: particles grow when heated, air between them, matter vanishes when burning, salt
   vanishes when dissolving, breaking bonds releases energy.
 - Outside this explainer: formulas (except the old equation page), oxidation/reduction, energy of reactions.
+- Never heat a stoppered vessel in an experiment. Replaced question content gets a new exercise id.
+- Every `true-false`, `matching`, `ordering` and `number` exercise has a `hint`. `ordering` items are short (2–3 words,
+  soft hyphens in long words), else words break at 360 px. Table cells with two substances: second line starts with "+".
+- Each chapter starts with simple but non-trivial exercises and ends with harder ones (several steps, new substances
+  or situations, reasoning); exercises test exactly the learning goal (rules, addendum 3).
 - No trivial exercises; feedback names the error and the way, never the result. No numbers in `ordering` options.
 - Dangerous experiments: no amounts, no instructions.
 
@@ -62,8 +67,8 @@ Schmelztemperatur, Siedetemperatur; "Wasser" for the substance, "Wasser-Molekül
 - Übungsseiten: the sections in this order and with these ids: `warum`, `regel`, `beispiel` (a box `example`), `uebung`.
   The first practice page of a chapter has a section `versuch` before `warum`. Titles: Warum, Regel, Beispiel, Übung (English: Why, Rule, Example, Practice). Every page has at least one exercise in
   `uebung`.
-- Wiederholungsseiten: `recap: chemie/<id>` instead of `competencies`, only descriptive blocks (`regel`, `beispiel`),
-  no exercise, one competency each; title "… – kurz wiederholt". The content comes from the page of the app
+- Wiederholungsseiten: `recap: chemie/<id>` instead of `competencies`, only descriptive blocks (`regel`, `beispiel`)
+  and one `self-test` at the end, no exercise, one competency each, with `recapTitles` (title from the learning map); title "… – kurz wiederholt". The content comes from the page of the app
   anorganische-chemie that teaches the competency; correct it there as well.
 - A page explains one competency group in about 150–250 words in plain German plus exercises.
 - Ids short and stable; never reuse a removed id (`explainer-stable-ids`).

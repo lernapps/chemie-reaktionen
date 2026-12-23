@@ -20,13 +20,33 @@ blocks:
 
             Mit einer Reaktionsgleichung beschreibst du eine Reaktion kurz und genau: Welche Stoffe gehen hinein, welche kommen heraus und in welchem Verhältnis.
 
-            Du brauchst dafür vier Dinge, die du vorher gelernt hast: die Massenerhaltung (die Seite davor), Formeln lesen (kurz wiederholt auf der Seite „Symbole und Formeln“), die Wortgleichung ([so schreibst du eine Reaktion in Worten auf](/reaktionen/wortgleichung/)) und das Atommodell nach Dalton ([was Atome sind und wie sie sich neu gruppieren](https://lernapps.net/apps/map/chemie/c/daltonsches-atommodell/)).
+            Du brauchst dafür die [Massenerhaltung](/reaktionen/massenerhaltung/), das Lesen von Formeln ([Symbole und Formeln](/vorwissen/formeln/)) und die [Wortgleichung](/reaktionen/wortgleichung/).
           en: |
             You saw steel wool get heavier because it takes up oxygen. A word equation does not say how much oxygen belongs to how much iron.
 
             With a reaction equation you describe a reaction briefly and precisely: which substances go in, which come out and in which ratio.
 
-            You need four things you have learned before: conservation of mass (the page before), reading formulas (briefly recapped on the page “Symbols and formulas”), the word equation ([how to write a reaction in words](/reaktionen/wortgleichung/)) and Dalton's atomic model ([what atoms are and how they regroup](https://lernapps.net/apps/map/chemie/c/daltonsches-atommodell/)).
+            For this you need [conservation of mass](/reaktionen/massenerhaltung/), reading formulas ([symbols and formulas](/vorwissen/formeln/)) and the [word equation](/reaktionen/wortgleichung/).
+      - type: text
+        text:
+          de: |
+            **Was bei einer Reaktion mit den Atomen geschieht:** Stoffe bestehen aus winzigen Teilchen, den Atomen. Ein Molekül besteht aus mehreren verbundenen Atomen. Bei einer Reaktion verschwindet kein Atom und keins entsteht neu. Die Atome gruppieren sich nur um. So erklärt es das Atommodell von Dalton.
+
+            Symbole auf dieser Seite: H (Wasserstoff), O (Sauerstoff), C (Kohlenstoff), N (Stickstoff), Mg (Magnesium).
+          en: |
+            **What happens to the atoms in a reaction:** substances consist of tiny particles, the atoms. A molecule consists of several joined atoms. In a reaction no atom vanishes and none is newly made. The atoms only regroup. This is how Dalton's atomic model explains it.
+
+            Symbols on this page: H (hydrogen), O (oxygen), C (carbon), N (nitrogen), Mg (magnesium).
+      - type: figure
+        image: images/kap1-umgruppieren.svg
+        alt:
+          de: "Links zwei Paare kleiner Kugeln H und ein Paar großer Kugeln O. Rechts zwei Gruppen aus je einer Kugel O und zwei Kugeln H. Vorher und nachher sind es vier H und zwei O."
+          en: "On the left two pairs of small balls H and one pair of large balls O. On the right two groups of one ball O and two balls H. Before and after there are four H and two O."
+        caption:
+          de: "Teilchen · Die Atome gruppieren sich um. Kein Maßstab."
+          en: "Particle · The atoms regroup. Not to scale."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
   - type: section
     id: regel
     title:
@@ -50,9 +70,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wegen der Massenerhaltung bleiben die Atome bei einer Reaktion erhalten. Deshalb muss jede Atomsorte links und rechts gleich oft vorkommen. Du erreichst das mit Koeffizienten. Die Indizes in den Formeln änderst du nie, sonst wäre es ein anderer Stoff. So sieht eine Gleichung auf der Ebene „Formel“ aus: Wasserstoff und Sauerstoff reagieren zu Wasser.
+            Wegen der Massenerhaltung bleiben die Atome bei einer Reaktion erhalten. Deshalb muss jede Atomsorte links und rechts gleich oft vorkommen. Du erreichst das mit Koeffizienten. Die Indizes in den Formeln änderst du nie, sonst wäre es ein anderer Stoff. So sieht es mit Formeln aus (Ebene „Formel“): Wasserstoff und Sauerstoff reagieren zu Wasser.
           en: |
-            Because of conservation of mass the atoms are kept in a reaction. So every kind of atom must occur equally often on the left and on the right. You achieve that with coefficients. You never change the indices in the formulas, otherwise it would be a different substance. This is an equation on the “formula” level: hydrogen and oxygen react to form water.
+            Because of conservation of mass the atoms are kept in a reaction. So every kind of atom must occur equally often on the left and on the right. You achieve that with coefficients. You never change the indices in the formulas, otherwise it would be a different substance. This is how it looks with formulas (“formula” level): hydrogen and oxygen react to form water.
       - type: formula
         formula: \ce{2H2 + O2 -> 2H2O}
   - type: section
@@ -82,8 +102,36 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: ordering
+        id: gleichung-schritte
+        hint:
+          de: "Womit kannst du erst zählen? Und was tust du ganz am Schluss?"
+          en: "What do you need before you can count? And what do you do at the very end?"
+        text:
+          de: Verschiebe die Schritte beim Aufstellen einer Reaktionsgleichung in die richtige Reihenfolge.
+          en: Move the steps for writing a reaction equation into the right order.
+        items:
+          - de: Formeln hin­schreiben
+            en: Write formulas
+          - de: Atome zählen
+            en: Count atoms
+          - de: Zahlen davor­setzen
+            en: Add numbers
+          - de: Erneut prüfen
+            en: Check again
+        explanation:
+          de: Erst kommen die Formeln, dann zählst du, dann gleichst du mit Koeffizienten aus und zuletzt prüfst du.
+          en: First come the formulas, then you count, then you balance with coefficients, and finally you check.
+        links:
+          - title:
+              de: Reaktionsgleichung (Wikipedia)
+              en: Reaction equation (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
         id: koeffizient-wasser
+        hint:
+          de: "Zähle die Wasserstoffatome (H) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the hydrogen atoms (H) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? x H₂ + O₂ → 2H₂O
           en: Which number belongs in place of x? x H₂ + O₂ → 2H₂O
@@ -104,6 +152,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
         id: koeffizient-magnesium
+        hint:
+          de: "Zähle die Sauerstoffatome (O) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the oxygen atoms (O) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? 2Mg + O₂ → x MgO
           en: Which number belongs in place of x? 2Mg + O₂ → x MgO
@@ -124,6 +175,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
         id: koeffizient-ammoniak
+        hint:
+          de: "Zähle die Wasserstoffatome (H) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the hydrogen atoms (H) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? N₂ + x H₂ → 2NH₃
           en: Which number belongs in place of x? N₂ + x H₂ → 2NH₃
@@ -144,6 +198,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
         id: koeffizient-methan
+        hint:
+          de: "Zähle die Sauerstoffatome (O) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the oxygen atoms (O) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? CH₄ + x O₂ → CO₂ + 2H₂O
           en: Which number belongs in place of x? CH₄ + x O₂ → CO₂ + 2H₂O
@@ -162,25 +219,7 @@ blocks:
               de: Reaktionsgleichung (Wikipedia)
               en: Reaction equation (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
-      - type: ordering
-        id: gleichung-schritte
+      - type: text
         text:
-          de: Bringe die Schritte beim Aufstellen einer Reaktionsgleichung in die richtige Reihenfolge.
-          en: Put the steps for writing a reaction equation in the right order.
-        items:
-          - de: Formeln der Ausgangsstoffe und Produkte aufschreiben
-            en: Write down the formulas of the starting substances and products
-          - de: Atome links und rechts zählen
-            en: Count the atoms on the left and on the right
-          - de: Koeffizienten vor die Formeln setzen
-            en: Put coefficients in front of the formulas
-          - de: Noch einmal zählen und prüfen
-            en: Count again and check
-        explanation:
-          de: Erst kommen die Formeln, dann zählst du, dann gleichst du mit Koeffizienten aus und zuletzt prüfst du.
-          en: First come the formulas, then you count, then you balance with coefficients, and finally you check.
-        links:
-          - title:
-              de: Reaktionsgleichung (Wikipedia)
-              en: Reaction equation (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Reaktionsgleichung
+          de: "Letzter Eintrag dieses Kapitels: Du kannst Reaktionen jetzt auch mit Formeln schreiben. Weiter geht es mit [Verbinden, zerlegen, verbrennen](/verbinden-zerlegen/synthese-analyse/)."
+          en: "Last entry of this chapter: you can now write reactions with formulas too. Next comes [combining, splitting, burning](/verbinden-zerlegen/synthese-analyse/)."

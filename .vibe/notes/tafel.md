@@ -43,8 +43,8 @@ Checked at 360 px: it fits only with exactly three columns and short headers and
     en: "**Word equation:** copper + sulfur → copper sulfide"
 ```
 
-- Left (Vorher) the starting substances, right (Nachher) the products. Several substances: one line each in the cell
-  (a trailing `\` in a `|-` block is the line break).
+- Left (Vorher) the starting substances, right (Nachher) the products. Several substances: one line each in the cell,
+  the second starting with "+" (a trailing `\` in a `|-` block is the line break).
 - Rows: Name, Aussehen/Farbe, one property that changed. At most one more row; never a fourth column.
 - Stoff-Steckbrief rows keep this order, only those the page has introduced: Aussehen, Zustand bei 20 °C, Leitet Strom,
   Löslich in Wasser, Schmelztemperatur, Siedetemperatur, Dichte, Gefahr.
@@ -76,15 +76,4 @@ Show it with C-02 `VersuchAnzeige` (in `src/components/`); how, with YAML: `.vib
 - The sentences name only what one sees or hears (and balance or thermometer readings); "abgekühlt" is not observable.
 - Nothing C-02 or C-01 shows is drawn or built a second time. A missing part (C-02: stopper; C-01: collisions,
   `regler`, stopwatch) is a task of the plan; until it is done, leave a comment `# OFFEN C-0x <id>` and report it.
-- Pictograms in `src/images/` for figures outside the component: `schutzbrille.svg`, `ghs02.svg`, `ghs05.svg`,
-  `ghs07.svg`, `ghs09.svg` (public domain; sources in `konzepte/daten/piktogramme/nachweis.yaml`), each with the word.
-- No amounts or instructions for dangerous experiments; Knallgas and fat fire are only shown.
-
-## Parallel work
-
-- Edit only your chapter's page files and your `chapter.yaml` (selfAssessment). Not `app.yaml`, not other chapters.
-- Shared data: none in `src/data/` yet. If a `generated` exercise needs records, make
-  `src/data/<your-chapter-id>-<name>.yaml`.
-- Exercise ids are unique within a page; `definition` terms are defined once in the app (owner: see plan).
-- Check: `npx vp build`, then `npx vp check --fix`, look at 360 px with `npx --no -- lernapps screenshots`.
-- Commit only your own files (`git add <paths>`), never `git add -A`.
+- Safety signs only come from C-02; `src/images/` holds no pictogram files (unused copies were removed).

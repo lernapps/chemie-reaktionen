@@ -13,8 +13,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Milch wird im Kühlschrank viel später sauer als auf dem Tisch. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren."
-          en: "Milk turns sour much later in the fridge than on the table. A new experiment for your lab notebook: an effervescent tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water."
+          de: "Ein Knicklicht leuchtet in warmem Wasser heller als in Eiswasser. Sein Licht kommt von einer Reaktion. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren."
+          en: "A glow stick shines brighter in warm water than in ice water. Its light comes from a reaction. A new experiment for your lab notebook: an effervescent tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -84,8 +84,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Das Modell zeigt nur das **öfter**: In jeder Stufe braucht es gleich viele Stöße, nur passieren sie schneller. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind."
-              en: "Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. The seconds are model time, and the picture is not to scale. The model shows only the **more often**: each setting needs the same number of collisions, they just happen faster. In reality more collisions also work when warm, because they are harder."
+              de: "Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Das Modell zeigt nur das **öfter**: In jeder Stufe braucht es gleich viele Stöße, nur passieren sie schneller. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind."
+              en: "Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. The model shows only the **more often**: each setting needs the same number of collisions, they just happen faster. In reality more collisions also work when warm, because they are harder."
           - type: vue-component
             component: TeilchenStoesse
             props:
@@ -132,59 +132,12 @@ blocks:
                   }
                 dezimal: { de: ",", en: "." }
             nojs:
-              de: "Bild: Teilchen A und B fliegen und stoßen zusammen; manche Stöße machen neue Teilchen. Wärmer sind sie schneller und gleich groß. Bis 6 Paare reagiert haben (63 Stöße), dauert es kalt 14,7 s (4,3 Stöße je Sekunde), lauwarm 7,3 s (8,6) und warm 3,7 s (17,2), alles Modellzeit."
-              en: "Picture: particles A and B fly and collide; some collisions make new particles. Warmer, they are faster and the same size. Until 6 pairs have reacted (63 collisions) it takes 14.7 s cold (4.3 collisions per second), 7.3 s lukewarm (8.6) and 3.7 s warm (17.2), all model time."
+              de: "Bild: Teilchen A und B fliegen und stoßen zusammen; manche Stöße machen neue Teilchen. Wärmer sind sie schneller und gleich groß. Bis 6 Paare reagiert haben, dauert es kalt am längsten und warm am kürzesten. Die Zeiten misst du selbst."
+              en: "Picture: particles A and B fly and collide; some collisions make new particles. Warmer, they are faster and the same size. Until 6 pairs have reacted it takes longest cold and shortest warm. You measure the times yourself."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
-      - type: number
-        id: zeit-lauwarm
-        text:
-          de: "Miss im Modell bei „lauwarm“. Wie viele Sekunden zeigt die Stoppuhr, wenn 6 Paare reagiert haben?"
-          en: "Measure in the model at “lukewarm”. How many seconds does the stopwatch show when 6 pairs have reacted?"
-        answer: 7.3
-        tolerance: 0.2
-        unit: { de: s, en: s }
-        mistakes:
-          - answer: 14.7
-            message:
-              {
-                de: "Das ist die Zeit bei „kalt“. Stelle den Regler auf „lauwarm“.",
-                en: "That is the time at “cold”. Move the control to “lukewarm”.",
-              }
-          - answer: 3.7
-            message:
-              {
-                de: "Das ist die Zeit bei „warm“. Stelle den Regler auf „lauwarm“.",
-                en: "That is the time at “warm”. Move the control to “lukewarm”.",
-              }
-        explanation:
-          de: Lauwarm liegt zwischen kalt und warm, deshalb auch die Zeit.
-          en: Lukewarm lies between cold and warm, and so does the time.
-      - type: number
-        id: stoesse-je-sekunde
-        text:
-          de: "Miss kalt und warm. Wie viel Mal so viele Zusammenstöße je Sekunde gibt es warm? Runde auf eine ganze Zahl."
-          en: "Measure cold and warm. How many times as many collisions per second are there when warm? Round to a whole number."
-        answer: 4
-        tolerance: 0
-        mistakes:
-          - answer: 1
-            message:
-              {
-                de: "Das ist das Verhältnis aller Stöße. Gefragt sind die Stöße je Sekunde; die Liste „Deine Messungen“ zeigt sie.",
-                en: "That is the ratio of all collisions. Collisions per second are asked; the list “Your measurements” shows them.",
-              }
-          - answer: 13
-            message:
-              {
-                de: "Du hast die Zahlen abgezogen. Teile den Wert bei „warm“ durch den bei „kalt“.",
-                en: "You subtracted the numbers. Divide the value at “warm” by the one at “cold”.",
-              }
-        explanation:
-          de: Die gleichen Stöße passieren in einem Viertel der Zeit.
-          en: The same collisions happen in a quarter of the time.
       - type: multiple-choice
         id: teilchen-warm
         text:
@@ -226,69 +179,118 @@ blocks:
         explanation:
           de: Schneller, und deshalb öfter und heftiger, aber nicht größer.
           en: Faster, and therefore more often and harder, but not bigger.
+      - type: number
+        id: zeit-lauwarm
+        hint:
+          de: "Stelle den Regler auf die mittlere Stufe und lies die Stoppuhr ab, wenn sie anhält."
+          en: "Set the control to the middle step and read the stopwatch when it stops."
+        text:
+          de: "Miss im Modell bei „lauwarm“. Wie viele Sekunden zeigt die Stoppuhr, wenn 6 Paare reagiert haben?"
+          en: "Measure in the model at “lukewarm”. How many seconds does the stopwatch show when 6 pairs have reacted?"
+        answer: 7.3
+        tolerance: 0.2
+        unit: { de: s, en: s }
+        mistakes:
+          - answer: 14.7
+            message:
+              {
+                de: "Das ist die Zeit bei „kalt“. Stelle den Regler auf „lauwarm“.",
+                en: "That is the time at “cold”. Move the control to “lukewarm”.",
+              }
+          - answer: 3.7
+            message:
+              {
+                de: "Das ist die Zeit bei „warm“. Stelle den Regler auf „lauwarm“.",
+                en: "That is the time at “warm”. Move the control to “lukewarm”.",
+              }
+        explanation:
+          de: Lauwarm liegt zwischen kalt und warm, deshalb liegt auch die Zeit dazwischen.
+          en: Lukewarm lies between cold and warm, and so does the time.
+      - type: number
+        id: stoesse-je-sekunde
+        hint:
+          de: "In der Liste „Deine Messungen“ stehen die Stöße je Sekunde. Teile den größeren Wert durch den kleineren."
+          en: "The list “Your measurements” shows collisions per second. Divide the larger value by the smaller one."
+        text:
+          de: "Miss kalt und warm. Wie oft so viele Zusammenstöße je Sekunde gibt es warm wie kalt? Runde auf eine ganze Zahl."
+          en: "Measure cold and warm. How many times as many collisions per second are there when warm? Round to a whole number."
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message:
+              {
+                de: "Das ist das Verhältnis aller Stöße. Gefragt sind die Stöße je Sekunde; die Liste „Deine Messungen“ zeigt sie.",
+                en: "That is the ratio of all collisions. Collisions per second are asked; the list “Your measurements” shows them.",
+              }
+          - answer: 13
+            message:
+              {
+                de: "Du hast die Zahlen abgezogen. Teile den Wert bei „warm“ durch den bei „kalt“.",
+                en: "You subtracted the numbers. Divide the value at “warm” by the one at “cold”.",
+              }
+        explanation:
+          de: Die gleichen Stöße passieren in einem Viertel der Zeit.
+          en: The same collisions happen in a quarter of the time.
       - type: ordering
         id: kette-temperatur
+        hint:
+          de: "Beginne mit dem, was du von außen tust. Was folgt daraus für die Teilchen?"
+          en: "Start with what you do from outside. What follows for the particles?"
         text:
-          de: Warum ist eine Reaktion im Warmen schneller fertig? Ordne die Kette.
-          en: Why is a reaction finished sooner when warm? Order the chain.
+          de: Warum ist eine Reaktion im Warmen schneller fertig? Verschiebe die Glieder der Kette in die richtige Reihenfolge.
+          en: Why is a reaction finished sooner when warm? Move the links of the chain into the right order.
         items:
-          - { de: Der Stoff wird warm., en: The substance warms. }
-          - { de: Teilchen sind schneller., en: Particles get faster. }
-          - { de: Sie stoßen öfter und härter., en: They hit more and harder. }
-          - { de: Mehr neue Teilchen je Sekunde., en: More new ones per second. }
-          - { de: Die Reaktion ist früh fertig., en: The reaction ends sooner. }
+          - { de: Stoff wird warm, en: Stuff warms }
+          - { de: Teilchen schneller, en: Faster balls }
+          - { de: Mehr harte Stöße, en: More hard hits }
+          - { de: Mehr neue Teilchen, en: More new balls }
+          - { de: Früher fertig, en: Done sooner }
         explanation:
           de: Die Temperatur wirkt über die Bewegung der Teilchen.
           en: Temperature acts through the movement of the particles.
       - type: single-choice
-        id: kuehlschrank
+        id: knicklicht-kalt
         text:
-          de: Warum wird Milch im Kühlschrank später sauer?
-          en: Why does milk turn sour later in the fridge?
+          de: In Eiswasser leuchtet ein Knicklicht schwächer als in warmem Wasser. Das Licht entsteht bei einer Reaktion. Wie erklärst du das?
+          en: In ice water a glow stick shines more weakly than in warm water. The light comes from a reaction. How do you explain this?
         options:
           - text:
-              {
-                de: Die Teilchen sind langsamer und stoßen seltener und schwächer zusammen.,
-                en: The particles are slower and collide less often and less hard.,
-              }
+              de: Die Teilchen sind langsamer und stoßen seltener und schwächer zusammen.
+              en: The particles are slower and collide less often and less hard.
             correct: true
             info:
-              {
-                de: "Weniger Stöße klappen je Sekunde, also läuft die Reaktion langsamer.",
-                en: "Fewer collisions work per second, so the reaction runs more slowly.",
-              }
+              de: Je Sekunde klappen weniger Stöße, also entsteht weniger Licht.
+              en: Fewer collisions work per second, so less light is made.
           - text:
-              {
-                de: Die Teilchen werden in der Kälte kleiner und finden sich nicht.,
-                en: The particles shrink in the cold and cannot find each other.,
-              }
-            correct: false
-            info: { de: "Teilchen ändern ihre Größe nicht.", en: "Particles do not change size." }
-          - text:
-              {
-                de: Die Teilchen stehen still und stoßen gar nicht mehr.,
-                en: The particles stand still and no longer collide at all.,
-              }
+              de: Die Teilchen werden in der Kälte kleiner und finden sich nicht.
+              en: The particles shrink in the cold and cannot find each other.
             correct: false
             info:
-              {
-                de: "Sie bewegen sich auch im Kühlschrank, nur langsamer. Die Milch wird ja noch sauer.",
-                en: "They still move in the fridge, only more slowly. The milk still turns sour.",
-              }
+              de: Teilchen ändern ihre Größe nicht.
+              en: Particles do not change size.
           - text:
-              {
-                de: Die Kälte nimmt der Milch die Ausgangsstoffe weg.,
-                en: The cold takes the starting substances out of the milk.,
-              }
+              de: Die Teilchen stehen still und stoßen gar nicht mehr.
+              en: The particles stand still and no longer collide at all.
             correct: false
             info:
-              {
-                de: "Die Stoffe sind noch da. Nur die Stöße ändern sich.",
-                en: "The substances are still there. Only the collisions change.",
-              }
+              de: Sie bewegen sich auch in der Kälte, nur langsamer. Das Licht leuchtet ja noch.
+              en: They still move in the cold, only more slowly. The stick still shines.
+          - text:
+              de: Die Kälte nimmt dem Knicklicht die Ausgangsstoffe weg.
+              en: The cold takes the starting substances out of the glow stick.
+            correct: false
+            info:
+              de: Die Stoffe sind noch da. Nur die Stöße ändern sich.
+              en: The substances are still there. Only the collisions change.
         explanation:
-          de: Kühlen bremst Reaktionen, deshalb halten Lebensmittel länger.
-          en: Cooling slows reactions, so food keeps longer.
+          de: Kühlen bremst Reaktionen. Deshalb leuchtet das kalte Knicklicht schwächer.
+          en: Cooling slows reactions. That is why the cold glow stick shines more weakly.
+        links:
+          - title:
+              de: Leuchtstäbe und Temperatur (University of Washington, englisch)
+              en: Kinetics of light sticks (University of Washington)
+            url: https://chem.washington.edu/lecture-demos/kinetics-light-sticks
       - type: text
         text:
           de: "Damit ist dein Laborbuch voll: Du erkennst neue Stoffe, verfolgst die Masse, kehrst Reaktionen um und erklärst ihr Tempo mit Teilchen."

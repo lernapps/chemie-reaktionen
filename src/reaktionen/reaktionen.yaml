@@ -46,15 +46,15 @@ blocks:
               en: Good guess. Check in the experiment how you can see that.
       - type: text
         text:
-          de: "Klicke auf „Nächster Schritt“ und achte auf Farbe und Form. Mit „Zurück“ kannst du vergleichen. Die Marke „Stoff“ heißt: Das Bild zeigt, was du mit bloßem Auge sehen kannst."
-          en: "Click “Next step” and watch colour and shape. Use “Back” to compare. The label “Substance” means: the picture shows what you can see with your own eyes."
+          de: "Klicke auf „Nächster Schritt“ und achte auf Farbe und Form. Mit „Zurück“ kannst du vergleichen. Die Marke „Stoff“ heißt: Das Bild zeigt, was du mit bloßem Auge sehen kannst. Auch Tafeln und Bilder tragen so eine Marke."
+          en: "Click “Next step” and watch colour and shape. Use “Back” to compare. The label “Substance” means: the picture shows what you can see with your own eyes. Boards and pictures carry such a label too."
       - type: vue-component
         component: VersuchAnzeige
         props:
           gefaess: reagenzglas
           geraete:
             - brenner
-          # Sources: schutzbrille and abzug: RiSU (KMK, 2023). ghs07 for sulfur: unsourced (no safety data sheet, ECHA or RiSU entry read).
+          # Sources: schutzbrille and abzug: RiSU (KMK, 2023). ghs07 for sulfur: safety data sheet Carl Roth, sulfur, art. 4669, 09.02.2017 (Skin Irrit. 2, H315), copy of TH Köln.
           sicherheit:
             - schutzbrille
             - abzug
@@ -80,8 +80,8 @@ blocks:
                 de: Schutzbrille tragen
                 en: Wear safety goggles
               abzug:
-                de: Unter dem Abzug arbeiten
-                en: Work in the fume cupboard
+                de: Unter dem Abzug arbeiten (er saugt Gase ab)
+                en: Work in the fume cupboard (it draws gases away)
               ghs07:
                 de: "Schwefel: reizt die Haut"
                 en: "Sulfur: irritates the skin"
@@ -93,8 +93,8 @@ blocks:
               en: Burner off
           schritte:
             - satz:
-                de: Unten im Reagenzglas liegt gelbes Schwefelpulver. Darin steckt ein rotbraunes Stück Kupferblech, das sich biegen lässt.
-                en: Yellow sulfur powder lies at the bottom of the test tube. In it is a reddish-brown piece of copper sheet that can be bent.
+                de: Unten im Reagenzglas liegt gelbes Schwefelpulver. Darin steckt ein rotbraunes Stück Kupferblech, das sich biegen lässt. (Das Bild zeigt es vereinfacht als Häufchen.)
+                en: Yellow sulfur powder lies at the bottom of the test tube. In it is a reddish-brown piece of copper sheet that can be bent. (The picture shows it simplified, as a small heap.)
               inhalt:
                 fluessig: 0.3
                 farbe: gelb
@@ -191,30 +191,30 @@ blocks:
                   en: Name
                 - de: |-
                     Kupfer\
-                    Schwefel
+                    + Schwefel
                   en: |-
                     copper\
-                    sulfur
-                - de: Kupfersulfid
+                    + sulfur
+                - de: Kupfer­sulfid
                   en: copper sulfide
               - - de: Farbe
                   en: Colour
                 - de: |-
                     rotbraun\
-                    gelb
+                    + gelb
                   en: |-
                     red-brown\
-                    yellow
+                    + yellow
                 - de: blau­schwarz
                   en: blue-black
               - - de: Form
                   en: Shape
                 - de: |-
                     biegsam\
-                    Pulver
+                    + Pulver
                   en: |-
                     bendy\
-                    powder
+                    + powder
                 - de: brüchig
                   en: brittle
           - type: definition
@@ -275,8 +275,8 @@ blocks:
               de: Licht und Wärme zeigen oft eine Reaktion an, zum Beispiel beim Verbrennen.
               en: Light and heat often show a reaction, for example when burning.
           - text:
-              de: Salz verschwindet beim Umrühren in Wasser.
-              en: Salt disappears when stirred into water.
+              de: Kochsalz (Natriumchlorid) verschwindet beim Umrühren in Wasser.
+              en: Table salt (sodium chloride) disappears when stirred into water.
             correct: false
             info:
               de: Das Salz ist nicht weg, es ist im Wasser gelöst. Lässt du das Wasser verdampfen, bleibt es zurück.
@@ -291,6 +291,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: true-false
         id: gas-beweis
+        hint:
+          de: "War das Gas schon vor dem Öffnen in der Flasche?"
+          en: "Was the gas already in the bottle before you opened it?"
         text:
           de: Du öffnest eine Flasche Sprudel, und Blasen steigen auf. Das beweist, dass gerade ein neuer Stoff entsteht.
           en: You open a bottle of sparkling water and bubbles rise. This proves that a new substance is being formed right now.
@@ -305,6 +308,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: matching
         id: ohne-reaktion
+        hint:
+          de: "Frage bei jedem Fall: Was ist noch da, wenn das Ereignis vorbei ist?"
+          en: "Ask for each case: what is still there when it is over?"
         text:
           de: Jeder Hinweis kann auch ohne Reaktion auftreten. Warum ist in diesen Fällen kein neuer Stoff entstanden? Ordne jedem Fall die passende Begründung zu.
           en: Every hint can also happen without a reaction. Why has no new substance been formed in these cases? Match each case with the right reason.
@@ -313,26 +319,29 @@ blocks:
               de: "Wärme: Ein Löffel wird in heißem Tee warm."
               en: "Heat: a spoon gets warm in hot tea."
             right:
-              de: "Kalt ist er wie vorher."
-              en: "Cooled, it is as before."
+              de: "Abgekühlt wie vorher."
+              en: "Cooled: as before."
           - left:
               de: "Gasblasen: Wasser kocht im Topf."
               en: "Gas bubbles: water boils in a pot."
             right:
-              de: "Der Dampf wird zu Wasser."
-              en: "Steam turns into water."
+              de: "Dampf wird wieder flüssig."
+              en: "Vapour turns liquid again."
           - left:
               de: "Licht: Der Draht einer Glühlampe leuchtet."
               en: "Light: the wire in a light bulb shines."
             right:
-              de: "Ohne Strom wie vorher."
-              en: "No current: as before."
+              de: "Ausgeschaltet wie vorher."
+              en: "Switched off: as before."
           - left:
               de: "Neue Farbe: Blaue Tinte färbt ein Glas Wasser."
               en: "New colour: blue ink colours a glass of water."
             right:
-              de: "Die Farbe ist nur verteilt."
-              en: "The blue only spread."
+              de: "Farbstoff nur verteilt."
+              en: "Dye only spread out."
+        distractors:
+          - de: "Stoff ist verbraucht."
+            en: "Substance is used up."
         explanation:
           de: "In allen vier Fällen sind die Stoffe nachher noch da: Metall, Wasser, Draht und der blaue Farbstoff. Deshalb reicht ein Hinweis allein nie."
           en: "In all four cases the substances are still there afterwards: metal, water, wire and the blue dye. That is why one hint alone is never enough."
@@ -436,7 +445,7 @@ blocks:
               en: Silver sulfide (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Silbersulfid
       - type: single-choice
-        id: sicheres-zeichen
+        id: zucker-zeichen
         text:
           de: Du erhitzt Zucker in einer Pfanne, und er wird braun. Welche Beobachtung zeigt am sichersten, dass ein neuer Stoff entstanden ist?
           en: You heat sugar in a pan and it turns brown. Which observation shows most surely that a new substance has been formed?
@@ -479,18 +488,21 @@ blocks:
             url: https://de.wikipedia.org/wiki/Karamellisierung
       - type: ordering
         id: pruefen-reihenfolge
+        hint:
+          de: "Womit kannst du am Ende vergleichen, wenn du nichts aufgeschrieben hast?"
+          en: "What can you compare with at the end if you noted nothing?"
         text:
-          de: Du willst beweisen, dass beim Erhitzen eines Stoffs eine Reaktion abläuft. Bringe deine Arbeit in eine sinnvolle Reihenfolge.
-          en: You want to prove that a reaction takes place when a substance is heated. Put your work in a sensible order.
+          de: Du willst beweisen, dass beim Erhitzen eines Stoffs eine Reaktion abläuft. Verschiebe die Schritte in eine sinnvolle Reihenfolge.
+          en: You want to prove that a reaction takes place when a substance is heated. Move the steps into a sensible order.
         items:
-          - de: Eigenschaften des Stoffs vor dem Versuch notieren
-            en: Note the properties of the substance before the experiment
-          - de: Den Stoff erhitzen und beobachten
-            en: Heat the substance and observe
-          - de: Eigenschaften des Stoffs nach dem Erhitzen untersuchen
-            en: Examine the properties of the substance after heating
-          - de: Vorher und nachher vergleichen
-            en: Compare before and after
+          - de: Stoff vorher prüfen
+            en: Test it before
+          - de: Stoff erhitzen
+            en: Heat it
+          - de: Stoff nachher prüfen
+            en: Test it after
+          - de: Beides ver­gleichen
+            en: Compare both
         explanation:
           de: Ohne Notiz vorher kannst du später nicht vergleichen. Erst der Vergleich zeigt, ob ein neuer Stoff da ist.
           en: Without a note from before you cannot compare later. Only the comparison shows whether there is a new substance.
