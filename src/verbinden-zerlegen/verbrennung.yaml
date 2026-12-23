@@ -19,15 +19,15 @@ blocks:
       - type: text
         text:
           de: |
-            Eine brennende Kerze kennst du sicher. Im Labor stehen heute zwei davon auf dem Tisch, und du schaust genau hin, für dein Laborbuch, das Heft für deine Versuche.
+            Eine brennende Kerze kennst du sicher. Im Labor brennen heute zwei davon.
 
             Eine Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht.
 
             **Vermute und merk es dir:** Was fehlt der einen?
           en: |
-            You surely know a burning candle. In the lab two of them stand on the table today, and you watch closely, for your lab notebook, the book for your experiments.
+            You surely know a burning candle. In the lab two of them are burning today.
 
-            A teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick.
+            A teacher puts a glass over one. Soon that flame goes out, the other keeps burning. Both had wax and a wick.
 
             **Make a guess and remember it:** What does the first one lack?
       - type: figure

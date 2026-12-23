@@ -21,8 +21,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Stell dir vor, du stehst im Labor an einer Waage und schreibst in dein Laborbuch, das Heft für deine Versuche. Du willst wissen: Wird etwas bei einer chemischen Reaktion schwerer oder leichter?\n\nNach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.\n\n**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?"
-          en: "Imagine you are at a balance in a lab and write into your lab notebook, the book for your experiments. You want to know: does something get heavier or lighter in a chemical reaction?\n\nAfter this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself.\n\n**Make a guess and remember it:** What does the balance show after burning?"
+          de: "Im Labor steht heute eine Waage. Bei einer chemischen Reaktion entstehen neue Stoffe. Wird dabei etwas schwerer oder leichter? Das schreibst du in dein Laborbuch.\n\nNach dieser Seite kannst du mit einem Versuch zeigen, was mit der Masse geschieht. Du kannst es auch erklären. Zuerst verbrennt eine Lehrkraft Stahlwolle. Das sind dünne Fäden aus Eisen. Mach diesen Versuch nicht selbst.\n\n**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?"
+          en: "In the lab there is a balance today. In a chemical reaction new substances are formed. Does something get heavier or lighter then? You write it into your lab notebook.\n\nAfter this page you can show with an experiment what happens to the mass. You can also explain it. First a teacher burns steel wool. It is made of thin threads of iron. Do not do this experiment yourself.\n\n**Make a guess and remember it:** What does the balance show after burning?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -62,8 +62,8 @@ blocks:
               en: The flask is open
           schritte:
             - satz:
-                de: Im offenen Kolben liegt graue Stahlwolle. Die Waage zeigt 120,0 g.
-                en: Grey steel wool lies in the open flask. The balance shows 120.0 g.
+                de: Ein Kolben ist ein bauchiges Glasgefäß. Im offenen Kolben liegt graue Stahlwolle. Die Waage zeigt 120,0 g.
+                en: A flask is a round glass vessel. Grey steel wool lies in the open flask. The balance shows 120.0 g.
               inhalt:
                 feststoff: grau
               stand:

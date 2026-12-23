@@ -17,7 +17,7 @@ blocks:
       - type: text
         text:
           de: |-
-            Stell dir vor, du bist im Labor und schreibst in dein Laborbuch, das Heft für deine Versuche, was du siehst. Heute hält eine Lehrkraft ein silbriges Band aus Magnesium, einem Metall, in eine Flamme.
+            Im Labor schreibst du deine Versuche in dein Laborbuch. Heute hält eine Lehrkraft ein Band aus Magnesium in eine Flamme. Magnesium ist ein Metall.
 
             Das Band verbrennt mit grellem weißem Licht, in das man nicht schauen darf. Zurück bleibt ein weißes Pulver. Diesen Versuch machst du nicht selbst.
 
@@ -25,7 +25,7 @@ blocks:
 
             **Vermute und merk es dir:** Wie könnte man das in einer Zeile schreiben?
           en: |-
-            Imagine you are in a lab and write what you see into your lab notebook, the book for your experiments. Today a teacher holds a silvery ribbon of magnesium, a metal, into a flame.
+            In the lab you write your experiments into your lab notebook. Today a teacher holds a ribbon of magnesium into a flame. Magnesium is a metal.
 
             The ribbon burns with a glaring white light that you must not look into. A white powder is left. Do not do this experiment yourself.
 

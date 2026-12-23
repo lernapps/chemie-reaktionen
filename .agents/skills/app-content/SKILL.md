@@ -57,10 +57,12 @@ Je Seite ein Baustein, Datei `src/<kapitel>/<seite>.yaml`. Pages, files and stat
 ## Openings (rules, addendum 4; `konzepte/epic/einstieg.md` on `vorgaben`)
 
 - Pick the learner up before the topic: world, role, thing, question; introduce a word before using it.
-- World and role of this app: you are in a lab and write your experiments into your lab notebook, "das Heft für deine
-  Versuche"; a teacher shows the experiments. Every opening is understandable on its own.
-- First learning page (`reaktionen`): all four steps, 3 to 5 short sentences. Other pages: 1 to 2 sentences. Recap
-  pages: no world, no role.
+- World and role of this app: you are in a lab and write your experiments into your lab notebook (your "Laborbuch"); a
+  teacher shows the experiments. Every opening is understandable on its own.
+- Sentences: one thought each, about 15 words at most; a new word gets its own sentence, no insertions between commas.
+  "Stell dir vor" only once, on the first learning page (`reaktionen`). The app intro is no table of contents.
+- First learning page: all four steps, 3 to 5 short sentences. Other pages: only what links to the known, in a few short
+  sentences. Recap pages: no world, no role.
 - Learning goal after the world. No opening reveals the result of a guess. Danger notes stay at the experiment.
 
 ## Spelling

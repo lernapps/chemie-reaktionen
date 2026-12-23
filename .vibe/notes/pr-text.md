@@ -137,14 +137,21 @@ Diese neuen Stellen hat kein Lernprüfer angesehen.
 
 ## Einstiege
 
-Alle neun Lernseiten holen jetzt ab, bevor sie ins Thema gehen (Nachtrag 4), Deutsch und Englisch. Welt und Rolle
-gehen durch: du bist im Labor und schreibst in dein Laborbuch. Alt und neu: `.vibe/notes/einstiege.md`.
+Alle neun Lernseiten holen ab, bevor sie ins Thema gehen (Nachtrag 4), Deutsch und Englisch: du bist im Labor und
+schreibst in dein Laborbuch. Alt und neu: `.vibe/notes/einstiege.md`.
 
-- Die erste Lernseite geht alle vier Schritte, die übrigen knüpfen mit ein bis zwei Sätzen an. Wiederholungen
-  bleiben ohne Welt und Rolle.
-- Die Einleitung der App beginnt mit Kerze und Nagel statt mit der Fachfrage.
-- Temperatur und Geschwindigkeit: Der Satz zum Knicklicht verriet die Vermutung und steht jetzt nach dem Versuch.
-- Übungen, ids und Fachinhalt sind unverändert. Die Prüfung als Neuling (Nachtrag 4) steht noch aus.
+**Prüfung als Neuling** (Stand e33158e, mit den Satzbau-Regeln): nicht erfüllt, 10 Pflichtpunkte und 3 kleine Funde
+(`.vibe/notes/check-einstiege.md`). Alle 13 sind bearbeitet:
+
+- Die Einleitung der App ist kein Inhaltsverzeichnis mehr und greift der Vermutung an der Waage nicht vor.
+- Kurze Sätze mit je einem Gedanken (per Skript gezählt: höchstens 15 Wörter in Einleitung und erstem Textblock jeder
+  Lernseite). „Stell dir vor“ / „Imagine“ steht nur noch auf der ersten Lernseite.
+- „Reagenzglas“ und „Kolben“ werden im Bildschritt erklärt, die Beispielzeiten stehen beim Bild.
+- Reaktionsgleichungen beginnt mit brennender Kohle statt Eisen, damit die Waagen-Vermutung nicht verraten wird.
+- K3 (Frage auf Umkehrbarkeit) bleibt, wie der Prüfer es zulässt.
+
+Folgeseiten haben 3 bis 6 kurze Sätze; das Konzept nennt ein bis zwei. Übungen, ids und Fachinhalt sind unverändert.
+Die neuen Einstiege hat der Prüfer nicht erneut angesehen.
 
 ## Ungeprüft und unbelegt
 

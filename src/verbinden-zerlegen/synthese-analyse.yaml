@@ -18,8 +18,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Stell dir vor, du bist im Labor und schreibst in dein Laborbuch, das Heft für deine Versuche. Heute erhitzt eine Lehrkraft dunkelbraunes Silberoxid in einem Reagenzglas, einem Glasröhrchen.\n\nÜber das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.\n\n**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?"
-          en: "Imagine you are in a lab and write into your lab notebook, the book for your experiments. Today a teacher heats dark brown silver oxide in a test tube, a small glass tube.\n\nAbove it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life.\n\n**Make a guess and remember it:** Does heating form one new substance, or several?"
+          de: "Im Labor liegt heute ein dunkelbraunes Pulver im Reagenzglas. Es heißt Silberoxid. Eine Lehrkraft erhitzt es. Was entsteht, schreibst du in dein Laborbuch.\n\nÜber das Glas hält sie einen glimmenden Holzspan. Er glüht nur noch. Flammt er auf, ist viel Sauerstoff da. Das ist die Glimmspanprobe. Mach diesen Versuch nicht selbst. Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.\n\n**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?"
+          en: "In the lab a dark brown powder lies in a test tube today. It is called silver oxide. A teacher heats it. You write what is formed into your lab notebook.\n\nAbove the tube they hold a wooden splint. It only glows. If it bursts into flame, there is a lot of oxygen. This is the glowing splint test. Do not do this experiment yourself. Silver oxide can make a fire stronger and damages the eyes. It is very toxic to water life.\n\n**Make a guess and remember it:** Does heating form one new substance, or several?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -45,8 +45,8 @@ blocks:
             spanAus: { de: Span ist aus, en: Splint is out }
           schritte:
             - satz:
-                de: Im Reagenzglas liegt ein dunkelbraunes Pulver. Der Span darüber glimmt nur.
-                en: A dark brown powder lies in the test tube. The splint above it only glows.
+                de: Ein Reagenzglas ist ein Glasröhrchen. Darin liegt ein dunkelbraunes Pulver. Der Span darüber glimmt nur.
+                en: A test tube is a small glass tube. A dark brown powder lies in it. The splint above it only glows.
               inhalt: { feststoff: braun }
               stand: { brenner: false, span: glimmt, spanOben: true }
             - satz:

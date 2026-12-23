@@ -16,21 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Stell dir vor, im Labor verbrennt Eisen und nimmt dabei Sauerstoff aus der Luft auf. In deinem Laborbuch, dem Heft für deine Versuche, willst du festhalten, wie viel Sauerstoff zu wie viel Eisen gehört.
+            Im Labor verbrennt Kohle. Dabei reagiert sie mit Sauerstoff aus der Luft. In dein Laborbuch kannst du das in Worten schreiben. Das ist eine Wortgleichung. Wie viel Sauerstoff zu wie viel Kohle gehört, zeigt sie nicht. Das zeigt eine Reaktionsgleichung.
 
-            Eine Wortgleichung, also die Reaktion in Worten, sagt das nicht.
-
-            Mit einer Reaktionsgleichung beschreibst du eine Reaktion kurz und genau: Welche Stoffe gehen hinein, welche kommen heraus und in welchem Verhältnis.
-
-            Du brauchst dafür die [Massenerhaltung](/reaktionen/massenerhaltung/), das Lesen von Formeln ([Symbole und Formeln](/vorwissen/formeln/)) und die [Wortgleichung](/reaktionen/wortgleichung/).
+            Dafür brauchst du die [Massenerhaltung](/reaktionen/massenerhaltung/) und die [Wortgleichung](/reaktionen/wortgleichung/). Du musst auch Formeln lesen können ([Symbole und Formeln](/vorwissen/formeln/)).
           en: |
-            Imagine iron burns in a lab and takes up oxygen from the air. In your lab notebook, the book for your experiments, you want to record how much oxygen belongs to how much iron.
+            In the lab coal burns. It reacts with oxygen from the air. In your lab notebook you can write this in words. This is a word equation. It does not show how much oxygen belongs to how much coal. A reaction equation shows that.
 
-            A word equation, that is the reaction in words, does not say this.
-
-            With a reaction equation you describe a reaction briefly and precisely: which substances go in, which come out and in which ratio.
-
-            For this you need [conservation of mass](/reaktionen/massenerhaltung/), reading formulas ([symbols and formulas](/vorwissen/formeln/)) and the [word equation](/reaktionen/wortgleichung/).
+            For this you need [conservation of mass](/reaktionen/massenerhaltung/) and the [word equation](/reaktionen/wortgleichung/). You also need to read formulas ([symbols and formulas](/vorwissen/formeln/)).
       - type: text
         text:
           de: |

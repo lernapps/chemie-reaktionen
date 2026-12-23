@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Chemie findet oft in einem Labor statt, einem Raum für Versuche. Stell dir vor, du arbeitest dort und schreibst in ein Heft, was du siehst: dein Laborbuch. Heute erhitzt eine Lehrkraft Kupfer und gelben Schwefel in einem Reagenzglas, einem Glasröhrchen. Du willst herausfinden, ob dabei etwas Neues entsteht.\n\nNach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause.\n\n**Vermute und merk es dir:** Was liegt am Ende im Reagenzglas?"
-          en: "Chemistry often happens in a lab, a room for experiments. Imagine you work there and write what you see into a book: your lab notebook. Today a teacher heats copper and yellow sulfur in a test tube, a small glass tube. You want to find out whether something new is formed.\n\nAfter this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home.\n\n**Make a guess and remember it:** What is in the test tube at the end?"
+          de: "Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Was du siehst, schreibst du in dein Laborbuch. Heute erhitzt eine Lehrkraft Kupfer und gelben Schwefel in einem Reagenzglas. Entsteht dabei etwas Neues?\n\nNach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause.\n\n**Vermute und merk es dir:** Was liegt am Ende im Reagenzglas?"
+          en: "Chemistry often happens in a lab. Imagine you work there. You write what you see into your lab notebook. Today a teacher heats copper and yellow sulfur in a test tube. Is something new formed?\n\nAfter this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home.\n\n**Make a guess and remember it:** What is in the test tube at the end?"
       - type: text
         text:
           de: "Klicke auf „Nächster Schritt“ und achte auf Farbe und Form. Mit „Zurück“ kannst du vergleichen. Die Marke „Stoff“ heißt: Das Bild zeigt, was du mit bloßem Auge sehen kannst. Auch Tafeln und Bilder tragen so eine Marke."
@@ -67,8 +67,8 @@ blocks:
               en: Burner off
           schritte:
             - satz:
-                de: Unten im Reagenzglas liegt gelbes Schwefelpulver. Darin steckt ein rotbraunes Stück Kupferblech, das sich biegen lässt. (Das Bild zeigt es vereinfacht als Häufchen.)
-                en: Yellow sulfur powder lies at the bottom of the test tube. In it is a reddish-brown piece of copper sheet that can be bent. (The picture shows it simplified, as a small heap.)
+                de: Ein Reagenzglas ist ein Glasröhrchen. Unten darin liegt gelbes Schwefelpulver. Darin steckt ein rotbraunes Stück Kupferblech, das sich biegen lässt. (Das Bild zeigt es vereinfacht als Häufchen.)
+                en: A test tube is a small glass tube. Yellow sulfur powder lies at the bottom. In it is a reddish-brown piece of copper sheet that can be bent. (The picture shows it simplified, as a small heap.)
               inhalt:
                 fluessig: 0.3
                 farbe: gelb
