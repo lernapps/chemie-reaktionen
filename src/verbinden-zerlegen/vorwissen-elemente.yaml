@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# STUB: the author of chapter 2 completes this recap page (plan 03).
+title:
+  de: Elemente und Verbindungen – kurz wiederholt
+  en: Elements and compounds – a short recap
+recap: chemie/elemente-und-verbindungen
+blocks:
+  - type: text
+    text:
+      de: "Kannst du das schon? Ich kann Elemente und Verbindungen als Reinstoffe unterscheiden."
+      en: "Can you do this already? I can tell elements and compounds apart as pure substances."

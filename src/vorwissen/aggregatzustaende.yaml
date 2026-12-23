@@ -7,6 +7,10 @@ description:
   en: "Solid, liquid, gaseous: this is how you tell whether only the state changes in a process."
 recap: chemie/aggregatzustaende-beschreiben
 blocks:
+  - type: text
+    text:
+      de: "Kannst du das schon? Ich kann die drei Aggregatzustände und ihre Übergänge (schmelzen, erstarren, verdampfen, kondensieren, sublimieren) benennen und beschreiben."
+      en: "Can you do this already? I can name and describe the three states of matter and the changes between them."
   - type: section
     id: regel
     title:

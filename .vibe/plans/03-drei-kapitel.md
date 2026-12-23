@@ -4,11 +4,11 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 2 }
 ---
 
 # Increment: drei-kapitel
@@ -34,10 +34,26 @@ Verbrennung unterscheiden, Umkehrbarkeit und Einfluss der Temperatur erklären.
 ## Key decisions
 
 - Binding: `konzepte/epic/regeln.md` on branch `vorgaben` (beats the issue `konzepte/epic/issues/419.md`).
-- Approver: research and plan incl. content method are approved by the orchestrator (addendum 1 of the rules), not
-  merge or publishing. Checkpoints stay open until the answer; then tick them naming the orchestrator.
-- Branch `work`, not `increment/03-drei-kapitel` (rules of the epic). PR `work` → `main`; no merge, no catalog listing:
-  the Commit tasks "publish", "list" and after are not ours.
+- Approved 2026-12-23: research and plan incl. content method, by the epic orchestrator on the human's behalf
+  (addendum 1 of the rules). Not approved: merge and publishing.
+- Branch `work`. The increment ends with the PR `work` → `main`; merge and listing are for the human and orchestrator.
+- Not part of this increment (orchestrator): publishing, squash merge, listing, catalog PR, push to `main`, an
+  `increment/…` branch. `lernapps plan` cannot remove template tasks, so their lines stay: skip each with this reason
+  when it is next; the checkpoints "publish" and "list" cannot be skipped and stay open. Of "Load skill
+  `lernapps-github`" only pushing `work`, the PR and its checks apply.
+- In the slice massenerhaltung, "open spot C-02" is out of date: C-02 is in the app, use it.
+- Rule, experiments: chapter 3 extends C-01 (collisions, temperature `regler`, stopwatch); a table of values is not
+  enough. Session #420 extends C-01 with `atom`/`ion` at the same time: keep our change separate and small, in its own
+  commit, and report it to the orchestrator.
+- Rule, mass: steel wool is weighed open and closed, as an experiment. Equal mass is shown with a rigid closed vessel:
+  an inflated balloon displaces more air, so the balance shows slightly less. The balloon is for making gas visible.
+- Rule, checks: the sample page is checked by a fresh agent as a learner. Before the PR two new agents: one as a child
+  of the target level (de and en), one for chemistry, safety and image rights.
+- Rule, terms: keep "Zündtemperatur" (the temperature from which a substance ignites by itself) and "Zündenergie"
+  (the energy that starts the ignition, e.g. a spark) apart, each with an opened source.
+- Rule, safety: Knallgas and fat fire are only shown, without quantities. The C-02 demo sentence "Alles ist abgekühlt"
+  is not observable: do not copy it.
+- Rule: what stays without a source is listed in the PR.
 - Three chapters as in the issue; page and exercise ids that stay are unchanged.
 - `massenerhaltung` is taught in chapter 1 (issue: chapter 2): it is published as `reaktionen/massenerhaltung`; moving
   it would change its address and lose progress.
@@ -47,7 +63,8 @@ Verbrennung unterscheiden, Umkehrbarkeit und Einfluss der Temperatur erklären.
 - The first practice page of each chapter starts with an experiment (section `versuch`).
 - No school grade in any text ("Klasse 7 und 8" goes from intro, README, package.json).
 - Vorher-Nachher-Tafel is the platform `table` with a `text` below (rules §4), no own component.
-- C-01, C-02 come from #418; open spots are marked `# OFFEN C-02 <id>`. #419 adds balance and balloon to C-02 then.
+- C-01 and C-02 are copied from branch `vorgaben` (commit 1932845) into `src/components/`, reformatted by
+  `vp check --fix` only. Use: `.vibe/notes/komponenten.md`.
 - No `scope` in the app: there is none today and no `open-task` is planned (guess).
 
 ## Notes
@@ -106,10 +123,10 @@ aggregatzustaende-beschreiben, teilchenmodell, formeln-von-verbindungen.
 
 ### Open
 
-- C-02 and C-01 from #418 (branch `vorgaben`): until then the experiments are text ("Das siehst du").
-- Prepared before the plan approval was asked for, not committed: `git stash list` entry "plan-03 skeleton"
-  (chapter folders, page stubs, `app.yaml`, intro without grade, recap warnings fixed, pictograms in `src/images/`).
-  `git stash pop` after approval.
+- C-01 has no collisions, `regler` or stopwatch yet (task in Code).
+- C-02 has no stopper for a rigid closed vessel, only a balloon or an open mouth (task in Code).
+- GESTIS check of every experiment (the C-02 README says it is open for the demo too).
+- Source for Zündtemperatur and Zündenergie: not opened yet.
 
 ## Explore
 
@@ -132,8 +149,9 @@ aggregatzustaende-beschreiben, teilchenmodell, formeln-von-verbindungen.
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Genehmigt am 2026-12-23 vom Orchestrator des Epics im Namen des Menschen (Nachtrag 1): Recherche; nicht Merge und Veröffentlichen. Bedingungen stehen unter Key decisions.
 
 ### Answers
 
@@ -148,22 +166,23 @@ aggregatzustaende-beschreiben, teilchenmodell, formeln-von-verbindungen.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Genehmigt am 2026-12-23 vom Orchestrator des Epics im Namen des Menschen (Nachtrag 1): Plan und Inhaltsmethode, mit Bedingungen (Key decisions); nicht Merge und Veröffentlichen.
 
 ### Content method
 
 Patterns of the guide: `multiple-choice`, `single-choice`, `true-false`, `ordering`, `matching`, `number`; `table` for
 Tafel and Steckbrief (shape checked at 360 px: `.vibe/notes/tafel.md`), `figure` for pictograms and own SVG, each
-marked Stoff, Teilchen or Formel. No new component, so no sketch. Each practice page: at least four exercises of
+marked Stoff, Teilchen or Formel. Components: C-02 (experiments) and C-01 (extended for chapter 3). Each practice page: at least four exercises of
 different kinds, distractors are the misconceptions of the rules (§3).
 
 Per page (opening task → activities; story: a lab notebook of observations, the Tafel returns):
@@ -172,16 +191,18 @@ Per page (opening task → activities; story: a lab notebook of observations, th
   and right and find the new substance. Prerequisite recap: stoffeigenschaften.
 - zustandsaenderung: predict what stays after melting → sort processes (`matching`). Recap: aggregatzustaende.
 - wortgleichung: put a scrambled equation in order → Tafel to equation; `ordering` of parts, `single-choice` for sides.
-- massenerhaltung: predict the balance reading → open/closed; `number` for masses with unit. Figure: Stoff, balance
-  with vessel; learners read it before and after.
+- massenerhaltung: predict the balance reading → open/closed; `number` for masses with unit. C-02 with `waage`:
+  learners read it before and after; the balloon shows the gas, equal mass is read on a rigid closed vessel.
 - reaktionsgleichungen: as today. Recaps: teilchenmodell, formeln; wortgleichung becomes an in-app link.
 - synthese-analyse: count substances in two Tafeln → classify (`matching`), decide (`true-false`). Recap page before it.
 - verbrennung: which candle goes out? → Verbrennungsdreieck (own SVG; learners see which side each way of putting out
-  removes), `matching`, `number` for the oxygen mass taken up.
+  removes), `matching`, `number` for the oxygen mass taken up. C-02: steel wool on the balance, open and in a
+  rigid closed vessel.
 - umkehrbarkeit: predict what water does to white powder → Tafel with "⇌"; `ordering`, `single-choice`. Needs
   synthese-und-analyse and wortgleichung (both pages of the app).
-- reaktionsgeschwindigkeit: which is faster? → stopwatch values in a `table`, `number` to read them, collision
-  explanation. Short recap box linking `/vorwissen/teilchenmodell/` (no second recap page); C-01 spot.
+- reaktionsgeschwindigkeit: which is faster? → experiment cold and warm, then C-01 with collisions, temperature
+  `regler` and stopwatch (sketch `.vibe/sketches/c-01-stoesse.md`); `number` to read times, collision explanation.
+  Short recap box linking `/vorwissen/teilchenmodell/` (no second recap page).
 
 Checks: chapter 1's first page is the pattern page (learner check by a fresh agent), then one child check (de, en) and
 one subject check (chemistry, safety, image rights) before the PR.
@@ -202,7 +223,7 @@ Reaktion, Reaktionsgeschwindigkeit.
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: branch is work (epic rules §6, orchestrator); no increment/ branch) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [ ] Load skill `lernapps-explainer` and the content guide.
@@ -218,7 +239,9 @@ Reaktion, Reaktionsgeschwindigkeit.
 - [ ] Slice verbrennung page. Sub-agent chapter 2
 - [ ] Slice umkehrbarkeit page. Sub-agent chapter 3
 - [ ] Slice temperatur-und-reaktionsgeschwindigkeit page. Sub-agent chapter 3
-<!-- tasks: slices (8 added): one per competency, as written in Plan -->
+- [ ] Component, before slice temperatur-und-reaktionsgeschwindigkeit: extend C-01 (collisions, temperature regler, stopwatch; sketch .vibe/sketches/c-01-stoesse.md), small, with tests, own commit; report it (#420 extends C-01 too). Sub-agent chapter 3
+- [ ] Experiment, with slice verbrennung: weigh steel wool open and closed (C-02); equal mass with a rigid closed vessel (add a stopper to C-02, own commit, report it), balloon only to show gas. Sub-agent chapter 2
+<!-- tasks: slices (10 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.

@@ -8,17 +8,17 @@ title:
   en: Chemistry – chemical reactions
 intro:
   de: |
-    Wann ist etwas eine chemische Reaktion, und wie schreibst du sie auf? Du erkennst Reaktionen, unterscheidest sie von Zustandsänderungen, erklärst mit der Waage die Massenerhaltung und stellst einfache Reaktionsgleichungen auf. Vorher wiederholst du kurz, was du dafür brauchst. Auf jeder Seite übst du selbst.
-    Für die unteren Klassenstufen (Klasse 7 und 8).
+    Was ist eine chemische Reaktion? Du beobachtest Versuche, erkennst neue Stoffe und schreibst Reaktionen als Wortgleichung auf. Du lernst, warum die Masse gleich bleibt, was beim Verbrennen passiert, welche Reaktionen umkehrbar sind und was Reaktionen schneller macht. Vorher wiederholst du kurz, was du dafür brauchst. Auf jeder Übungsseite übst du selbst.
   en: |
-    When is something a chemical reaction, and how do you write it down? You recognise reactions, tell them from changes of state, explain conservation of mass with a balance and write simple reaction equations. Before that you briefly recap what you need for it. You practise on every page.
-    For the lower grades (grades 7 and 8).
+    What is a chemical reaction? You watch experiments, recognise new substances and write reactions as word equations. You learn why the mass stays the same, what happens in burning, which reactions can be reversed and what makes reactions faster. Before that you briefly recap what you need for it. You practise on every practice page.
 languages:
   - de
   - en
 chapters:
   - vorwissen
   - reaktionen
+  - verbinden-zerlegen
+  - umkehren-beschleunigen
 sources:
   - title:
       de: Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (KMK, 2004)

@@ -1,7 +1,7 @@
 {
   "name": "chemie-reaktionen",
   "private": true,
-  "description": "Chemie: Chemische Reaktionen von lernapps.net, ein explainer: Reaktionen erkennen und einfache Reaktionsgleichungen aufstellen für Klasse 7 und 8.",
+  "description": "Chemie: Chemische Reaktionen von lernapps.net, ein explainer: Reaktionen beobachten, erkennen und beschreiben.",
   "license": "MIT",
   "type": "module",
   "scripts": {

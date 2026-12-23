@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# STUB: the chapter author replaces this whole file (plan 03). The stub exercise id must not survive.
+title:
+  de: Temperatur und Geschwindigkeit
+  en: Temperature and rate
+competencies: [temperatur-und-reaktionsgeschwindigkeit]
+blocks:
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: true-false
+        id: stub-reaktionsgeschwindigkeit
+        text:
+          de: Diese Seite wird noch gebaut.
+          en: This page is still being built.
+        answer: true
+        explanation:
+          de: Sie ist ein Platzhalter.
+          en: It is a placeholder.

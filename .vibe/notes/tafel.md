@@ -1,6 +1,6 @@
 # For chapter authors: before-and-after board and lab experiments
 
-Plan: `.vibe/plans/03-drei-kapitel.md`. Valid once the plan is approved. Binding sources: `git fetch origin vorgaben`, then
+Plan: `.vibe/plans/03-drei-kapitel.md` (approved 2026-12-23; its rules apply). Binding sources: `git fetch origin vorgaben`, then
 `git show FETCH_HEAD:konzepte/epic/regeln.md` (and `konzepte/C-02-versuch.md`, `konzepte/daten/stoffe.yaml`).
 
 ## Vorher-Nachher-Tafel
@@ -58,51 +58,27 @@ Checked at 360 px: it fits only with exactly three columns and short headers and
 Every picture or table says its level first: "Stoff · …", "Teilchen · …" or "Formel · …" (English "Substance",
 "Particle", "Formula").
 
-## Lab experiment while C-02 (and C-01) are missing
+## Lab experiment
 
-Session #418 builds `VersuchAnzeige` (C-02) and `TeilchenAnzeige` (C-01); they arrive later on branch `vorgaben`.
-Do not build or imitate them (no component, no drawn apparatus, no step widget). Leave the spot open like this; the page
-must teach without the component:
+Show it with C-02 `VersuchAnzeige` (in `src/components/`); how, with YAML: `.vibe/notes/komponenten.md`.
 
 ```yaml
 - type: section
   id: versuch
   title: { de: Versuch, en: Experiment }
   blocks:
-    # OFFEN C-02 kupfer-schwefel (page reaktionen/reaktionen)
-    #   gefaess: reagenzglas; geraete: [gasbrenner]; sicherheit: [schutzbrille, abzug, ghs07]
-    #   schritt 1: inhalt: Kupferblech über Schwefelpulver; satz: "Unten liegt gelbes Pulver, darüber rötliches Blech."
-    #   schritt 2: inhalt: ...; satz: "..."
-    - type: figure
-      image: images/schutzbrille.svg
-      alt: { de: Zeichen „Schutzbrille tragen“, en: Sign “wear safety goggles” }
-      caption:
-        de: "Sicherheit: Schutzbrille. Den Versuch macht die Lehrkraft unter dem Abzug."
-        en: "Safety: goggles. The teacher does this experiment in a fume hood."
-      source: "https://commons.wikimedia.org/wiki/File:ISO_7010_M004.svg"
-      licence: gemeinfrei
-    - type: text
-      text:
-        de: |
-          **Das siehst du:**
-
-          1. Unten liegt gelbes Pulver, darüber rötliches Blech.
-          2. …
-        en: |
-          **What you see:**
-
-          1. …
+    - type: vue-component
+      component: VersuchAnzeige
+      props: # see komponenten.md
 ```
 
-- Marker: a comment line starting `# OFFEN C-02 <experiment-id>` (or `# OFFEN C-01 <id>`) with the props the component
-  will need. Also report it: to the coordinator, who lists it under "Open" in the plan.
-- The sentences name only what one sees (and balance or thermometer readings); the explanation follows in the next
-  sections.
-- Pictograms ready in `src/images/`: `schutzbrille.svg`, `ghs02.svg`, `ghs05.svg`, `ghs07.svg`, `ghs09.svg` (public
-  domain, Wikimedia Commons; sources in `konzepte/daten/piktogramme/nachweis.yaml`), each always with the word. Another
-  one: copy it from vorgaben.
-- No amounts or instructions for dangerous experiments.
-- The balance ("Waage") is #419's extension of C-02: it waits for C-02 too.
+- First a short story, then what one sees, then what one operates. The explanation follows in the next sections.
+- The sentences name only what one sees or hears (and balance or thermometer readings); "abgekühlt" is not observable.
+- Nothing C-02 or C-01 shows is drawn or built a second time. A missing part (C-02: stopper; C-01: collisions,
+  `regler`, stopwatch) is a task of the plan; until it is done, leave a comment `# OFFEN C-0x <id>` and report it.
+- Pictograms in `src/images/` for figures outside the component: `schutzbrille.svg`, `ghs02.svg`, `ghs05.svg`,
+  `ghs07.svg`, `ghs09.svg` (public domain; sources in `konzepte/daten/piktogramme/nachweis.yaml`), each with the word.
+- No amounts or instructions for dangerous experiments; Knallgas and fat fire are only shown.
 
 ## Parallel work
 

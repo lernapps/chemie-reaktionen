@@ -1,6 +1,6 @@
 # Chemie: Chemische Reaktionen
 
-Chemische Reaktionen erkennen und einfache Reaktionsgleichungen aufstellen, für Klasse 7 und 8: <https://lernapps.net/chemie-reaktionen/>. Teil von [lernapps.net](https://lernapps.net/).
+Chemische Reaktionen erkennen und einfache Reaktionsgleichungen aufstellen: <https://lernapps.net/chemie-reaktionen/>. Teil von [lernapps.net](https://lernapps.net/).
 
 Die App gehört zum Strang **Chemische Reaktion** der Lernlandkarte Chemie (`strand: chemie/chemische-reaktion`) und
 soll entlang dieses Strangs wachsen. Bisher hat sie zwei Übungsseiten im Kapitel `reaktionen` (Chemische Reaktionen;

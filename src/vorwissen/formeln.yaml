@@ -7,6 +7,10 @@ description:
   en: Every element has a symbol, every compound a formula. This is how you read them before you write reaction equations.
 recap: chemie/formeln-von-verbindungen
 blocks:
+  - type: text
+    text:
+      de: "Kannst du das schon? Ich kann die Formel einer Verbindung lesen und schreiben und sagen, welche Atome in welcher Anzahl enthalten sind."
+      en: "Can you do this already? I can read and write the formula of a compound and say which atoms it contains and how many."
   - type: section
     id: regel
     title:
@@ -25,7 +29,7 @@ blocks:
           de: Molekül
           en: Molecule
         explanation:
-          de: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wassermolekül.
+          de: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wasser-Molekül.
           en: A molecule is a small particle made of several joined atoms, for example a water molecule.
       - type: definition
         term:
