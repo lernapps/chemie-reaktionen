@@ -43,13 +43,15 @@ Warum läuft eine Reaktion im Warmen schneller ab? Teilchen stoßen öfter und h
 
 ### Warum
 
-Ein Knicklicht leuchtet in warmem Wasser heller als in Eiswasser. Sein Licht kommt von einer Reaktion. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.
+Vielleicht hast du schon gesehen, wie eine Brausetablette im Wasser sprudelt. Im Labor willst du für dein Laborbuch, das Heft für deine Versuche, herausfinden, ob die Temperatur des Wassers dabei eine Rolle spielt.
+
+Eine Tablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.
 
 **Vermute und merk es dir:** In welchem Wasser ist die Tablette zuerst weg, und wie viel früher?
 
 Interaktiv: Bild: In kaltem Wasser (10 °C) löst sich eine Brausetablette in 90 Sekunden auf, in warmem Wasser (40 °C) in 30 Sekunden. Beispielwerte.
 
-Zu deiner Vermutung: Im warmen Wasser war die Tablette nach 30 statt nach 90 Sekunden weg, also 60 Sekunden früher (Beispielwerte).
+Zu deiner Vermutung: Im warmen Wasser war die Tablette nach 30 statt nach 90 Sekunden weg, also 60 Sekunden früher (Beispielwerte). Auch ein Knicklicht zeigt das: Sein Licht kommt von einer Reaktion, und in warmem Wasser leuchtet es heller als in Eiswasser.
 
 ### Regel
 

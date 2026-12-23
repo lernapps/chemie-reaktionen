@@ -43,7 +43,9 @@ Eine Reaktionsgleichung zeigt, welche Stoffe reagieren. Auf beiden Seiten müsse
 
 ### Warum
 
-Du hast gesehen, wie Stahlwolle schwerer wird, weil sie Sauerstoff aufnimmt. Wie viel Sauerstoff zu wie viel Eisen gehört, sagt eine Wortgleichung nicht.
+Stell dir vor, im Labor verbrennt Eisen und nimmt dabei Sauerstoff aus der Luft auf. In deinem Laborbuch, dem Heft für deine Versuche, willst du festhalten, wie viel Sauerstoff zu wie viel Eisen gehört.
+
+Eine Wortgleichung, also die Reaktion in Worten, sagt das nicht.
 
 Mit einer Reaktionsgleichung beschreibst du eine Reaktion kurz und genau: Welche Stoffe gehen hinein, welche kommen heraus und in welchem Verhältnis.
 

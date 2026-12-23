@@ -43,7 +43,9 @@ Verbrennung ist eine Reaktion mit Sauerstoff. Feuer braucht Brennstoff, Sauersto
 
 ### Warum
 
-In der Fachraumstunde stehen zwei brennende Kerzen auf dem Tisch. Die Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht.
+Eine brennende Kerze kennst du sicher. Im Labor stehen heute zwei davon auf dem Tisch, und du schaust genau hin, für dein Laborbuch, das Heft für deine Versuche.
+
+Eine Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht.
 
 **Vermute und merk es dir:** Was fehlt der einen?
 

@@ -43,7 +43,9 @@ Blaues Kupfersulfat wird weiß und wieder blau, Wasser lässt sich zerlegen und 
 
 ### Versuch
 
-In deinem Laborbuch steht ein neuer Eintrag: Eine Lehrkraft erhitzt blaue Kristalle. Sie heißen Kupfersulfat. Nach dieser Seite kannst du prüfen, ob sich eine chemische Reaktion rückgängig machen lässt. Mach den Versuch nicht zu Hause.
+Ein gekochtes Ei wird nie wieder roh. Im Labor, wo du deine Versuche in dein Laborbuch schreibst, untersuchst du heute, ob das bei jeder Veränderung so ist.
+
+Nach dieser Seite kannst du prüfen, ob sich eine chemische Reaktion rückgängig machen lässt. Eine Lehrkraft erhitzt blaue Kristalle. Sie heißen Kupfersulfat. Mach den Versuch nicht zu Hause.
 
 **Vermute und merk es dir:** Was passiert, wenn auf das erhitzte Pulver wieder Wasser tropft?
 

@@ -43,7 +43,9 @@ In a change of state the substance stays the same; in a chemical reaction a new 
 
 ### Experiment
 
-Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.
+Imagine you are in a lab and write your experiments into your lab notebook, the book for them. Today one thing suddenly looks quite different, and another seems to vanish.
+
+After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.
 
 **Make a guess and remember it:** What is in the beaker when the wax is cool again?
 

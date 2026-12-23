@@ -43,7 +43,9 @@ A reaction equation shows which substances react. There must be the same number 
 
 ### Why
 
-You saw steel wool get heavier because it takes up oxygen. A word equation does not say how much oxygen belongs to how much iron.
+Imagine iron burns in a lab and takes up oxygen from the air. In your lab notebook, the book for your experiments, you want to record how much oxygen belongs to how much iron.
+
+A word equation, that is the reaction in words, does not say this.
 
 With a reaction equation you describe a reaction briefly and precisely: which substances go in, which come out and in which ratio.
 

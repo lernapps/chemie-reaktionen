@@ -43,7 +43,9 @@ Farbe, Gas, Wärme oder Licht können auf eine chemische Reaktion hinweisen. Sic
 
 ### Versuch
 
-Du führst ein Laborbuch. Dein erster Eintrag: Im Fachraum erhitzt eine Lehrkraft Kupfer und Schwefel. Nach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause.
+Chemie findet oft in einem Labor statt, einem Raum für Versuche. Stell dir vor, du arbeitest dort und schreibst in ein Heft, was du siehst: dein Laborbuch. Heute erhitzt eine Lehrkraft Kupfer und gelben Schwefel in einem Reagenzglas, einem Glasröhrchen. Du willst herausfinden, ob dabei etwas Neues entsteht.
+
+Nach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause.
 
 **Vermute und merk es dir:** Was liegt am Ende im Reagenzglas?
 

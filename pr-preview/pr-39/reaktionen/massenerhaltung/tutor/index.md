@@ -43,7 +43,9 @@ Bei einer Reaktion bleibt die Gesamtmasse gleich. Das zeigt ein Versuch mit der 
 
 ### Versuch
 
-Dein Laborbuch fragt heute: Wird ein Stoff bei einer Reaktion schwerer oder leichter? Nach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.
+Stell dir vor, du stehst im Labor an einer Waage und schreibst in dein Laborbuch, das Heft für deine Versuche. Du willst wissen: Wird etwas bei einer chemischen Reaktion schwerer oder leichter?
+
+Nach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.
 
 **Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?
 

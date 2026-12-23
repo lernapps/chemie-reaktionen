@@ -43,9 +43,11 @@ Eine Wortgleichung sagt kurz, welche Stoffe zu welchen neuen Stoffen reagieren.
 
 ### Warum
 
-Die Lehrkraft hält ein silbriges Magnesiumband in die Flamme. Es verbrennt mit grellem weißem Licht, in das man nicht schauen darf. Zurück bleibt ein weißes Pulver. Diesen Versuch machst du nicht selbst.
+Stell dir vor, du bist im Labor und schreibst in dein Laborbuch, das Heft für deine Versuche, was du siehst. Heute hält eine Lehrkraft ein silbriges Band aus Magnesium, einem Metall, in eine Flamme.
 
-Dein Laborbuch soll festhalten, was geschehen ist. Ganze Sätze werden bei vielen Versuchen lang. Gesucht ist eine kurze Schreibweise, die jeder gleich liest.
+Das Band verbrennt mit grellem weißem Licht, in das man nicht schauen darf. Zurück bleibt ein weißes Pulver. Diesen Versuch machst du nicht selbst.
+
+Dein Eintrag soll festhalten, was geschehen ist. Ganze Sätze werden bei vielen Versuchen lang. Gesucht ist eine kurze Schreibweise, die jeder gleich liest.
 
 **Vermute und merk es dir:** Wie könnte man das in einer Zeile schreiben?
 

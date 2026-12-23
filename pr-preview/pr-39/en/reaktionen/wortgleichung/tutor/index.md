@@ -43,9 +43,11 @@ A word equation says briefly which substances react to form which new substances
 
 ### Why
 
-The teacher holds a silvery magnesium ribbon into a flame. It burns with a glaring white light that you must not look into. A white powder is left. Do not do this experiment yourself.
+Imagine you are in a lab and write what you see into your lab notebook, the book for your experiments. Today a teacher holds a silvery ribbon of magnesium, a metal, into a flame.
 
-Your lab notebook should record what happened. Full sentences get long with many experiments. You need a short notation that everyone reads the same way.
+The ribbon burns with a glaring white light that you must not look into. A white powder is left. Do not do this experiment yourself.
+
+Your entry should record what happened. Full sentences get long with many experiments. You need a short notation that everyone reads the same way.
 
 **Make a guess and remember it:** How could you write this in one line?
 

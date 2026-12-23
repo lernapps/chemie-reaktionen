@@ -43,7 +43,9 @@ Blue copper sulfate turns white and blue again, water can be split and formed ag
 
 ### Experiment
 
-There is a new entry in your lab notebook: a teacher heats blue crystals. They are called copper sulfate. After this page you can check whether a chemical reaction can be reversed. Do not do this experiment at home.
+A boiled egg never becomes raw again. In the lab, where you write your experiments into your lab notebook, you examine today whether this is so for every change.
+
+After this page you can check whether a chemical reaction can be reversed. A teacher heats blue crystals. They are called copper sulfate. Do not do this experiment at home.
 
 **Make a guess and remember it:** What happens when water drips onto the heated powder again?
 
