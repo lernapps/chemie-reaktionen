@@ -29,3 +29,12 @@ Glossar: hier stehen „Chemische Reaktion“, „Ausgangsstoff“, „Produkt�
 - **Unbelegt:** „Das Kupfer glüht auf“.
 - Farbe und Form: Wikipedia Kupfer, Kupfer(I)- und Kupfer(II)-sulfid; Silberlöffel: Wikipedia Silbersulfid
   (Eigelb als Auslöser ist nicht belegt).
+
+## Aus dem Lerner-Check
+
+- Keine Aufgabe, die Alltagswissen oder Abschreiben der Regel löst: neuer Fall, Ablenker sind Fehlvorstellungen.
+- Aufgaben dürfen einander nicht die Antwort verraten (gleiches Beispiel in zwei Übungen).
+- Jedes Wort und Zeichen (+, →, Ebenen-Marke, Fachbegriff) vor oder bei der ersten Verwendung erklären.
+- Sätze nach dem Versuch nennen nur, was Bild und Satz wirklich zeigen.
+- Zuordnen: rechte Seite höchstens etwa 25 Zeichen, sonst bei 360 px abgeschnitten.
+- YAML: Texte mit „: “ in Anführungszeichen setzen.
