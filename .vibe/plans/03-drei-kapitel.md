@@ -6,9 +6,9 @@ archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
-prePushFailures: 0
+prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Increment: drei-kapitel
@@ -224,14 +224,14 @@ Reaktion, Reaktionsgeschwindigkeit.
 ### Tasks
 
 - [x] (skipped: branch is work (epic rules §6, orchestrator); no increment/ branch) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: already at tooling 0.27.0 (commit d99534c)) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice kennzeichen-chemischer-reaktionen: versuch and Tafel on reaktionen/reaktionen (pattern page, learner check). Sub-agent chapter 1
+- [x] Slice kennzeichen-chemischer-reaktionen: versuch and Tafel on reaktionen/reaktionen (pattern page, learner check). Sub-agent chapter 1
 - [ ] Slice reaktion-oder-zustandsaenderung: Tafel on reaktionen/zustandsaenderung. Sub-agent chapter 1
 - [ ] Slice wortgleichung: new page reaktionen/wortgleichung. Sub-agent chapter 1
 - [ ] Slice massenerhaltung: balance experiment on reaktionen/massenerhaltung, open spot C-02. Sub-agent chapter 1
