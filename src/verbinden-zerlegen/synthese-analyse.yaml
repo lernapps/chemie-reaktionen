@@ -18,8 +18,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Neuer Eintrag im Laborbuch: Eine Lehrkraft erhitzt dunkelbraunes Silberoxid im Reagenzglas. Über das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.\n\n**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?"
-          en: "A new entry in your lab notebook: a teacher heats dark brown silver oxide in a test tube. Above it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life.\n\n**Make a guess and remember it:** Does heating form one new substance, or several?"
+          de: "Stell dir vor, du bist im Labor und schreibst in dein Laborbuch, das Heft für deine Versuche. Heute erhitzt eine Lehrkraft dunkelbraunes Silberoxid in einem Reagenzglas, einem Glasröhrchen.\n\nÜber das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.\n\n**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?"
+          en: "Imagine you are in a lab and write into your lab notebook, the book for your experiments. Today a teacher heats dark brown silver oxide in a test tube, a small glass tube.\n\nAbove it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life.\n\n**Make a guess and remember it:** Does heating form one new substance, or several?"
       - type: vue-component
         component: VersuchAnzeige
         props:

@@ -135,6 +135,17 @@ Definition von Verdunsten; Zielsatz auf Umkehrbarkeit ergänzt.
 
 Diese neuen Stellen hat kein Lernprüfer angesehen.
 
+## Einstiege
+
+Alle neun Lernseiten holen jetzt ab, bevor sie ins Thema gehen (Nachtrag 4), Deutsch und Englisch. Welt und Rolle
+gehen durch: du bist im Labor und schreibst in dein Laborbuch. Alt und neu: `.vibe/notes/einstiege.md`.
+
+- Die erste Lernseite geht alle vier Schritte, die übrigen knüpfen mit ein bis zwei Sätzen an. Wiederholungen
+  bleiben ohne Welt und Rolle.
+- Die Einleitung der App beginnt mit Kerze und Nagel statt mit der Fachfrage.
+- Temperatur und Geschwindigkeit: Der Satz zum Knicklicht verriet die Vermutung und steht jetzt nach dem Versuch.
+- Übungen, ids und Fachinhalt sind unverändert. Die Prüfung als Neuling (Nachtrag 4) steht noch aus.
+
 ## Ungeprüft und unbelegt
 
 - **Beispielwerte, nicht gemessen:** alle Massen; 90 s / 30 s bei 10 °C / 40 °C (Brausetablette); Zeiten des

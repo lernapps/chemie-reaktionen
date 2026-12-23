@@ -13,8 +13,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Ein Knicklicht leuchtet in warmem Wasser heller als in Eiswasser. Sein Licht kommt von einer Reaktion. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.\n\n**Vermute und merk es dir:** In welchem Wasser ist die Tablette zuerst weg, und wie viel früher?"
-          en: "A glow stick shines brighter in warm water than in ice water. Its light comes from a reaction. A new experiment for your lab notebook: an effervescent tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water.\n\n**Make a guess and remember it:** In which water is the tablet gone first, and how much sooner?"
+          de: "Vielleicht hast du schon gesehen, wie eine Brausetablette im Wasser sprudelt. Im Labor willst du für dein Laborbuch, das Heft für deine Versuche, herausfinden, ob die Temperatur des Wassers dabei eine Rolle spielt.\n\nEine Tablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.\n\n**Vermute und merk es dir:** In welchem Wasser ist die Tablette zuerst weg, und wie viel früher?"
+          en: "Perhaps you have seen an effervescent tablet fizz in water. In the lab you want to find out, for your lab notebook, the book for your experiments, whether the temperature of the water matters.\n\nA tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water.\n\n**Make a guess and remember it:** In which water is the tablet gone first, and how much sooner?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -57,8 +57,8 @@ blocks:
           en: "Picture: in cold water (10 °C) an effervescent tablet is gone after 90 seconds, in warm water (40 °C) after 30 seconds. Example values."
       - type: text
         text:
-          de: "Zu deiner Vermutung: Im warmen Wasser war die Tablette nach 30 statt nach 90 Sekunden weg, also 60 Sekunden früher (Beispielwerte)."
-          en: "About your guess: in warm water the tablet was gone after 30 instead of 90 seconds, so 60 seconds sooner (example values)."
+          de: "Zu deiner Vermutung: Im warmen Wasser war die Tablette nach 30 statt nach 90 Sekunden weg, also 60 Sekunden früher (Beispielwerte). Auch ein Knicklicht zeigt das: Sein Licht kommt von einer Reaktion, und in warmem Wasser leuchtet es heller als in Eiswasser."
+          en: "About your guess: in warm water the tablet was gone after 30 instead of 90 seconds, so 60 seconds sooner (example values). A glow stick shows this too: its light comes from a reaction, and it shines brighter in warm water than in ice water."
   - type: section
     id: regel
     title: { de: Regel, en: Rule }

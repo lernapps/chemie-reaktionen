@@ -54,6 +54,15 @@ Je Seite ein Baustein, Datei `src/<kapitel>/<seite>.yaml`. Pages, files and stat
 - No trivial exercises; feedback names the error and the way, never the result. No numbers in `ordering` options.
 - Dangerous experiments: no amounts, no instructions.
 
+## Openings (rules, addendum 4; `konzepte/epic/einstieg.md` on `vorgaben`)
+
+- Pick the learner up before the topic: world, role, thing, question; introduce a word before using it.
+- World and role of this app: you are in a lab and write your experiments into your lab notebook, "das Heft für deine
+  Versuche"; a teacher shows the experiments. Every opening is understandable on its own.
+- First learning page (`reaktionen`): all four steps, 3 to 5 short sentences. Other pages: 1 to 2 sentences. Recap
+  pages: no world, no role.
+- Learning goal after the world. No opening reveals the result of a guess. Danger notes stay at the experiment.
+
 ## Spelling
 
 Iod, Oxid, Cobalt, Bismut, Calcium; Kochsalz (Natriumchlorid) once, then one name; alkalisch (solution), Base

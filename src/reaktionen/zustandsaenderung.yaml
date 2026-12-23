@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Dein Laborbuch bekommt zwei neue Einträge: In beiden Versuchen scheint etwas zu verschwinden oder sich zu verwandeln. Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen.\n\n**Vermute und merk es dir:** Was liegt im Glas, wenn das Wachs wieder kalt ist?"
-          en: "Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.\n\n**Make a guess and remember it:** What is in the beaker when the wax is cool again?"
+          de: "Stell dir vor, du bist im Labor und schreibst deine Versuche in dein Laborbuch, das Heft dafür. Heute sieht etwas auf einmal ganz anders aus, und etwas anderes scheint zu verschwinden.\n\nNach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen.\n\n**Vermute und merk es dir:** Was liegt im Glas, wenn das Wachs wieder kalt ist?"
+          en: "Imagine you are in a lab and write your experiments into your lab notebook, the book for them. Today one thing suddenly looks quite different, and another seems to vanish.\n\nAfter this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.\n\n**Make a guess and remember it:** What is in the beaker when the wax is cool again?"
       - type: vue-component
         component: VersuchAnzeige
         props:

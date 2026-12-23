@@ -21,8 +21,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Dein Laborbuch fragt heute: Wird ein Stoff bei einer Reaktion schwerer oder leichter? Nach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.\n\n**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?"
-          en: "Today your lab notebook asks: does matter get heavier or lighter in a reaction? After this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself.\n\n**Make a guess and remember it:** What does the balance show after burning?"
+          de: "Stell dir vor, du stehst im Labor an einer Waage und schreibst in dein Laborbuch, das Heft für deine Versuche. Du willst wissen: Wird etwas bei einer chemischen Reaktion schwerer oder leichter?\n\nNach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.\n\n**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?"
+          en: "Imagine you are at a balance in a lab and write into your lab notebook, the book for your experiments. You want to know: does something get heavier or lighter in a chemical reaction?\n\nAfter this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself.\n\n**Make a guess and remember it:** What does the balance show after burning?"
       - type: vue-component
         component: VersuchAnzeige
         props:
