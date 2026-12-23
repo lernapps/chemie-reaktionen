@@ -34,7 +34,7 @@ Ein Versuch nutzt ein Gefäß und höchstens zwei Messgeräte. Zwei Gefäße mit
 | `texte` | `{ bild, ebene, schritt, zurueck, weiter, sicherheit, … }`, Pflicht | alle Wörter, auch je Gerät; Liste in der Kopiervorlage |
 | `skala` | `{ von, bis }`, optional | Thermometer, sonst −20 bis 120 °C |
 
-Die [Kopiervorlage](komponenten/C-02/README.md) kann erst `becherglas` und `reagenzglas`; bei `sicherheit` fehlen `ghs01`,
+Die [Kopiervorlage](komponenten/C-02/README.md) kann `becherglas`, `reagenzglas` und `erlenmeyerkolben` (keine Schale); bei `sicherheit` fehlen `ghs01`,
 `ghs04`, `ghs06`, `ghs08` und `ghs09`.
 
 **Größe:** höchstens 20 kB gzip. Reicht das nicht, werden die Geräte auf zwei Komponenten verteilt. Beim ersten Bau messen.
