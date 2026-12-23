@@ -6,9 +6,9 @@ archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
-prePushFailures: 2
+prePushFailures: 3
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 7, explainer-readable-without-js: 1 }
+failedChecks: { accessible: 1, checks-pass: 7, explainer-readable-without-js: 1, pages-reachable: 1 }
 ---
 
 # Increment: drei-kapitel
@@ -232,9 +232,9 @@ Reaktion, Reaktionsgeschwindigkeit.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Slice kennzeichen-chemischer-reaktionen: versuch and Tafel on reaktionen/reaktionen (pattern page, learner check). Sub-agent chapter 1
-- [ ] Slice reaktion-oder-zustandsaenderung: Tafel on reaktionen/zustandsaenderung. Sub-agent chapter 1
-- [ ] Slice wortgleichung: new page reaktionen/wortgleichung. Sub-agent chapter 1
-- [ ] Slice massenerhaltung: balance experiment on reaktionen/massenerhaltung, open spot C-02. Sub-agent chapter 1
+- [x] Slice reaktion-oder-zustandsaenderung: Tafel on reaktionen/zustandsaenderung. Sub-agent chapter 1
+- [x] Slice wortgleichung: new page reaktionen/wortgleichung. Sub-agent chapter 1
+- [x] Slice massenerhaltung: balance experiment on reaktionen/massenerhaltung, open spot C-02. Sub-agent chapter 1
 - [x] Slice recap verbinden-zerlegen/vorwissen-elemente and synthese-und-analyse page. Sub-agent chapter 2
 - [x] Slice verbrennung page. Sub-agent chapter 2
 - [x] Slice umkehrbarkeit page. Sub-agent chapter 3

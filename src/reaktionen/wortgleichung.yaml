@@ -1,22 +1,237 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-# STUB: the chapter author replaces this whole file (plan 03). The stub exercise id must not survive.
 title:
   de: Die Wortgleichung
   en: The word equation
-competencies: [wortgleichung]
+description:
+  de: Eine Wortgleichung sagt kurz, welche Stoffe zu welchen neuen Stoffen reagieren.
+  en: A word equation says briefly which substances react to form which new substances.
+competencies:
+  - wortgleichung
 blocks:
+  - type: section
+    id: warum
+    title:
+      de: Warum
+      en: Why
+    blocks:
+      - type: text
+        text:
+          de: |-
+            Die Lehrkraft hält ein silbriges Magnesiumband in die Flamme. Es verbrennt mit grellem weißem Licht, in das man nicht schauen darf. Zurück bleibt ein weißes Pulver. Diesen Versuch machst du nicht selbst.
+
+            Dein Laborbuch soll festhalten, was geschehen ist. Ganze Sätze werden bei vielen Versuchen lang. Gesucht ist eine kurze Schreibweise, die jeder gleich liest.
+          en: |-
+            The teacher holds a silvery magnesium ribbon into a flame. It burns with a glaring white light that you must not look into. A white powder is left. Do not do this experiment yourself.
+
+            Your lab notebook should record what happened. Full sentences get long with many experiments. You need a short notation that everyone reads the same way.
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: definition
+        term:
+          de: Wortgleichung
+          en: Word equation
+        explanation:
+          de: Eine Wortgleichung nennt links vom Pfeil die Ausgangsstoffe und rechts die Produkte. Mehrere Stoffe auf einer Seite verbindet ein +.
+          en: A word equation names the starting substances to the left of the arrow and the products to the right. A + joins several substances on one side.
+      - type: text
+        text:
+          de: "Lies den Pfeil als „reagieren zu“ (bei einem Ausgangsstoff: „reagiert zu“). Er ist kein Gleichheitszeichen: Er zeigt die Richtung von vorher nach nachher. In die Gleichung kommen nur Stoffe. Licht, Wärme, Brenner und Gefäß sind keine Stoffe."
+          en: "Read the arrow as “react to form”. It is not an equals sign: it shows the direction from before to after. Only substances go into the equation. Light, heat, burner and vessel are not substances."
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Von der Tafel zur Wortgleichung
+          en: From the board to the word equation
+        blocks:
+          - type: table
+            caption:
+              de: "Stoff · Vorher-Nachher-Tafel: Magnesium verbrennt"
+              en: "Substance · before-and-after board: magnesium burns"
+            header:
+              - de: Was
+                en: What
+              - de: Vorher
+                en: Before
+              - de: Nachher
+                en: After
+            rowHeaders: true
+            rows:
+              - - de: Name
+                  en: Name
+                - de: |-
+                    Magne­sium\
+                    Sauer­stoff
+                  en: |-
+                    magne­sium\
+                    oxygen
+                - de: Magne­sium­oxid
+                  en: magne­sium oxide
+              - - de: Farbe
+                  en: Colour
+                - de: |-
+                    silbrig\
+                    farblos
+                  en: |-
+                    silvery\
+                    colourless
+                - de: weiß
+                  en: white
+              - - de: Zustand
+                  en: State
+                - de: |-
+                    fest\
+                    Gas
+                  en: |-
+                    solid\
+                    gas
+                - de: fest
+                  en: solid
+          - type: text
+            text:
+              de: "**Wortgleichung:** Magnesium + Sauerstoff → Magnesiumoxid"
+              en: "**Word equation:** magnesium + oxygen → magnesium oxide"
+          - type: text
+            text:
+              de: Den Sauerstoff aus der Luft siehst du nicht. Er ist trotzdem ein Ausgangsstoff, denn ohne ihn brennt das Band nicht. Das Licht steht nicht in der Gleichung.
+              en: You cannot see the oxygen from the air. It is still a starting substance, because without it the ribbon does not burn. The light is not in the equation.
   - type: section
     id: uebung
     title:
       de: Übung
       en: Practice
     blocks:
-      - type: true-false
-        id: stub-wortgleichung
+      - type: single-choice
+        id: gleichung-wahl
         text:
-          de: Diese Seite wird noch gebaut.
-          en: This page is still being built.
-        answer: true
+          de: Holzkohle (Kohlenstoff) glüht in Sauerstoff hell auf. Danach ist die Kohle weg, und im Gefäß ist das Gas Kohlenstoffdioxid. Welche Wortgleichung passt?
+          en: Charcoal (carbon) glows brightly in oxygen. Afterwards the charcoal is gone and the vessel holds the gas carbon dioxide. Which word equation fits?
+        options:
+          - text:
+              de: Kohlenstoff + Sauerstoff → Kohlenstoffdioxid
+              en: carbon + oxygen → carbon dioxide
+            correct: true
+            info:
+              de: Beide Ausgangsstoffe links, das Produkt rechts.
+              en: Both starting substances on the left, the product on the right.
+          - text:
+              de: Kohlenstoffdioxid → Kohlenstoff + Sauerstoff
+              en: carbon dioxide → carbon + oxygen
+            correct: false
+            info:
+              de: So herum wäre Kohlenstoffdioxid vorher da gewesen. Der Pfeil zeigt von vorher nach nachher.
+              en: This way round carbon dioxide would have been there before. The arrow points from before to after.
+          - text:
+              de: Kohlenstoff → Kohlenstoffdioxid + Licht
+              en: carbon → carbon dioxide + light
+            correct: false
+            info:
+              de: Licht ist kein Stoff, und ein Ausgangsstoff fehlt.
+              en: Light is not a substance, and one starting substance is missing.
+          - text:
+              de: Kohlenstoff + Kohlenstoffdioxid → Sauerstoff
+              en: carbon + carbon dioxide → oxygen
+            correct: false
+            info:
+              de: "Frage bei jedem Stoff: War er vorher da oder erst nachher?"
+              en: "Ask for each substance: was it there before or only afterwards?"
         explanation:
-          de: Sie ist ein Platzhalter.
-          en: It is a placeholder.
+          de: Links stehen die Stoffe von vorher, auch das unsichtbare Gas. Rechts steht der neue Stoff. Das Glühen ist kein Stoff.
+          en: The substances from before go on the left, the invisible gas included. The new substance goes on the right. The glow is not a substance.
+        links:
+          - title:
+              de: Chemische Reaktion (Wikipedia)
+              en: Chemical reaction (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Chemische_Reaktion
+      - type: multiple-choice
+        id: linke-seite
+        text:
+          de: „In einer Flamme reagiert das Gas Methan mit Sauerstoff. Es wird heiß und hell, und es entstehen Kohlenstoffdioxid und Wasser.“ Was steht in der Wortgleichung links vom Pfeil?
+          en: “In a flame the gas methane reacts with oxygen. It gets hot and bright, and carbon dioxide and water are formed.” What goes to the left of the arrow in the word equation?
+        options:
+          - text:
+              de: Methan
+              en: methane
+            correct: true
+            info:
+              de: Methan ist vor der Reaktion da und wird verbraucht.
+              en: Methane is there before the reaction and is used up.
+          - text:
+              de: Sauerstoff
+              en: oxygen
+            correct: true
+            info:
+              de: Sauerstoff wird mit verbraucht, auch wenn man ihn nicht sieht.
+              en: Oxygen is used up too, even though you cannot see it.
+          - text:
+              de: Wärme
+              en: heat
+            correct: false
+            info:
+              de: Wärme wird abgegeben, ist aber kein Stoff.
+              en: Heat is given off, but it is not a substance.
+          - text:
+              de: Wasser
+              en: water
+            correct: false
+            info:
+              de: Wasser entsteht erst bei der Reaktion.
+              en: Water is only formed in the reaction.
+        explanation:
+          de: Links stehen nur die Ausgangsstoffe. Produkte kommen nach rechts, Licht und Wärme sind keine Stoffe.
+          en: Only the starting substances go on the left. Products go on the right; light and heat are not substances.
+        links:
+          - title:
+              de: Chemische Reaktion (Wikipedia)
+              en: Chemical reaction (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Chemische_Reaktion
+      - type: true-false
+        id: pfeil-richtung
+        text:
+          de: "Die Wortgleichung „Quecksilberoxid → Quecksilber + Sauerstoff“ sagt: Aus zwei Stoffen entsteht ein neuer."
+          en: "The word equation “mercury oxide → mercury + oxygen” says: two substances form one new substance."
+        answer: false
+        explanation:
+          de: Links vom Pfeil steht nur ein Stoff, rechts stehen zwei. Aus Quecksilberoxid entstehen also zwei neue Stoffe.
+          en: There is only one substance to the left of the arrow and two to the right. So mercury oxide forms two new substances.
+        links:
+          - title:
+              de: Chemische Reaktion (Wikipedia)
+              en: Chemical reaction (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Chemische_Reaktion
+      - type: ordering
+        id: gleichung-bauen
+        text:
+          de: Du willst zu einem Versuch die Wortgleichung aufschreiben. Bringe die Schritte in eine sinnvolle Reihenfolge.
+          en: You want to write the word equation for an experiment. Put the steps in a sensible order.
+        items:
+          - de: Vorher-Stoffe notieren
+            en: Note what is there
+          - de: Nachher-Stoffe prüfen
+            en: Check what is new
+          - de: "Links: Stoffe mit +"
+            en: "Left side, with +"
+          - de: Pfeil setzen
+            en: Set the arrow
+          - de: "Rechts: Produkte"
+            en: "Right: products"
+        explanation:
+          de: "Erst untersuchst du, was vorher und was nachher da ist. Danach schreibst du in Leserichtung: Ausgangsstoffe, Pfeil, Produkte."
+          en: "First you find out what is there before and after. Then you write in reading direction: starting substances, arrow, products."
+        links:
+          - title:
+              de: Chemische Reaktion (Wikipedia)
+              en: Chemical reaction (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Chemische_Reaktion
+      - type: text
+        text:
+          de: "Du kannst Reaktionen jetzt in Worten notieren. Offen ist: Geht dabei Stoff verloren? Das zeigt die [Waage](/reaktionen/massenerhaltung/)."
+          en: "You can now note reactions in words. Open question: is any matter lost? The [balance](/reaktionen/massenerhaltung/) shows it."
