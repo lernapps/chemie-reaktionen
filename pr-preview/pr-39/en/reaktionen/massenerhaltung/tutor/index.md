@@ -81,6 +81,8 @@ The 0.8 g have not vanished. Solution here means the water together with the sub
 
 ### Practice
 
+Picture: Hazard sign: red-bordered diamond with an exclamation mark. Caption: Substance · Silver nitrate solution (0.1 mol/L) irritates skin and eyes and harms water life. All residues go into a collection container, not down the sink.
+
 - Exercise `waage-niederschlag` (below)
 
 - Exercise `kerze-waage` (below)
@@ -97,7 +99,7 @@ Mass checked, entry done. The page reaction equations shows how to write reactio
 
 ### Exercise waage-niederschlag
 
-- Task: A teacher puts an open glass of silver nitrate solution and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)
+- Task: A teacher puts an open glass of silver nitrate solution (0.1 mol/L) and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ More than before, because a solid has formed. – The solid formed from substances that were already on the balance. Nothing came from outside.

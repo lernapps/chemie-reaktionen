@@ -63,7 +63,7 @@ Zu deiner Vermutung: Bei der Tablette entsteht ein neuer Stoff. Beide Male verä
 
 - **Zustandsänderung**: Bei einer Zustandsänderung wie Schmelzen, Erstarren, Verdampfen oder Verdunsten bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
 
-- **Verdunsten**: Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei einer Pfütze. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe.
+- **Verdunsten**: Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei nasser Wäsche, die trocknet. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe.
 
 Frage immer: Ist nachher noch derselbe Stoff da? Wenn ja, war es eine Zustandsänderung. Wenn ein Stoff mit neuem Steckbrief da ist, war es eine chemische Reaktion. „Lässt sich umkehren“ reicht als Prüfung nicht: Manche Reaktionen lassen sich auch umkehren.
 

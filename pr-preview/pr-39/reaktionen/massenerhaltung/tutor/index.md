@@ -81,6 +81,8 @@ Die 0,8 g sind nicht verschwunden. Mit Lösung ist hier das Wasser samt den dari
 
 ### Übung
 
+Bild: Gefahrenzeichen: rot umrandete Raute mit Ausrufezeichen. Bildunterschrift: Stoff · Silbernitrat-Lösung (0,1 mol/L) reizt Haut und Augen und schadet Wasserlebewesen. Alle Reste kommen in einen Sammelbehälter, nicht in den Ausguss.
+
 - Aufgabe `waage-niederschlag` (unten)
 
 - Aufgabe `kerze-waage` (unten)
@@ -97,7 +99,7 @@ Masse geprüft, Eintrag fertig. Wie man Reaktionen auch mit Formeln schreibt, ze
 
 ### Aufgabe waage-niederschlag
 
-- Aufgabe: Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)
+- Aufgabe: Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung (0,1 mol/L) und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mehr als vorher, weil ein Feststoff entstanden ist. – Der Feststoff ist aus Stoffen entstanden, die schon auf der Waage lagen. Es kam nichts von außen dazu.

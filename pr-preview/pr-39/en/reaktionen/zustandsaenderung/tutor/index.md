@@ -63,7 +63,7 @@ About your guess: the tablet forms a new substance. Both times something changes
 
 - **Change of state**: In a change of state such as melting, solidifying, boiling or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
 
-- **Evaporation**: Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as in a puddle. In boiling, the boiling point is reached. Both times the substance stays the same.
+- **Evaporation**: Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as with wet laundry that dries. In boiling, the boiling point is reached. Both times the substance stays the same.
 
 Always ask: is it still the same substance afterwards? If so, it was a change of state. If there is a substance with a new profile, it was a chemical reaction. “Can be reversed” is not enough as a test: some reactions can be reversed too.
 
