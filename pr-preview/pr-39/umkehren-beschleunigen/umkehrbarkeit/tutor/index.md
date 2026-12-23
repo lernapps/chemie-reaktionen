@@ -43,7 +43,7 @@ Blaues Kupfersulfat wird weiß und wieder blau, Wasser lässt sich zerlegen und 
 
 ### Versuch
 
-Ein gekochtes Ei wird nie wieder roh. Im Labor, wo du deine Versuche in dein Laborbuch schreibst, untersuchst du heute, ob das bei jeder Veränderung so ist.
+Ein gekochtes Ei wird nicht wieder roh. Ist das bei jeder Veränderung so? Im Labor prüfst du das für dein Laborbuch.
 
 Nach dieser Seite kannst du prüfen, ob sich eine chemische Reaktion rückgängig machen lässt. Eine Lehrkraft erhitzt blaue Kristalle. Sie heißen Kupfersulfat. Mach den Versuch nicht zu Hause.
 

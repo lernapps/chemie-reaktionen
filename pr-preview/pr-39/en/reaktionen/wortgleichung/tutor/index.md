@@ -43,7 +43,7 @@ A word equation says briefly which substances react to form which new substances
 
 ### Why
 
-Imagine you are in a lab and write what you see into your lab notebook, the book for your experiments. Today a teacher holds a silvery ribbon of magnesium, a metal, into a flame.
+In the lab you write your experiments into your lab notebook. Today a teacher holds a ribbon of magnesium into a flame. Magnesium is a metal.
 
 The ribbon burns with a glaring white light that you must not look into. A white powder is left. Do not do this experiment yourself.
 

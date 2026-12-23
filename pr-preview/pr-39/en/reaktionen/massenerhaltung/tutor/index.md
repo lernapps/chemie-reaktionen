@@ -43,9 +43,9 @@ In a reaction the total mass stays the same. A balance experiment in a closed ve
 
 ### Experiment
 
-Imagine you are at a balance in a lab and write into your lab notebook, the book for your experiments. You want to know: does something get heavier or lighter in a chemical reaction?
+In the lab there is a balance today. In a chemical reaction new substances are formed. Does something get heavier or lighter then? You write it into your lab notebook.
 
-After this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself.
+After this page you can show with an experiment what happens to the mass. You can also explain it. First a teacher burns steel wool. It is made of thin threads of iron. Do not do this experiment yourself.
 
 **Make a guess and remember it:** What does the balance show after burning?
 

@@ -43,9 +43,9 @@ In a change of state the substance stays the same; in a chemical reaction a new 
 
 ### Experiment
 
-Imagine you are in a lab and write your experiments into your lab notebook, the book for them. Today one thing suddenly looks quite different, and another seems to vanish.
+In the lab you write your experiments into your lab notebook. Today wax is warmed, and an effervescent tablet goes into water. Are new substances formed?
 
-After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.
+After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself. Wax can get too hot and catch fire.
 
 **Make a guess and remember it:** What is in the beaker when the wax is cool again?
 

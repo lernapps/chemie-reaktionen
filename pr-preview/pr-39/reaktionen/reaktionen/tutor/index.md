@@ -43,7 +43,7 @@ Farbe, Gas, Wärme oder Licht können auf eine chemische Reaktion hinweisen. Sic
 
 ### Versuch
 
-Chemie findet oft in einem Labor statt, einem Raum für Versuche. Stell dir vor, du arbeitest dort und schreibst in ein Heft, was du siehst: dein Laborbuch. Heute erhitzt eine Lehrkraft Kupfer und gelben Schwefel in einem Reagenzglas, einem Glasröhrchen. Du willst herausfinden, ob dabei etwas Neues entsteht.
+Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Was du siehst, schreibst du in dein Laborbuch. Heute erhitzt eine Lehrkraft Kupfer und gelben Schwefel in einem Reagenzglas. Entsteht dabei etwas Neues?
 
 Nach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause.
 

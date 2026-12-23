@@ -43,13 +43,9 @@ A reaction equation shows which substances react. There must be the same number 
 
 ### Why
 
-Imagine iron burns in a lab and takes up oxygen from the air. In your lab notebook, the book for your experiments, you want to record how much oxygen belongs to how much iron.
+In the lab coal burns. It reacts with oxygen from the air. In your lab notebook you can write this in words. This is a word equation. It does not show how much oxygen belongs to how much coal. A reaction equation shows that.
 
-A word equation, that is the reaction in words, does not say this.
-
-With a reaction equation you describe a reaction briefly and precisely: which substances go in, which come out and in which ratio.
-
-For this you need conservation of mass, reading formulas (symbols and formulas) and the word equation.
+For this you need conservation of mass and the word equation. You also need to read formulas (symbols and formulas).
 
 **What happens to the atoms in a reaction:** substances consist of tiny particles, the atoms. A molecule consists of several joined atoms. In a reaction no atom vanishes and none is newly made. The atoms only regroup. This is how Dalton's atomic model explains it.
 

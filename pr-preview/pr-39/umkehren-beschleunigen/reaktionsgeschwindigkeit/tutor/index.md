@@ -43,9 +43,9 @@ Warum läuft eine Reaktion im Warmen schneller ab? Teilchen stoßen öfter und h
 
 ### Warum
 
-Vielleicht hast du schon gesehen, wie eine Brausetablette im Wasser sprudelt. Im Labor willst du für dein Laborbuch, das Heft für deine Versuche, herausfinden, ob die Temperatur des Wassers dabei eine Rolle spielt.
+Vielleicht hast du schon eine Brausetablette sprudeln sehen. Im Labor kommt eine in kaltes und eine in warmes Wasser. Ändert die Temperatur etwas? Das hältst du in deinem Laborbuch fest.
 
-Eine Tablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.
+Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Zu Hause kannst du es mit Leitungswasser ausprobieren.
 
 **Vermute und merk es dir:** In welchem Wasser ist die Tablette zuerst weg, und wie viel früher?
 

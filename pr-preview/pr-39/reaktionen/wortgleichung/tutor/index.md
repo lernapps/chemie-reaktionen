@@ -43,7 +43,7 @@ Eine Wortgleichung sagt kurz, welche Stoffe zu welchen neuen Stoffen reagieren.
 
 ### Warum
 
-Stell dir vor, du bist im Labor und schreibst in dein Laborbuch, das Heft für deine Versuche, was du siehst. Heute hält eine Lehrkraft ein silbriges Band aus Magnesium, einem Metall, in eine Flamme.
+Im Labor schreibst du deine Versuche in dein Laborbuch. Heute hält eine Lehrkraft ein Band aus Magnesium in eine Flamme. Magnesium ist ein Metall.
 
 Das Band verbrennt mit grellem weißem Licht, in das man nicht schauen darf. Zurück bleibt ein weißes Pulver. Diesen Versuch machst du nicht selbst.
 

@@ -43,9 +43,9 @@ Combustion is a reaction with oxygen. Fire needs fuel, oxygen and enough heat. I
 
 ### Why
 
-You surely know a burning candle. In the lab two of them stand on the table today, and you watch closely, for your lab notebook, the book for your experiments.
+You surely know a burning candle. In the lab two of them are burning today.
 
-A teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick.
+A teacher puts a glass over one. Soon that flame goes out, the other keeps burning. Both had wax and a wick.
 
 **Make a guess and remember it:** What does the first one lack?
 

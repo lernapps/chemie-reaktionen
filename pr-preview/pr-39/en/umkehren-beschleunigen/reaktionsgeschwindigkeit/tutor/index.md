@@ -43,9 +43,9 @@ Why does a reaction run faster when warm? Particles collide more often and harde
 
 ### Why
 
-Perhaps you have seen an effervescent tablet fizz in water. In the lab you want to find out, for your lab notebook, the book for your experiments, whether the temperature of the water matters.
+Perhaps you have seen an effervescent tablet fizz. In the lab one goes into cold water, one into warm water. Does the temperature change anything? You record it in your lab notebook.
 
-A tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water.
+The bubbles are a gas formed in the reaction. At home you can try it with tap water.
 
 **Make a guess and remember it:** In which water is the tablet gone first, and how much sooner?
 

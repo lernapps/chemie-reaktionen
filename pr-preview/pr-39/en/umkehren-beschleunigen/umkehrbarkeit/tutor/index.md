@@ -43,7 +43,7 @@ Blue copper sulfate turns white and blue again, water can be split and formed ag
 
 ### Experiment
 
-A boiled egg never becomes raw again. In the lab, where you write your experiments into your lab notebook, you examine today whether this is so for every change.
+A boiled egg does not become raw again. Is that so for every change? In the lab you check this for your lab notebook.
 
 After this page you can check whether a chemical reaction can be reversed. A teacher heats blue crystals. They are called copper sulfate. Do not do this experiment at home.
 

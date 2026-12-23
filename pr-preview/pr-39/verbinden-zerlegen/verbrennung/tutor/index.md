@@ -43,7 +43,7 @@ Verbrennung ist eine Reaktion mit Sauerstoff. Feuer braucht Brennstoff, Sauersto
 
 ### Warum
 
-Eine brennende Kerze kennst du sicher. Im Labor stehen heute zwei davon auf dem Tisch, und du schaust genau hin, für dein Laborbuch, das Heft für deine Versuche.
+Eine brennende Kerze kennst du sicher. Im Labor brennen heute zwei davon.
 
 Eine Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht.
 

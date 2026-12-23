@@ -43,9 +43,9 @@ Bei der Synthese verbinden sich Stoffe zu einem neuen Stoff. Bei der Analyse zer
 
 ### Versuch
 
-Stell dir vor, du bist im Labor und schreibst in dein Laborbuch, das Heft für deine Versuche. Heute erhitzt eine Lehrkraft dunkelbraunes Silberoxid in einem Reagenzglas, einem Glasröhrchen.
+Im Labor liegt heute ein dunkelbraunes Pulver im Reagenzglas. Es heißt Silberoxid. Eine Lehrkraft erhitzt es. Was entsteht, schreibst du in dein Laborbuch.
 
-Über das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.
+Über das Glas hält sie einen glimmenden Holzspan. Er glüht nur noch. Flammt er auf, ist viel Sauerstoff da. Das ist die Glimmspanprobe. Mach diesen Versuch nicht selbst. Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.
 
 **Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?
 

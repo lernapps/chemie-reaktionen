@@ -43,7 +43,7 @@ Colour, gas, heat or light can hint at a chemical reaction. Only a new substance
 
 ### Experiment
 
-Chemistry often happens in a lab, a room for experiments. Imagine you work there and write what you see into a book: your lab notebook. Today a teacher heats copper and yellow sulfur in a test tube, a small glass tube. You want to find out whether something new is formed.
+Chemistry often happens in a lab. Imagine you work there. You write what you see into your lab notebook. Today a teacher heats copper and yellow sulfur in a test tube. Is something new formed?
 
 After this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home.
 

@@ -43,9 +43,9 @@ In a synthesis substances join into one new substance. In a decomposition one su
 
 ### Experiment
 
-Imagine you are in a lab and write into your lab notebook, the book for your experiments. Today a teacher heats dark brown silver oxide in a test tube, a small glass tube.
+In the lab a dark brown powder lies in a test tube today. It is called silver oxide. A teacher heats it. You write what is formed into your lab notebook.
 
-Above it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life.
+Above the tube they hold a wooden splint. It only glows. If it bursts into flame, there is a lot of oxygen. This is the glowing splint test. Do not do this experiment yourself. Silver oxide can make a fire stronger and damages the eyes. It is very toxic to water life.
 
 **Make a guess and remember it:** Does heating form one new substance, or several?
 

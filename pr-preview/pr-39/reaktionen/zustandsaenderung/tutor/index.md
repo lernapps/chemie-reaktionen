@@ -43,9 +43,9 @@ Bei einer Zustandsänderung bleibt der Stoff derselbe, bei einer chemischen Reak
 
 ### Versuch
 
-Stell dir vor, du bist im Labor und schreibst deine Versuche in dein Laborbuch, das Heft dafür. Heute sieht etwas auf einmal ganz anders aus, und etwas anderes scheint zu verschwinden.
+Im Labor schreibst du deine Versuche in dein Laborbuch. Heute wird Wachs warm, und eine Brausetablette kommt ins Wasser. Entstehen dabei neue Stoffe?
 
-Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen.
+Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst. Wachs kann zu heiß werden und brennen.
 
 **Vermute und merk es dir:** Was liegt im Glas, wenn das Wachs wieder kalt ist?
 

@@ -43,13 +43,9 @@ Eine Reaktionsgleichung zeigt, welche Stoffe reagieren. Auf beiden Seiten müsse
 
 ### Warum
 
-Stell dir vor, im Labor verbrennt Eisen und nimmt dabei Sauerstoff aus der Luft auf. In deinem Laborbuch, dem Heft für deine Versuche, willst du festhalten, wie viel Sauerstoff zu wie viel Eisen gehört.
+Im Labor verbrennt Kohle. Dabei reagiert sie mit Sauerstoff aus der Luft. In dein Laborbuch kannst du das in Worten schreiben. Das ist eine Wortgleichung. Wie viel Sauerstoff zu wie viel Kohle gehört, zeigt sie nicht. Das zeigt eine Reaktionsgleichung.
 
-Eine Wortgleichung, also die Reaktion in Worten, sagt das nicht.
-
-Mit einer Reaktionsgleichung beschreibst du eine Reaktion kurz und genau: Welche Stoffe gehen hinein, welche kommen heraus und in welchem Verhältnis.
-
-Du brauchst dafür die Massenerhaltung, das Lesen von Formeln (Symbole und Formeln) und die Wortgleichung.
+Dafür brauchst du die Massenerhaltung und die Wortgleichung. Du musst auch Formeln lesen können (Symbole und Formeln).
 
 **Was bei einer Reaktion mit den Atomen geschieht:** Stoffe bestehen aus winzigen Teilchen, den Atomen. Ein Molekül besteht aus mehreren verbundenen Atomen. Bei einer Reaktion verschwindet kein Atom und keins entsteht neu. Die Atome gruppieren sich nur um. So erklärt es das Atommodell von Dalton.
 
