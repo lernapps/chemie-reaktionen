@@ -154,8 +154,8 @@ blocks:
           de: Verdunsten
           en: Evaporation
         explanation:
-          de: "Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei einer Pfütze. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe."
-          en: "Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as in a puddle. In boiling, the boiling point is reached. Both times the substance stays the same."
+          de: "Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei nasser Wäsche, die trocknet. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe."
+          en: "Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as with wet laundry that dries. In boiling, the boiling point is reached. Both times the substance stays the same."
       - type: text
         text:
           de: "Frage immer: Ist nachher noch derselbe Stoff da? Wenn ja, war es eine [Zustandsänderung](/vorwissen/aggregatzustaende/). Wenn ein Stoff mit neuem Steckbrief da ist, war es eine chemische Reaktion. „Lässt sich umkehren“ reicht als Prüfung nicht: Manche Reaktionen lassen sich auch umkehren."

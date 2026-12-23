@@ -23,8 +23,9 @@ Umkehrbarkeit und Temperatur.
 - Neue Übungs-ids, weil der Inhalt ersetzt wurde: `stahlwolle-offen` → `kerze-waage`, `masse-magnesium` →
   `magnesium-sauerstoff`, `atome-entstehen` → `masse-aus-nichts`, `sicheres-zeichen` → `zucker-zeichen`,
   `vorgang-art` → `vorgang-neuer-stoff`, `kerzenwachs` → `wachs-beweis`. Wer die alten gelöst hat, sieht die neuen als
-  offen. Gleiche id bei gleichem Lernziel, neu eingekleidet: `gas-beweis`, `zucker-braun`, `waage-geschlossen`,
-  `beobachtung-hinweis`. Seiten-ids bleiben.
+  offen. Gleiche id bei gleichem Lernziel, neu eingekleidet: `gas-beweis`, `zucker-braun`,
+  `beobachtung-hinweis`. Ersatzlos unter diesem Namen entfallen: `waage-geschlossen` (an seiner Stelle steht
+  `waage-niederschlag`, siehe Abnahme) und `koeffizient-wasser` (`koeffizient-kohlenstoffmonoxid`). Seiten-ids bleiben.
 
 ## Die zwei Prüfungen
 
@@ -80,8 +81,7 @@ Kolben, Lösung, Indizes, Wortgleichung beim ersten Vorkommen), 10, 11 (Tipps), 
 `teilchen-kalt`, `zeit-lauwarm` → `zeit-vorsprung`, `knicklicht-kalt` → `zwei-glaeser`, neu `stoesse-rechnen`.
 
 **Geändert bei gleicher id** (Reihenfolge, Tipp oder Wortlaut): `beobachtung-hinweis`, `zucker-zeichen`,
-`wachs-beweis`, `vorgang-neuer-stoff`, `steckbrief-pruefen` (nur englisch), `gleichung-wahl`, `linke-seite`,
-`waage-geschlossen`, `kerze-waage`, `koeffizient-magnesium`, `koeffizient-ammoniak`, `koeffizient-methan`,
+`wachs-beweis`, `vorgang-neuer-stoff`, `gleichung-wahl`, `linke-seite`, `kerze-waage`, `koeffizient-magnesium`, `koeffizient-ammoniak`, `koeffizient-methan`,
 `welche-analyse`, `element-oder-verbindung`, `schneise`, `richtung-bedingung`, `dose-blau`, `stoesse-je-sekunde`,
 `kette-temperatur`.
 
@@ -90,7 +90,7 @@ Kolben, Lösung, Indizes, Wortgleichung beim ersten Vorkommen), 10, 11 (Tipps), 
 - 9 Rest: Glossar-Einträge und „Element“ in `formeln` (Umbau der Wiederholungen, nicht nötig zum Lösen).
 - 12 Rest: `zucker-braun` wiederholt die Seite davor.
 - 17: weitere Ablenker, ein Ausbau. 20: Aufbau wie geplant.
-- Die neuen Fälle (Löschdecke, Lagerfeuer, Holzkohle, Glas) sind aus dem Verbrennungsdreieck abgeleitet; die Zahlen in
+- Die neuen Fälle (Lagerfeuer, Holzkohle, Glas) sind aus dem Verbrennungsdreieck abgeleitet; die Zahlen in
   den neuen Aufgaben sind Beispielwerte; der Metalldraht, das Blech und Stoff X sind erdachte Beobachtungen.
 - Vorlage: Beim Ordnen bleiben ×-Marken an nicht verschobenen Einträgen stehen, auch wenn die Antwort dann richtig ist.
 
@@ -129,13 +129,17 @@ Fund 7 behoben mit Grenze, Fund 1 teils offen: In allen 9 Mehrfachauswahlen war 
 
 Neue Übungs-ids: `steckbrief-pruefen` → `steckbrief-verdunsten`, `waage-geschlossen` → `waage-niederschlag`,
 `loeschen-faelle` → `loeschen-sand`, neu `glas-ueber-flamme` (in der Selbsteinschätzung statt `wachs-beweis`).
+Schlussrunde: Gefahrenzeichen (GHS07), Konzentration 0,1 mol/L und Sammelbehälter bei der Silbernitrat-Aufgabe
+(Sicherheitsdatenblatt ITW Reagents 6983, Version 7.08, ganz gelesen); „nasse Wäsche“ statt „Pfütze“ in der
+Definition von Verdunsten; Zielsatz auf Umkehrbarkeit ergänzt.
+
 Diese neuen Stellen hat kein Lernprüfer angesehen.
 
 ## Ungeprüft und unbelegt
 
 - **Beispielwerte, nicht gemessen:** alle Massen; 90 s / 30 s bei 10 °C / 40 °C (Brausetablette); Zeiten des
   Stoßmodells sind Modellzeit.
-- **Ohne Quelle:** Kupfer glüht auf; Eigelb schwärzt Silber; Rost, Butter, Trockeneis, Pfütze, verbranntes Holz; die
+- **Ohne Quelle:** Kupfer glüht auf; Eigelb schwärzt Silber; Rost, Butter, Trockeneis, Pfütze, nasse Wäsche, verbranntes Holz; die
   Bläschen der Brausetablette als Gas aus der Reaktion; „Erhitze nie ein verschlossenes Gefäß“ und „verschließe kein
   Gefäß, in dem Gas entsteht“ (RiSU nur allgemein zu Überdruck, II-1.4.3); „Erwachsene holen“; Waldbrandschneise und
   die Löschbeispiele (aus dem Verbrennungsdreieck abgeleitet); Schutzbrille und Abzug bei einzelnen Versuchen

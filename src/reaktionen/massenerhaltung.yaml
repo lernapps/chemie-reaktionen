@@ -1,7 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 # Sources: conservation of mass in a closed vessel by precipitation: https://www.phywe.com/a-9389/ ; steel wool gets
 # heavier in open air: de.wikibooks.org, "Erforschen des Verbrennungsvorgangs"; H319 of calcium chloride and sodium
-# carbonate: safety data sheets (TU Braunschweig zl4100; ITW Reagents 131648). Masses are example values.
+# carbonate: safety data sheets (TU Braunschweig zl4100; ITW Reagents 131648). Silver nitrate solution 0.1 mol/L (GHS07,
+# H315, H319, H412): safety data sheet ITW Reagents 6983, version 7.08, 2026-12-08,
+# https://www.itwreagents.com/download_file/sds/186983/de/sds_186983_de.pdf. Masses are example values.
 title:
   de: Die Masse bleibt gleich
   en: Mass stays the same
@@ -258,11 +260,21 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: figure
+        image: images/ghs07.svg
+        alt:
+          de: "Gefahrenzeichen: rot umrandete Raute mit Ausrufezeichen."
+          en: "Hazard sign: red-bordered diamond with an exclamation mark."
+        caption:
+          de: "Stoff · Silbernitrat-Lösung (0,1 mol/L) reizt Haut und Augen und schadet Wasserlebewesen. Alle Reste kommen in einen Sammelbehälter, nicht in den Ausguss."
+          en: "Substance · Silver nitrate solution (0.1 mol/L) irritates skin and eyes and harms water life. All residues go into a collection container, not down the sink."
+        source: { de: Wikimedia Commons (GHS07), en: Wikimedia Commons (GHS07) }
+        licence: public domain
       - type: single-choice
         id: waage-niederschlag
         text:
-          de: "Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)"
-          en: "A teacher puts an open glass of silver nitrate solution and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)"
+          de: "Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung (0,1 mol/L) und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)"
+          en: "A teacher puts an open glass of silver nitrate solution (0.1 mol/L) and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)"
         options:
           - text:
               de: Mehr als vorher, weil ein Feststoff entstanden ist.
