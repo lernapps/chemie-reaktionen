@@ -45,23 +45,25 @@ Bei einer Zustandsänderung bleibt der Stoff derselbe, bei einer chemischen Reak
 
 Dein Laborbuch bekommt zwei neue Einträge: In beiden Versuchen scheint etwas zu verschwinden oder sich zu verwandeln. Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen.
 
-Kurztest: Rate zuerst: Was liegt im Glas, wenn das Wachs wieder kalt ist?
-- Ein anderer Stoff als vorher: Vergleiche im letzten Schritt Farbe und Form mit dem ersten.
-- Wieder Wachs ✓: Gute Vermutung. Prüfe es im Versuch.
+**Vermute und merk es dir:** Was liegt im Glas, wenn das Wachs wieder kalt ist?
 
 Interaktiv: Bild: Weißes, festes Kerzenwachs in einem Becherglas. Im heißen Wasserbad wird es flüssig und klar. Wieder auf dem Tisch wird es nach einer Weile fest und weiß.
 
-Jetzt kommt eine Brausetablette in Wasser.
+Zu deiner Vermutung: Im Glas ist wieder Wachs.
+
+Jetzt kommt eine Brausetablette in Wasser. **Vermute und merk es dir:** Entsteht dabei ein neuer Stoff?
 
 Interaktiv: Bild: Eine weiße Brausetablette in einem Becherglas mit Wasser. Blasen steigen auf, danach ist die Tablette nicht mehr zu sehen.
 
 ### Warum
 
-Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser (eine klare Flüssigkeit zum Nachweisen), wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser.
+Zu deiner Vermutung: Bei der Tablette entsteht ein neuer Stoff. Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser (eine klare Flüssigkeit zum Nachweisen), wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser.
 
 ### Regel
 
-- **Zustandsänderung**: Bei einer Zustandsänderung wie Schmelzen, Erstarren oder Verdampfen bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
+- **Zustandsänderung**: Bei einer Zustandsänderung wie Schmelzen, Erstarren, Verdampfen oder Verdunsten bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
+
+- **Verdunsten**: Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei einer Pfütze. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe.
 
 Frage immer: Ist nachher noch derselbe Stoff da? Wenn ja, war es eine Zustandsänderung. Wenn ein Stoff mit neuem Steckbrief da ist, war es eine chemische Reaktion. „Lässt sich umkehren“ reicht als Prüfung nicht: Manche Reaktionen lassen sich auch umkehren.
 
@@ -89,7 +91,9 @@ Unter der Flamme schmilzt das Wachs nur: Es bleibt Wachs. In der Flamme verdampf
 
 - Aufgabe `zucker-braun` (unten)
 
-- Aufgabe `steckbrief-pruefen` (unten)
+- Aufgabe `steckbrief-verdunsten` (unten)
+
+- Aufgabe `glas-ueber-flamme` (unten)
 
 Nächster Eintrag im Laborbuch: Wie schreibst du eine Reaktion kurz auf? Weiter zur Wortgleichung.
 
@@ -127,11 +131,25 @@ Nächster Eintrag im Laborbuch: Wie schreibst du eine Reaktion kurz auf? Weiter 
 - Tipp der App: Betrachte den ganzen Vorgang: Wie sehen Farbe und Geruch am Ende aus?
 - Link: [../?via=tutor#zucker-braun](../?via=tutor#zucker-braun)
 
-### Aufgabe steckbrief-pruefen
+### Aufgabe steckbrief-verdunsten
 
 - Aufgabe: Welcher Eintrag ins Laborbuch passt zu welchem Vorgang?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Butter wird in der Sonne weich – Schmelzen, Stoff bleibt; Wasser im Gefrierfach – Erstarren, Stoff bleibt; Holz wird zu Asche und Gasen – Neue Stoffe entstehen; Die Pfütze trocknet – Verdampfen, Stoff bleibt
+- Lösung: Butter wird in der Sonne weich – Schmelzen, Stoff bleibt; Wasser im Gefrierfach – Erstarren, Stoff bleibt; Holz wird zu Asche und Gasen – Neue Stoffe entstehen; Die Pfütze trocknet – Verdunsten, Stoff bleibt
 - Erklärung: Jeder Eintrag sagt, was der Vergleich der Stoffe zeigt. Ein anderer Zustand allein ist noch kein neuer Stoff.
 - Tipp der App: Frage zuerst: Ist nachher noch derselbe Stoff da? Dann: Von welchem Zustand in welchen?
-- Link: [../?via=tutor#steckbrief-pruefen](../?via=tutor#steckbrief-pruefen)
+- Link: [../?via=tutor#steckbrief-verdunsten](../?via=tutor#steckbrief-verdunsten)
+
+### Aufgabe glas-ueber-flamme
+
+- Aufgabe: Die Lehrkraft hält kurz ein kaltes, trockenes Glas über eine Kerzenflamme. Innen beschlägt es mit Wassertröpfchen. Um den Docht steht flüssiges Wachs. Welche Sätze stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das flüssige Wachs am Docht ist noch derselbe Stoff wie das feste. – Es ist nur geschmolzen. Das ist eine Zustandsänderung.
+  - ✗ Die Tröpfchen sind Wachs, das verdampft und am Glas wieder flüssig geworden ist. – Lies noch einmal, woraus die Tröpfchen bestehen. Vergleiche mit der Tafel zum Verbrennen von Wachs.
+  - ✓ Das Wasser ist erst in der Flamme als neuer Stoff entstanden. – Beim Verbrennen von Wachs entsteht Wasser. Das ist eine chemische Reaktion.
+  - ✗ Weil das Wasser am Glas nur kondensiert, läuft hier keine chemische Reaktion ab. – Kondensieren ist nur der letzte Schritt. Frage, woher das Wasser davor kommt.
+- Lösung: Das flüssige Wachs am Docht ist noch derselbe Stoff wie das feste.; Das Wasser ist erst in der Flamme als neuer Stoff entstanden.
+- Erklärung: Hier laufen beide Arten ab: Wachs schmilzt (Zustandsänderung), in der Flamme entstehen neue Stoffe, auch Wasser (Reaktion), und dieses Wasser kondensiert am kalten Glas (Zustandsänderung).
+- Tipp der App: Frage bei jedem Stoff: Woraus ist er geworden? Ist es noch derselbe Stoff wie vorher?
+- Link: [../?via=tutor#glas-ueber-flamme](../?via=tutor#glas-ueber-flamme)

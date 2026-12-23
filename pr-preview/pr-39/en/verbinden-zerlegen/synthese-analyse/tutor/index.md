@@ -45,9 +45,13 @@ In a synthesis substances join into one new substance. In a decomposition one su
 
 A new entry in your lab notebook: a teacher heats dark brown silver oxide in a test tube. Above it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life.
 
+**Make a guess and remember it:** Does heating form one new substance, or several?
+
 Interactive: Picture: a dark brown powder is heated in a test tube and turns grey. A glowing splint bursts into flame in the tube. A grey solid remains.
 
 ### Why
+
+About your guess: one substance became several.
 
 So far you have seen two substances form a new one, for example copper sulfide from copper and sulfur. Does it also work the other way round: two from one? In the experiment a grey solid remained, that is silver. The splint also showed oxygen.
 

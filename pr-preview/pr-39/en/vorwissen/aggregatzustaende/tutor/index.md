@@ -48,7 +48,7 @@ Can you do this already? I can name and describe the three states of matter and 
 Three properties help to describe and tell apart substances:
 - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
 - The **melting point**: from this temperature a solid becomes liquid.
-- The **boiling point**: from this temperature a liquid becomes gaseous.
+- The **boiling point**: from this temperature a liquid boils and becomes gaseous.
 
 The changes are called: melting (solid → liquid), freezing (liquid → solid), evaporating (liquid → gas), condensing (gas → liquid) and subliming (solid → gas).
 
@@ -69,4 +69,4 @@ Water melts at 0 °C and boils at 100 °C. Room temperature (20 °C) lies in bet
 Short test: A substance melts at 30 °C. What is it like at 20 °C?
 - solid ✓: 20 °C is below the melting point.
 - liquid: Compare 20 °C with the melting point.
-- gaseous: It only becomes a gas above the boiling point.
+- gaseous: A substance is completely gaseous only above the boiling point.

@@ -73,7 +73,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A1: exercise silberloeffel-tafel of the page “How to recognise a reaction” (always the same task, on its page too: right may be remembered)
 - A2: exercise zucker-zeichen of the page “How to recognise a reaction” (always the same task, on its page too: right may be remembered)
 - A3: exercise vorgang-neuer-stoff of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
-- A4: exercise wachs-beweis of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
+- A4: exercise glas-ueber-flamme of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
 - A5: exercise gleichung-wahl of the page “The word equation” (always the same task, on its page too: right may be remembered)
 - A6: exercise gleichung-luecken of the page “The word equation” (always the same task, on its page too: right may be remembered)
 - A7: exercise magnesium-sauerstoff of the page “Mass stays the same” (always the same task, on its page too: right may be remembered)

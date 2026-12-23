@@ -43,7 +43,9 @@ Verbrennung ist eine Reaktion mit Sauerstoff. Feuer braucht Brennstoff, Sauersto
 
 ### Warum
 
-In der Fachraumstunde stehen zwei brennende Kerzen auf dem Tisch. Die Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht. Was fehlt der einen?
+In der Fachraumstunde stehen zwei brennende Kerzen auf dem Tisch. Die Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht.
+
+**Vermute und merk es dir:** Was fehlt der einen?
 
 Bild: Zwei Kerzen. Die linke brennt. Über der rechten steht ein Glas, ihre Flamme ist aus. Bildunterschrift: Stoff · Kerze offen und Kerze unter einem Glas.
 
@@ -58,6 +60,8 @@ Bild: Zwei Kerzen. Die linke brennt. Über der rechten steht ein Glas, ihre Flam
 Bild: Ein Dreieck mit den drei Seiten Brennstoff, Sauerstoff und Wärme. Bildunterschrift: Stoff · Verbrennungsdreieck: Nur wenn alle drei Seiten da sind, brennt es.
 
 Ein Brand beginnt auf zwei Wegen. Entweder wird der Stoff so heiß, dass er ohne Flamme und Funke anfängt (**Zündtemperatur**). Oder ein Funke oder eine Flamme liefert an einer Stelle Energie ([**Zündenergie**](https://de.wikipedia.org/wiki/Z%C3%BCndenergie)). Die Flamme hält sich dann selbst. Manche Bilder schreiben deshalb „Zündenergie“ an die dritte Seite.
+
+Zu deiner Vermutung: Der Kerze unter dem Glas fehlt Sauerstoff.
 
 **Löschen** heißt: eine Seite wegnehmen. Deckel drauf nimmt den Sauerstoff, Wasser auf brennendes Holz kühlt, und ein zugedrehter Gashahn nimmt den Brennstoff. Bei einem Feuer holst du immer sofort Erwachsene.
 
@@ -83,7 +87,7 @@ Sehr heißes Fett kann sich selbst entzünden. Wasser darauf verdampft schlagart
 
 - Aufgabe `glut-ohne-flamme` (unten)
 
-- Aufgabe `loeschen-faelle` (unten)
+- Aufgabe `loeschen-sand` (unten)
 
 - Aufgabe `sauerstoff-aufgenommen` (unten)
 
@@ -106,14 +110,14 @@ Ob sich eine Reaktion auch zurückdrehen lässt, siehst du im Kapitel Reaktionen
 - Tipp der App: Lies die Erklärung des Begriffs: Womit reagiert der Stoff bei einer Verbrennung?
 - Link: [../?via=tutor#glut-ohne-flamme](../?via=tutor#glut-ohne-flamme)
 
-### Aufgabe loeschen-faelle
+### Aufgabe loeschen-sand
 
 - Aufgabe: Welche Seite des Verbrennungsdreiecks nimmst du weg?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Löschdecke über brennende Kleidung werfen – Sauerstoff; Kein Holz mehr ins Lagerfeuer nachlegen – Brennstoff; Glühende Holzkohle in einen Eimer Wasser legen – Wärme
-- Erklärung: Die Decke hält die Luft fern. Ohne neues Holz geht der Brennstoff aus. Das Wasser kühlt die Kohle.
+- Lösung: Glühende Holzkohle mit Sand bedecken – Sauerstoff; Kein Holz mehr ins Lagerfeuer nachlegen – Brennstoff; Einen brennenden Papierkorb mit Wasser löschen – Wärme
+- Erklärung: Der Sand hält die Luft fern. Ohne neues Holz geht der Brennstoff aus. Das Wasser kühlt das Papier. Glühende Kohle kommt nicht in einen Wassereimer: Der heiße Dampf kann verbrühen.
 - Tipp der App: Frage bei jeder Handlung: Fehlt danach Sauerstoff, Brennstoff oder Wärme?
-- Link: [../?via=tutor#loeschen-faelle](../?via=tutor#loeschen-faelle)
+- Link: [../?via=tutor#loeschen-sand](../?via=tutor#loeschen-sand)
 
 ### Aufgabe sauerstoff-aufgenommen
 

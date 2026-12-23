@@ -43,7 +43,9 @@ Combustion is a reaction with oxygen. Fire needs fuel, oxygen and enough heat. I
 
 ### Why
 
-In the science room two candles burn on the table. The teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick. What does the first one lack?
+In the science room two candles burn on the table. The teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick.
+
+**Make a guess and remember it:** What does the first one lack?
 
 Picture: Two candles. The left one burns. A glass covers the right one, its flame is out. Caption: Substance · a candle in the open and a candle under a glass.
 
@@ -58,6 +60,8 @@ Picture: Two candles. The left one burns. A glass covers the right one, its flam
 Picture: A triangle with the three sides fuel, oxygen and heat. Caption: Substance · fire triangle: only with all three sides does it burn.
 
 A fire starts in two ways. Either the substance gets so hot that it starts without a flame or spark (**ignition temperature**). Or a spark or flame delivers energy at one spot ([**ignition energy**](https://de.wikipedia.org/wiki/Z%C3%BCndenergie)). The flame then keeps itself going. That is why some pictures write “ignition energy” on the third side.
+
+About your guess: the candle under the glass lacks oxygen.
 
 **Putting out** means taking one side away. A lid takes away the oxygen, water on burning wood cools it, and a closed gas tap takes away the fuel. With any fire, get an adult at once.
 
@@ -83,7 +87,7 @@ Very hot fat can ignite by itself. Water poured on it turns to steam at once and
 
 - Exercise `glut-ohne-flamme` (below)
 
-- Exercise `loeschen-faelle` (below)
+- Exercise `loeschen-sand` (below)
 
 - Exercise `sauerstoff-aufgenommen` (below)
 
@@ -106,14 +110,14 @@ Whether a reaction can also be turned back, you see in the chapter on reversing 
 - The app's hint: Think of the definition: what does the substance react with in a combustion?
 - Link: [../?via=tutor#glut-ohne-flamme](../?via=tutor#glut-ohne-flamme)
 
-### Exercise loeschen-faelle
+### Exercise loeschen-sand
 
 - Task: Which side of the fire triangle do you take away?
 - Answer format: match each item on the left with one on the right
-- Solution: Throwing a fire blanket over burning clothes – oxygen; Putting no more wood on the campfire – fuel; Putting glowing charcoal into a bucket of water – heat
-- Explanation: The blanket keeps the air away. Without new wood the fuel runs out. The water cools the charcoal.
+- Solution: Covering glowing charcoal with sand – oxygen; Putting no more wood on the campfire – fuel; Putting out a burning paper bin with water – heat
+- Explanation: The sand keeps the air away. Without new wood the fuel runs out. The water cools the paper. Glowing charcoal does not go into a bucket of water: the hot steam can scald.
 - The app's hint: Ask for each action: is oxygen, fuel or heat missing afterwards?
-- Link: [../?via=tutor#loeschen-faelle](../?via=tutor#loeschen-faelle)
+- Link: [../?via=tutor#loeschen-sand](../?via=tutor#loeschen-sand)
 
 ### Exercise sauerstoff-aufgenommen
 

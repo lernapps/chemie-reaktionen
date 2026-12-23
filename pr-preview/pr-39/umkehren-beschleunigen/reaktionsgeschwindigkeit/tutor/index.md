@@ -45,7 +45,11 @@ Warum läuft eine Reaktion im Warmen schneller ab? Teilchen stoßen öfter und h
 
 Ein Knicklicht leuchtet in warmem Wasser heller als in Eiswasser. Sein Licht kommt von einer Reaktion. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.
 
+**Vermute und merk es dir:** In welchem Wasser ist die Tablette zuerst weg, und wie viel früher?
+
 Interaktiv: Bild: In kaltem Wasser (10 °C) löst sich eine Brausetablette in 90 Sekunden auf, in warmem Wasser (40 °C) in 30 Sekunden. Beispielwerte.
+
+Zu deiner Vermutung: Im warmen Wasser war die Tablette nach 30 statt nach 90 Sekunden weg, also 60 Sekunden früher (Beispielwerte).
 
 ### Regel
 
@@ -61,7 +65,7 @@ Das Teilchenmodell erklärt den Versuch: Damit neue Teilchen entstehen, müssen 
 
 **Beispiel: Miss selbst im Modell**
 
-Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Das Modell zeigt nur, dass die Stöße **öfter** passieren: In jeder Stufe braucht es gleich viele Stöße. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind.
+Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Aus je einem Teilchen A und B entstehen hier zwei neue Teilchen: Beim Stoß bauen sich beide um. Deshalb bleiben sie nicht als Paar zusammen, und du zählst die Reaktion als ein Paar. Das Modell zeigt nur, dass die Stöße **öfter** passieren: In jeder Stufe braucht es gleich viele Stöße. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind.
 
 Interaktiv: Bild: Teilchen A und B fliegen und stoßen zusammen; manche Stöße machen neue Teilchen. Wärmer sind sie schneller und gleich groß. Bis 6 Paare reagiert haben, dauert es kalt am längsten und warm am kürzesten. Die Zeiten misst du selbst.
 

@@ -45,23 +45,25 @@ In a change of state the substance stays the same; in a chemical reaction a new 
 
 Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.
 
-Short test: Guess first: what is in the beaker when the wax is cool again?
-- A different substance from before: In the last step compare colour and shape with the first one.
-- Wax again ✓: Good guess. Check it in the experiment.
+**Make a guess and remember it:** What is in the beaker when the wax is cool again?
 
 Interactive: Picture: solid white candle wax in a beaker. In a hot water bath it becomes liquid and clear. Back on the table it is solid and white again after a while.
 
-Now an effervescent tablet goes into water.
+About your guess: there is wax in the beaker again.
+
+Now an effervescent tablet goes into water. **Make a guess and remember it:** Is a new substance formed?
 
 Interactive: Picture: a white effervescent tablet in a beaker of water. Bubbles rise, afterwards the tablet can no longer be seen.
 
 ### Why
 
-Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater (a clear liquid used as a test), the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water.
+About your guess: the tablet forms a new substance. Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater (a clear liquid used as a test), the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water.
 
 ### Rule
 
-- **Change of state**: In a change of state such as melting, solidifying or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
+- **Change of state**: In a change of state such as melting, solidifying, boiling or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
+
+- **Evaporation**: Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as in a puddle. In boiling, the boiling point is reached. Both times the substance stays the same.
 
 Always ask: is it still the same substance afterwards? If so, it was a change of state. If there is a substance with a new profile, it was a chemical reaction. “Can be reversed” is not enough as a test: some reactions can be reversed too.
 
@@ -89,7 +91,9 @@ Below the flame the wax only melts: it stays wax. In the flame it evaporates and
 
 - Exercise `zucker-braun` (below)
 
-- Exercise `steckbrief-pruefen` (below)
+- Exercise `steckbrief-verdunsten` (below)
+
+- Exercise `glas-ueber-flamme` (below)
 
 Next entry in your lab notebook: how do you write a reaction briefly? Go on to the word equation.
 
@@ -127,11 +131,25 @@ Next entry in your lab notebook: how do you write a reaction briefly? Go on to t
 - The app's hint: Look at the whole process: what are colour and smell like at the end?
 - Link: [../?via=tutor#zucker-braun](../?via=tutor#zucker-braun)
 
-### Exercise steckbrief-pruefen
+### Exercise steckbrief-verdunsten
 
 - Task: Which lab notebook entry fits which process?
 - Answer format: match each item on the left with one on the right
 - Solution: Butter turns soft in the sun – Melting, same substance; Water in the freezer – Solidifying, same substance; Wood turns into ash and gases – New substances form; A puddle dries – Evaporating, same substance
 - Explanation: Each entry says what comparing the substances shows. A different state alone is not a new substance.
 - The app's hint: First ask: is it still the same substance? Then: from which state to which?
-- Link: [../?via=tutor#steckbrief-pruefen](../?via=tutor#steckbrief-pruefen)
+- Link: [../?via=tutor#steckbrief-verdunsten](../?via=tutor#steckbrief-verdunsten)
+
+### Exercise glas-ueber-flamme
+
+- Task: The teacher briefly holds a cold, dry glass above a candle flame. Small drops of water appear inside. Liquid wax stands around the wick. Which sentences are true?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The liquid wax at the wick is still the same substance as the solid wax. – It has only melted. This is a change of state.
+  - ✗ The drops are wax that evaporated and became liquid again on the glass. – Read again what the drops consist of. Compare with the board for burning wax.
+  - ✓ The water was formed as a new substance in the flame. – Burning wax forms water. This is a chemical reaction.
+  - ✗ Because the water only condenses on the glass, no chemical reaction happens here. – Condensing is only the last step. Ask where the water comes from before that.
+- Solution: The liquid wax at the wick is still the same substance as the solid wax.; The water was formed as a new substance in the flame.
+- Explanation: Both kinds happen here: wax melts (change of state), new substances including water are formed in the flame (reaction), and this water condenses on the cold glass (change of state).
+- The app's hint: Ask for each substance: what was it formed from? Is it still the same substance as before?
+- Link: [../?via=tutor#glas-ueber-flamme](../?via=tutor#glas-ueber-flamme)

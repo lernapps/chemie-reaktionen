@@ -45,10 +45,7 @@ Colour, gas, heat or light can hint at a chemical reaction. Only a new substance
 
 You keep a lab notebook. Your first entry: in the science room a teacher heats copper and sulfur. After this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home.
 
-Short test: Guess first: what is in the test tube at the end?
-- Copper and sulfur, just hotter than before: Watch colour and shape in the experiment: do they still fit copper and sulfur?
-- Melted copper in yellow sulfur: Watch in the experiment what becomes liquid and what the end looks like.
-- A substance that was not there before ✓: Good guess. Check in the experiment how you can see that.
+**Make a guess and remember it:** What is in the test tube at the end?
 
 Click “Next step” and watch colour and shape. Use “Back” to compare. The label “Substance” means: the picture shows what you can see with your own eyes. Boards and pictures carry such a label too.
 
@@ -56,7 +53,7 @@ Interactive: Picture: a test tube holds yellow sulfur powder and a reddish-brown
 
 ### Why
 
-You saw the copper glow. But a hotplate glows too and stays what it is. So the glow is not enough as proof. You have to compare the substances before and after, by their properties.
+About your guess: at the end there is a substance in the tube that was not there before. You saw the copper glow. But a hotplate glows too and stays what it is. So the glow is not enough as proof. You have to compare the substances before and after, by their properties.
 
 ### Rule
 

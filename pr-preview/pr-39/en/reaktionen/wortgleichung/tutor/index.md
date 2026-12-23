@@ -47,6 +47,8 @@ The teacher holds a silvery magnesium ribbon into a flame. It burns with a glari
 
 Your lab notebook should record what happened. Full sentences get long with many experiments. You need a short notation that everyone reads the same way.
 
+**Make a guess and remember it:** How could you write this in one line?
+
 ### Rule
 
 - **Word equation**: A word equation names the starting substances to the left of the arrow and the products to the right. A + joins several substances on one side.
@@ -63,7 +65,7 @@ Substance · before-and-after board: magnesium burns:
 - Colour | silvery\ + colourless | white
 - State | solid\ + gas | solid
 
-**Word equation:** magnesium + oxygen → magnesium oxide
+**Word equation:** magnesium + oxygen → magnesium oxide. Compare with your guess.
 
 You cannot see the oxygen from the air. It is still a starting substance, because without it the ribbon does not burn. The light is not in the equation.
 

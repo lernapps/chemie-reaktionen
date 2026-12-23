@@ -47,6 +47,8 @@ Die Lehrkraft hält ein silbriges Magnesiumband in die Flamme. Es verbrennt mit 
 
 Dein Laborbuch soll festhalten, was geschehen ist. Ganze Sätze werden bei vielen Versuchen lang. Gesucht ist eine kurze Schreibweise, die jeder gleich liest.
 
+**Vermute und merk es dir:** Wie könnte man das in einer Zeile schreiben?
+
 ### Regel
 
 - **Wortgleichung**: Eine Wortgleichung nennt links vom Pfeil die Ausgangsstoffe und rechts die Produkte. Mehrere Stoffe auf einer Seite verbindet ein +.
@@ -63,7 +65,7 @@ Stoff · Vorher-Nachher-Tafel: Magnesium verbrennt:
 - Farbe | silbrig\ + farblos | weiß
 - Zustand | fest\ + Gas | fest
 
-**Wortgleichung:** Magnesium + Sauerstoff → Magnesiumoxid
+**Wortgleichung:** Magnesium + Sauerstoff → Magnesiumoxid. Vergleiche mit deiner Vermutung.
 
 Den Sauerstoff aus der Luft siehst du nicht. Er ist trotzdem ein Ausgangsstoff, denn ohne ihn brennt das Band nicht. Das Licht steht nicht in der Gleichung.
 

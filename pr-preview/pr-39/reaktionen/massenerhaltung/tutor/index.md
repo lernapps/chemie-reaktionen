@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=waage-geschlossen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=waage-niederschlag`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/massenerhaltung/?via=tutor#waage-geschlossen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/massenerhaltung/?via=tutor#waage-niederschlag`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -45,14 +45,11 @@ Bei einer Reaktion bleibt die Gesamtmasse gleich. Das zeigt ein Versuch mit der 
 
 Dein Laborbuch fragt heute: Wird ein Stoff bei einer Reaktion schwerer oder leichter? Nach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.
 
-Kurztest: Rate zuerst: Was zeigt die Waage nach dem Verbrennen?
-- Weniger als vorher: Schau im letzten Schritt auf die Zahl an der Waage.
-- Mehr als vorher ✓: Gute Vermutung. Prüfe die Zahl im Versuch.
-- Genau so viel: Vergleiche die Zahlen im ersten und letzten Schritt.
+**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?
 
 Interaktiv: Bild: Stahlwolle in einem offenen Kolben auf einer Waage. Sie glüht und wird schwarz. Die Waage zeigt erst 120,0 g, am Ende 120,4 g.
 
-Der Kolben war offen: Luft konnte hinein. Nun der zweite Versuch mit geschlossenem Kolben. Hier wird nichts erhitzt: Eine Lehrkraft lässt zwei Lösungen miteinander reagieren: Calciumchlorid-Lösung und Natriumcarbonat-Lösung. Die zweite steckt in einem kleinen Röhrchen im Kolben. Das Röhrchen ist im Bild nicht gezeichnet. Alle Massen auf dieser Seite sind Beispielwerte.
+Zu deiner Vermutung: Die Waage zeigt am Ende mehr an als vorher. Der Kolben war offen: Luft konnte hinein. Nun der zweite Versuch mit geschlossenem Kolben. Hier wird nichts erhitzt: Eine Lehrkraft lässt zwei Lösungen miteinander reagieren: Calciumchlorid-Lösung und Natriumcarbonat-Lösung. Die zweite steckt in einem kleinen Röhrchen im Kolben. Das Röhrchen ist im Bild nicht gezeichnet. Alle Massen auf dieser Seite sind Beispielwerte.
 
 Interaktiv: Bild: Ein mit Stopfen verschlossener Kolben mit zwei farblosen Lösungen auf einer Waage. Beim Mischen entsteht ein weißer Feststoff. Die Waage zeigt vorher und nachher 150,0 g.
 
@@ -84,7 +81,7 @@ Die 0,8 g sind nicht verschwunden. Mit Lösung ist hier das Wasser samt den dari
 
 ### Übung
 
-- Aufgabe `waage-geschlossen` (unten)
+- Aufgabe `waage-niederschlag` (unten)
 
 - Aufgabe `kerze-waage` (unten)
 
@@ -98,17 +95,18 @@ Die 0,8 g sind nicht verschwunden. Mit Lösung ist hier das Wasser samt den dari
 
 Masse geprüft, Eintrag fertig. Wie man Reaktionen auch mit Formeln schreibt, zeigt die Seite Reaktionsgleichungen.
 
-### Aufgabe waage-geschlossen
+### Aufgabe waage-niederschlag
 
-- Aufgabe: Eine Lehrkraft lässt Essig und Natron reagieren, in einem druckfesten, fest verschlossenen Gefäß auf der Waage. Dabei entsteht ein Gas. Was zeigt die Waage danach? (Mach das nicht nach.)
+- Aufgabe: Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weniger, weil Gas fast nichts wiegt. – Auch Gas hat Masse. Solange es im Gefäß bleibt, liegt es mit auf der Waage.
-  - ✗ Mehr, weil ein neuer Stoff entstanden ist. – Ein neuer Stoff entsteht aus den alten. Es kommt nichts hinzu.
-  - ✓ Dieselbe Masse wie vorher. – Das Gas bleibt im Gefäß und wird mitgewogen.
+  - ✗ Mehr als vorher, weil ein Feststoff entstanden ist. – Der Feststoff ist aus Stoffen entstanden, die schon auf der Waage lagen. Es kam nichts von außen dazu.
+  - ✗ Es lässt sich nicht sagen, weil die Gläser offen sind. – Ein offenes Glas ändert die Anzeige, wenn ein Stoff hinein- oder hinausgeht. Prüfe, ob das hier passiert.
+  - ✓ Dieselbe Masse wie vorher. – Kein Gas entweicht und keines wird aufgenommen. Alle Stoffe liegen noch auf der Waage.
+  - ✗ Weniger als vorher, weil sich zwei Lösungen verbraucht haben. – Verbraucht heißt nicht verschwunden. Frage, wo die Stoffe jetzt sind.
 - Lösung: Dieselbe Masse wie vorher.
-- Erklärung: Kein Stoff kommt hinein oder hinaus, deshalb bleibt die Gesamtmasse gleich.
-- Link: [../?via=tutor#waage-geschlossen](../?via=tutor#waage-geschlossen)
+- Erklärung: Kein Stoff kommt hinein oder hinaus, deshalb bleibt die Gesamtmasse gleich, auch in offenen Gläsern.
+- Link: [../?via=tutor#waage-niederschlag](../?via=tutor#waage-niederschlag)
 
 ### Aufgabe kerze-waage
 

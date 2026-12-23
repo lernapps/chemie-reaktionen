@@ -73,6 +73,6 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A1: exercise welche-analyse of the page “Synthesis and decomposition” (always the same task, on its page too: right may be remembered)
 - A2: exercise element-oder-verbindung of the page “Synthesis and decomposition” (always the same task, on its page too: right may be remembered)
 - A3: exercise silberoxid-sauerstoff of the page “Synthesis and decomposition” (always the same task, on its page too: right may be remembered)
-- A4: exercise loeschen-faelle of the page “Combustion” (always the same task, on its page too: right may be remembered)
+- A4: exercise loeschen-sand of the page “Combustion” (always the same task, on its page too: right may be remembered)
 - A5: exercise zuendung-zwei-wege of the page “Combustion” (always the same task, on its page too: right may be remembered)
 - A6: exercise stahlwolle-glas of the page “Combustion” (always the same task, on its page too: right may be remembered)

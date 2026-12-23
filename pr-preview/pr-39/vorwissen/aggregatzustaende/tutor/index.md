@@ -48,7 +48,7 @@ Kannst du das schon? Ich kann die drei Aggregatzustände und ihre Übergänge (s
 Drei Eigenschaften helfen, Stoffe zu beschreiben und zu unterscheiden:
 - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
 - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
-- Die **Siedetemperatur**: Ab dieser Temperatur wird ein flüssiger Stoff gasförmig.
+- Die **Siedetemperatur**: Ab dieser Temperatur siedet ein flüssiger Stoff und wird gasförmig.
 
 Die Übergänge heißen: schmelzen (fest → flüssig), erstarren (flüssig → fest), verdampfen (flüssig → gasförmig), kondensieren (gasförmig → flüssig) und sublimieren (fest → gasförmig).
 
@@ -69,4 +69,4 @@ Wasser schmilzt bei 0 °C und siedet bei 100 °C. Zimmertemperatur (20 °C) lieg
 Kurztest: Ein Stoff schmilzt bei 30 °C. Wie ist er bei 20 °C?
 - fest ✓: 20 °C liegt unter der Schmelztemperatur.
 - flüssig: Vergleiche 20 °C mit der Schmelztemperatur.
-- gasförmig: Gasförmig wird er erst über der Siedetemperatur.
+- gasförmig: Ganz gasförmig ist ein Stoff erst über der Siedetemperatur.

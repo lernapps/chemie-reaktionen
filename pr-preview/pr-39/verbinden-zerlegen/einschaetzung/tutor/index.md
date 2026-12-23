@@ -73,6 +73,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A1: Aufgabe welche-analyse der Seite „Synthese und Analyse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe element-oder-verbindung der Seite „Synthese und Analyse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe silberoxid-sauerstoff der Seite „Synthese und Analyse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe loeschen-faelle der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe loeschen-sand der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe zuendung-zwei-wege der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe stahlwolle-glas der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

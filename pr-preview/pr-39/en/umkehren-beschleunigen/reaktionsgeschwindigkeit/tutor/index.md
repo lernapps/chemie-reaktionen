@@ -45,7 +45,11 @@ Why does a reaction run faster when warm? Particles collide more often and harde
 
 A glow stick shines brighter in warm water than in ice water. Its light comes from a reaction. A new experiment for your lab notebook: an effervescent tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water.
 
+**Make a guess and remember it:** In which water is the tablet gone first, and how much sooner?
+
 Interactive: Picture: in cold water (10 °C) an effervescent tablet is gone after 90 seconds, in warm water (40 °C) after 30 seconds. Example values.
+
+About your guess: in warm water the tablet was gone after 30 instead of 90 seconds, so 60 seconds sooner (example values).
 
 ### Rule
 
@@ -61,7 +65,7 @@ The particle model explains the experiment: for new particles to form, particles
 
 **Example: Measure it yourself in the model**
 
-Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. The model only shows that collisions happen **more often**: each setting needs the same number of collisions. In reality more collisions also work when warm, because they are harder.
+Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. Here one particle A and one particle B give two new particles: in the collision both are rebuilt. So they do not stay together as a pair, and the model counts this as one reacted pair. The model only shows that collisions happen **more often**: each setting needs the same number of collisions. In reality more collisions also work when warm, because they are harder.
 
 Interactive: Picture: particles A and B fly and collide; some collisions make new particles. Warmer, they are faster and the same size. Until 6 pairs have reacted it takes longest cold and shortest warm. You measure the times yourself.
 

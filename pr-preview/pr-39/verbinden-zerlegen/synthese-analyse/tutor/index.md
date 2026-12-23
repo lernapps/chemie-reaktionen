@@ -45,9 +45,13 @@ Bei der Synthese verbinden sich Stoffe zu einem neuen Stoff. Bei der Analyse zer
 
 Neuer Eintrag im Laborbuch: Eine Lehrkraft erhitzt dunkelbraunes Silberoxid im Reagenzglas. Über das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.
 
+**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?
+
 Interaktiv: Bild: Ein dunkelbraunes Pulver wird in einem Reagenzglas erhitzt und grau. Ein glimmender Span flammt im Glas hell auf. Am Ende bleibt ein grauer Feststoff.
 
 ### Warum
+
+Zu deiner Vermutung: Aus einem Stoff sind mehrere geworden.
 
 Bisher hast du gesehen, wie aus zwei Stoffen ein neuer entsteht, zum Beispiel Kupfersulfid aus Kupfer und Schwefel. Geht es auch andersherum: aus einem Stoff zwei? Im Versuch blieb ein grauer Feststoff, das ist Silber. Der Span zeigte außerdem Sauerstoff.
 

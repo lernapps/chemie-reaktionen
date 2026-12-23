@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=waage-geschlossen`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=waage-niederschlag`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/massenerhaltung/?via=tutor#waage-geschlossen`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/massenerhaltung/?via=tutor#waage-niederschlag`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -45,14 +45,11 @@ In a reaction the total mass stays the same. A balance experiment in a closed ve
 
 Today your lab notebook asks: does matter get heavier or lighter in a reaction? After this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself.
 
-Short test: Guess first: what does the balance show after burning?
-- Less than before: Look at the number on the balance in the last step.
-- More than before ✓: Good guess. Check the number in the experiment.
-- Exactly the same: Compare the numbers in the first and the last step.
+**Make a guess and remember it:** What does the balance show after burning?
 
 Interactive: Picture: steel wool in an open flask on a balance. It glows and turns black. The balance shows 120.0 g first and 120.4 g at the end.
 
-The flask was open: air could get in. Now the second experiment with a closed flask. Nothing is heated here. A teacher lets two solutions react: calcium chloride solution and sodium carbonate solution. The second one sits in a small tube inside the flask. The tube is not drawn in the picture. All masses on this page are example values.
+About your guess: at the end the balance shows more than before. The flask was open: air could get in. Now the second experiment with a closed flask. Nothing is heated here. A teacher lets two solutions react: calcium chloride solution and sodium carbonate solution. The second one sits in a small tube inside the flask. The tube is not drawn in the picture. All masses on this page are example values.
 
 Interactive: Picture: a flask closed with a stopper, holding two colourless solutions, on a balance. Mixing them forms a white solid. The balance shows 150.0 g before and after.
 
@@ -84,7 +81,7 @@ The 0.8 g have not vanished. Solution here means the water together with the sub
 
 ### Practice
 
-- Exercise `waage-geschlossen` (below)
+- Exercise `waage-niederschlag` (below)
 
 - Exercise `kerze-waage` (below)
 
@@ -98,17 +95,18 @@ The 0.8 g have not vanished. Solution here means the water together with the sub
 
 Mass checked, entry done. The page reaction equations shows how to write reactions with formulas.
 
-### Exercise waage-geschlossen
+### Exercise waage-niederschlag
 
-- Task: A teacher lets vinegar and baking soda react in a pressure-resistant, tightly closed vessel on the balance. A gas is formed. What does the balance show afterwards? (Do not copy this.)
+- Task: A teacher puts an open glass of silver nitrate solution and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Less, because gas weighs almost nothing. – Gas has mass too. As long as it stays in the vessel, it is on the balance.
-  - ✗ More, because a new substance was formed. – A new substance is formed from the old ones. Nothing is added.
-  - ✓ The same mass as before. – The gas stays in the vessel and is weighed.
+  - ✗ More than before, because a solid has formed. – The solid formed from substances that were already on the balance. Nothing came from outside.
+  - ✗ It cannot be said, because the glasses are open. – An open glass changes the reading if a substance gets in or out. Check whether that happens here.
+  - ✓ The same mass as before. – No gas escapes and none is taken up. All substances are still on the balance.
+  - ✗ Less than before, because two solutions have been used up. – Used up does not mean gone. Ask where the substances are now.
 - Solution: The same mass as before.
-- Explanation: No substance gets in or out, so the total mass stays the same.
-- Link: [../?via=tutor#waage-geschlossen](../?via=tutor#waage-geschlossen)
+- Explanation: No substance gets in or out, so the total mass stays the same, even in open glasses.
+- Link: [../?via=tutor#waage-niederschlag](../?via=tutor#waage-niederschlag)
 
 ### Exercise kerze-waage
 

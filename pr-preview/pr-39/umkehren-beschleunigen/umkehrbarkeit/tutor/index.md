@@ -43,12 +43,9 @@ Blaues Kupfersulfat wird weiß und wieder blau, Wasser lässt sich zerlegen und 
 
 ### Versuch
 
-In deinem Laborbuch steht ein neuer Eintrag: Eine Lehrkraft erhitzt blaue Kristalle. Sie heißen Kupfersulfat. Nach dieser Seite kannst du an einem Beispiel zeigen, dass eine Reaktion auch rückwärts laufen kann. Mach den Versuch nicht zu Hause.
+In deinem Laborbuch steht ein neuer Eintrag: Eine Lehrkraft erhitzt blaue Kristalle. Sie heißen Kupfersulfat. Mach den Versuch nicht zu Hause.
 
-Kurztest: Rate zuerst: Was passiert, wenn auf das erhitzte Pulver wieder Wasser tropft?
-- Es bleibt, wie es ist.: Schau im letzten Schritt genau auf die Farbe.
-- Es wird wieder wie am Anfang. ✓: Gute Vermutung. Der Versuch zeigt, woran man das sieht.
-- Es entsteht ein dritter Stoff.: Vergleiche die Farbe im letzten Schritt mit der im ersten.
+**Vermute und merk es dir:** Was passiert, wenn auf das erhitzte Pulver wieder Wasser tropft?
 
 Klicke auf „Nächster Schritt“ und achte auf die Farbe. Die Marke „Stoff“ heißt: Das Bild zeigt, was du mit bloßem Auge sehen kannst. Kupfersulfat ist gesundheitsschädlich beim Verschlucken, schädigt die Augen schwer und ist sehr giftig für Wassertiere und Wasserpflanzen. Deshalb kommt nichts davon in den Ausguss.
 
@@ -56,7 +53,7 @@ Interaktiv: Bild: Blaue Kristalle in einem Reagenzglas. Beim Erhitzen werden sie
 
 ### Warum
 
-Aus blau wurde weiß, und Tropfen sind entstanden: Das sieht nach einer chemischen Reaktion aus. Trotzdem war am Ende alles wieder blau. Können Stoffe also auch zurückverwandelt werden?
+Zu deiner Vermutung: Mit Wasser wird das Pulver wieder blau. Aus blau wurde weiß, und Tropfen sind entstanden: Das sieht nach einer chemischen Reaktion aus. Trotzdem war am Ende alles wieder blau. Können Stoffe also auch zurückverwandelt werden?
 
 ### Regel
 

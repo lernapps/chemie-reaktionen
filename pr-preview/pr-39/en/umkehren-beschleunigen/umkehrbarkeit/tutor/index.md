@@ -43,12 +43,9 @@ Blue copper sulfate turns white and blue again, water can be split and formed ag
 
 ### Experiment
 
-There is a new entry in your lab notebook: a teacher heats blue crystals. They are called copper sulfate. After this page you can show with an example that a reaction can also run backwards. Do not do this experiment at home.
+There is a new entry in your lab notebook: a teacher heats blue crystals. They are called copper sulfate. Do not do this experiment at home.
 
-Short test: Guess first: what happens when water drips onto the heated powder again?
-- It stays as it is.: Look closely at the colour in the last step.
-- It becomes as it was at the start. ✓: Good guess. The experiment shows how you can see it.
-- A third substance is formed.: Compare the colour in the last step with the one in the first.
+**Make a guess and remember it:** What happens when water drips onto the heated powder again?
 
 Click “Next step” and watch the colour. The label “Substance” means: the picture shows what you can see with your own eyes. Copper sulfate is harmful if swallowed, causes serious eye damage and is very toxic to water animals and plants. So none of it goes down the sink.
 
@@ -56,7 +53,7 @@ Interactive: Picture: blue crystals in a test tube. When heated they turn white 
 
 ### Why
 
-Blue turned white and drops appeared: that looks like a chemical reaction. Still, at the end everything was blue again. So can substances also be turned back?
+About your guess: with water the powder turns blue again. Blue turned white and drops appeared: that looks like a chemical reaction. Still, at the end everything was blue again. So can substances also be turned back?
 
 ### Rule
 
