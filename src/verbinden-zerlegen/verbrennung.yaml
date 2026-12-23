@@ -1,22 +1,320 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-# STUB: the chapter author replaces this whole file (plan 03). The stub exercise id must not survive.
+# Sources (opened 2026-12-23): Wikipedia "Verbrennungsdreieck", "Zündtemperatur", "Zündenergie", "Fettbrand",
+# "Brandklasse", "Stahlwolle"; fat fire "cover, never water": RiSU (KMK, 21.09.2023), kitchen rules.
+# The masses are example values, not measurements.
 title:
   de: Verbrennung
   en: Combustion
+description:
+  de: Verbrennung ist eine Reaktion mit Sauerstoff. Feuer braucht Brennstoff, Sauerstoff und genug Wärme. Fehlt eines, geht es aus.
+  en: Combustion is a reaction with oxygen. Fire needs fuel, oxygen and enough heat. If one is missing, it goes out.
 competencies: [verbrennung]
 blocks:
+  - type: section
+    id: warum
+    title:
+      de: Warum
+      en: Why
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Fachraumstunde stehen zwei brennende Kerzen auf dem Tisch. Die Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht. Was fehlt der einen?
+          en: |
+            In the science room two candles burn on the table. The teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick. What does the first one lack?
+      - type: figure
+        image: images/kap2-kerzen.svg
+        alt:
+          de: Zwei Kerzen. Die linke brennt. Über der rechten steht ein Glas, ihre Flamme ist aus.
+          en: Two candles. The left one burns. A glass covers the right one, its flame is out.
+        caption:
+          de: "Stoff · Kerze offen und Kerze unter einem Glas."
+          en: "Substance · a candle in the open and a candle under a glass."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: definition
+        term:
+          de: Verbrennung
+          en: Combustion
+        explanation:
+          de: Eine Verbrennung ist eine chemische Reaktion eines Stoffes mit Sauerstoff, oft mit Flamme oder Glut. Es entstehen neue Stoffe.
+          en: Combustion is a chemical reaction of a substance with oxygen, often with flame or glow. New substances are formed.
+      - type: definition
+        term:
+          de: Zündtemperatur
+          en: Ignition temperature
+        explanation:
+          de: Die Temperatur, ab der sich ein brennbarer Stoff an der Luft von selbst entzündet, also ohne Flamme oder Funke.
+          en: The temperature from which a flammable substance in air ignites by itself, without a flame or spark.
+      - type: definition
+        term:
+          de: Zündenergie
+          en: Ignition energy
+        explanation:
+          de: Die Energie, die eine Zündquelle wie ein Funke oder eine Flamme abgibt, um den Brand zu starten.
+          en: The energy that an ignition source such as a spark or flame gives off to start the burning.
+      - type: figure
+        image:
+          de: images/kap2-dreieck-de.svg
+          en: images/kap2-dreieck-en.svg
+        alt:
+          de: "Ein Dreieck mit den drei Seiten Brennstoff, Sauerstoff und Wärme."
+          en: "A triangle with the three sides fuel, oxygen and heat."
+        caption:
+          de: "Stoff · Verbrennungsdreieck: Nur wenn alle drei Seiten da sind, brennt es."
+          en: "Substance · fire triangle: only with all three sides does it burn."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Die Wärme muss den Stoff heiß genug machen. Das geht auf zwei Wegen: Wird alles bis zur **Zündtemperatur** erhitzt, fängt es von selbst an. Oder ein Funke bringt mit seiner **Zündenergie** nur eine kleine Stelle zum Brennen. Die Flamme hält sich dann selbst. Manche Bilder schreiben deshalb „Zündenergie“ an die dritte Seite.
+          en: |
+            The heat must make the substance hot enough. There are two ways: if all of it is heated to the **ignition temperature**, it starts by itself. Or a spark, with its **ignition energy**, sets only a small spot alight. The flame then keeps itself going. That is why some pictures write “ignition energy” on the third side.
+      - type: text
+        text:
+          de: "**Löschen** heißt: eine Seite wegnehmen. Deckel drauf nimmt den Sauerstoff, Wasser auf brennendes Holz kühlt, und ein zugedrehter Gashahn nimmt den Brennstoff."
+          en: "**Putting out** means taking one side away. A lid takes away the oxygen, water on burning wood cools it, and a closed gas tap takes away the fuel."
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Stahlwolle auf der Waage
+          en: Steel wool on the balance
+        blocks:
+          - type: text
+            text:
+              de: "Stahlwolle ist Eisen in feinen Fäden. Beim Verbrennen entsteht daraus Eisenoxid. Die Lehrkraft wiegt zweimal: im offenen und im fest verschlossenen Kolben. Achte auf die Waage (Beispielwerte). Ein geschlossenes Gefäß darfst du niemals selbst erhitzen, weil darin Druck entsteht."
+              en: "Steel wool is iron in fine threads. Burning turns it into iron oxide. The teacher weighs twice: in an open flask and in a tightly closed one. Watch the balance (example values). Never heat a closed vessel yourself, because pressure builds up inside."
+          - type: vue-component
+            component: VersuchAnzeige
+            props:
+              gefaess: erlenmeyerkolben
+              geraete: [waage]
+              sicherheit: [schutzbrille]
+              texte: &waage
+                bild:
+                  de: Ein Kolben mit Stahlwolle auf einer Waage. Was man sieht, steht im Satz darunter.
+                  en: A flask with steel wool on a balance. The sentence below says what you see.
+                ebene: { de: Stoff, en: Substance }
+                schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+                zurueck: { de: Zurück, en: Back }
+                weiter: { de: Nächster Schritt, en: Next step }
+                sicherheit:
+                  schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+                waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
+                dezimal: { de: ",", en: "." }
+                offen: { de: Der Kolben ist offen, en: The flask is open }
+                stopfen: { de: Ein Stopfen verschließt den Kolben, en: A stopper closes the flask }
+              schritte:
+                - satz:
+                    {
+                      de: "Offen: Graue Stahlwolle liegt im Kolben. Die Waage zeigt 120,0 g.",
+                      en: "Open: grey steel wool lies in the flask. The balance shows 120.0 g.",
+                    }
+                  inhalt: { feststoff: grau }
+                  stand: { waage: 120 }
+                - satz: { de: Die Stahlwolle glüht., en: The steel wool glows. }
+                  inhalt: { feststoff: grau, glut: true }
+                  stand: { waage: 120.2 }
+                - satz:
+                    {
+                      de: "Sie glüht nicht mehr und ist schwarz. Die Waage zeigt 120,4 g.",
+                      en: "It no longer glows and is black. The balance shows 120.4 g.",
+                    }
+                  inhalt: { feststoff: schwarz }
+                  stand: { waage: 120.4 }
+            nojs:
+              de: "Bild: Stahlwolle im offenen Kolben auf der Waage. Sie glüht und wird schwarz. Die Waage zeigt erst 120,0 g, dann 120,4 g."
+              en: "Picture: steel wool in an open flask on the balance. It glows and turns black. The balance shows 120.0 g, then 120.4 g."
+          - type: vue-component
+            component: VersuchAnzeige
+            props:
+              gefaess: erlenmeyerkolben
+              geraete: [waage]
+              sicherheit: [schutzbrille]
+              texte: *waage
+              schritte:
+                - satz:
+                    {
+                      de: "Geschlossen: Ein Stopfen verschließt den Kolben. Die Waage zeigt 135,0 g.",
+                      en: "Closed: a stopper closes the flask. The balance shows 135.0 g.",
+                    }
+                  inhalt: { feststoff: grau }
+                  stand: { waage: 135, stopfen: true }
+                - satz:
+                    {
+                      de: Die Stahlwolle glüht. Der Stopfen bleibt im Kolben.,
+                      en: The steel wool glows. The stopper stays in the flask.,
+                    }
+                  inhalt: { feststoff: grau, glut: true }
+                  stand: { waage: 135, stopfen: true }
+                - satz:
+                    {
+                      de: "Sie glüht nicht mehr und ist schwarz. Die Waage zeigt 135,0 g.",
+                      en: "It no longer glows and is black. The balance shows 135.0 g.",
+                    }
+                  inhalt: { feststoff: schwarz }
+                  stand: { waage: 135, stopfen: true }
+            nojs:
+              de: "Bild: Stahlwolle im Kolben mit Stopfen auf der Waage. Sie glüht und wird schwarz. Die Waage zeigt vorher und nachher 135,0 g."
+              en: "Picture: steel wool in a flask with a stopper on the balance. It glows and turns black. The balance shows 135.0 g before and after."
+          - type: text
+            text:
+              de: |
+                Offen wird die Stahlwolle schwerer, weil Sauerstoff aus der Luft dazukommt. Geschlossen bleibt alles gleich, weil der Sauerstoff schon im Kolben war: [Massenerhaltung](/reaktionen/massenerhaltung/).
+
+                **Wortgleichung:** Eisen + Sauerstoff → Eisenoxid
+              en: |
+                Open, the steel wool gets heavier because oxygen from the air is added. Closed, everything stays the same because the oxygen was already in the flask: [conservation of mass](/reaktionen/massenerhaltung/).
+
+                **Word equation:** iron + oxygen → iron oxide
+      - type: note
+        title:
+          de: "Nur anschauen: Fettbrand"
+          en: "Just watch: fat fire"
+        blocks:
+          - type: figure
+            image: images/kap2-pfanne.svg
+            alt:
+              de: Eine brennende Pfanne. Ein Deckel wird darübergeschoben. Ein Wasserglas ist durchgestrichen.
+              en: A burning pan. A lid is slid over it. A glass of water is crossed out.
+            caption:
+              de: "Stoff · Fettbrand: Deckel drauf, niemals Wasser."
+              en: "Substance · fat fire: lid on, never water."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+          - type: text
+            text:
+              de: "Sehr heißes Fett kann sich selbst entzünden. Wasser darauf verdampft schlagartig und schleudert brennendes Fett heraus. Richtig ist: Deckel auf die Pfanne, das nimmt den Sauerstoff. Hole sofort Erwachsene. Ein Fettbrand ist sehr gefährlich, stelle ihn nie nach."
+              en: "Very hot fat can ignite by itself. Water poured on it turns to steam at once and throws burning fat out. The right thing: put a lid on the pan, which takes away the oxygen. Get an adult at once. A fat fire is very dangerous, never stage one."
   - type: section
     id: uebung
     title:
       de: Übung
       en: Practice
     blocks:
-      - type: true-false
-        id: stub-verbrennung
+      - type: matching
+        id: loeschen-seite
         text:
-          de: Diese Seite wird noch gebaut.
-          en: This page is still being built.
-        answer: true
+          de: "Welche Seite des Dreiecks nimmst du weg?"
+          en: "Which side of the triangle do you take away?"
+        pairs:
+          - left: { de: Sand auf brennende Holzreste schütten, en: Pouring sand on burning wood scraps }
+            right: { de: Sauerstoff, en: oxygen }
+          - left: { de: Die Gasflasche zudrehen, en: Closing the gas cylinder }
+            right: { de: Brennstoff, en: fuel }
+          - left: { de: Brennendes Holz mit Wasser übergießen, en: Pouring water over burning wood }
+            right: { de: Wärme, en: heat }
         explanation:
-          de: Sie ist ein Platzhalter.
-          en: It is a placeholder.
+          de: Sand deckt zu und hält Luft fern. Das Ventil stoppt den Nachschub. Wasser kühlt unter die nötige Temperatur.
+          en: Sand covers and keeps air away. The valve stops the supply. Water cools below the temperature that is needed.
+        links:
+          - title:
+              de: Verbrennungsdreieck (Wikipedia)
+              en: Fire triangle (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Verbrennungsdreieck
+      - type: single-choice
+        id: zuendung-ohne-funke
+        text:
+          de: "Öl in einer Pfanne wird immer heißer. Plötzlich brennt es, obwohl keine Flamme und kein Funke in der Nähe sind. Was ist passiert?"
+          en: "Oil in a pan gets hotter and hotter. Suddenly it burns although there is no flame or spark nearby. What happened?"
+        options:
+          - text:
+              de: Das Öl hat seine Zündtemperatur erreicht.
+              en: The oil reached its ignition temperature.
+            correct: true
+            info:
+              de: Ab der Zündtemperatur beginnt ein Stoff ohne Zündquelle zu brennen.
+              en: From the ignition temperature a substance starts burning without an ignition source.
+          - text:
+              de: Ein Funke hat Zündenergie geliefert.
+              en: A spark delivered ignition energy.
+            correct: false
+            info:
+              de: Die Aufgabe sagt, dass es keinen Funken gab. Zündenergie kommt von einer Zündquelle.
+              en: The task says there was no spark. Ignition energy comes from an ignition source.
+          - text:
+              de: Der Sauerstoff der Luft ist heiß geworden und hat allein gebrannt.
+              en: The oxygen in the air got hot and burned on its own.
+            correct: false
+            info:
+              de: Sauerstoff ist nicht der Brennstoff. Ohne brennbaren Stoff brennt er nicht.
+              en: Oxygen is not the fuel. Without a flammable substance it does not burn.
+        explanation:
+          de: "Das Erhitzen allein hat gereicht: Die Zündtemperatur war erreicht."
+          en: "Heating alone was enough: the ignition temperature was reached."
+        links:
+          - title:
+              de: Zündtemperatur (Wikipedia)
+              en: Autoignition temperature (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Z%C3%BCndtemperatur
+      - type: number
+        id: sauerstoff-aufgenommen
+        text:
+          de: "Eine Schale mit Stahlwolle wiegt vor dem Verbrennen 50,0 g, nachher 50,6 g. Nichts fällt heraus. Wie viel Gramm Sauerstoff kamen dazu?"
+          en: "A dish with steel wool weighs 50.0 g before burning and 50.6 g after. Nothing falls out. How many grams of oxygen were added?"
+        answer: 0.6
+        tolerance: 0
+        unit: { de: g, en: g }
+        mistakes:
+          - answer: 50.6
+            message:
+              de: Das ist die Masse am Ende. Gefragt ist, was dazugekommen ist.
+              en: That is the mass at the end. The question is what was added.
+        explanation:
+          de: Der Unterschied zwischen nachher und vorher ist der Sauerstoff, 50,6 g − 50,0 g = 0,6 g.
+          en: The difference between after and before is the oxygen, 50.6 g − 50.0 g = 0.6 g.
+      - type: true-false
+        id: geschlossen-schwerer
+        text:
+          de: "Im fest verschlossenen Kolben nimmt die Stahlwolle Sauerstoff auf. Deshalb zeigt die Waage nachher mehr an."
+          en: "In the tightly closed flask the steel wool takes up oxygen. So the balance shows more afterwards."
+        answer: false
+        explanation:
+          de: Der Sauerstoff war schon im Kolben und wurde vorher mitgewogen. Von außen kommt nichts dazu.
+          en: The oxygen was already in the flask and was weighed before. Nothing is added from outside.
+      - type: multiple-choice
+        id: kerze-glas
+        text:
+          de: "Die Kerze unter dem Glas geht aus. Welche Aussagen stimmen?"
+          en: "The candle under the glass goes out. Which statements are true?"
+        options:
+          - text:
+              de: Unter dem Glas fehlt der Nachschub an Sauerstoff.
+              en: Under the glass no new oxygen can get in.
+            correct: true
+            info:
+              de: Das Glas hält neue Luft fern. Damit fehlt eine Seite des Dreiecks.
+              en: The glass keeps fresh air away. So one side of the triangle is missing.
+          - text:
+              de: Das Wachs ist unter dem Glas verschwunden.
+              en: The wax vanished under the glass.
+            correct: false
+            info:
+              de: Die Kerze steht noch da, mit Wachs und Docht. Außerdem verschwindet bei Reaktionen kein Stoff.
+              en: The candle is still there, with wax and wick. And no substance vanishes in a reaction.
+          - text:
+              de: Ein Deckel auf einer brennenden Pfanne wirkt ähnlich.
+              en: A lid on a burning pan works in a similar way.
+            correct: true
+            info:
+              de: Auch der Deckel hält Luft vom Brennstoff fern.
+              en: The lid keeps air away from the fuel too.
+        explanation:
+          de: Das Glas nimmt die Seite Sauerstoff weg.
+          en: The glass takes away the oxygen side.
+      - type: text
+        text:
+          de: "Ob sich eine Reaktion auch zurückdrehen lässt, siehst du im Kapitel [Reaktionen umkehren](/umkehren-beschleunigen/umkehrbarkeit/)."
+          en: "Whether a reaction can also be turned back, you see in the chapter on [reversing reactions](/umkehren-beschleunigen/umkehrbarkeit/)."

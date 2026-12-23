@@ -6,9 +6,9 @@ archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
-prePushFailures: 1
+prePushFailures: 2
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 6, explainer-readable-without-js: 1 }
+failedChecks: { checks-pass: 7, explainer-readable-without-js: 1 }
 ---
 
 # Increment: drei-kapitel
@@ -235,12 +235,12 @@ Reaktion, Reaktionsgeschwindigkeit.
 - [ ] Slice reaktion-oder-zustandsaenderung: Tafel on reaktionen/zustandsaenderung. Sub-agent chapter 1
 - [ ] Slice wortgleichung: new page reaktionen/wortgleichung. Sub-agent chapter 1
 - [ ] Slice massenerhaltung: balance experiment on reaktionen/massenerhaltung, open spot C-02. Sub-agent chapter 1
-- [ ] Slice recap verbinden-zerlegen/vorwissen-elemente and synthese-und-analyse page. Sub-agent chapter 2
-- [ ] Slice verbrennung page. Sub-agent chapter 2
+- [x] Slice recap verbinden-zerlegen/vorwissen-elemente and synthese-und-analyse page. Sub-agent chapter 2
+- [x] Slice verbrennung page. Sub-agent chapter 2
 - [x] Slice umkehrbarkeit page. Sub-agent chapter 3
 - [x] Slice temperatur-und-reaktionsgeschwindigkeit page. Sub-agent chapter 3
 - [x] Component, before slice temperatur-und-reaktionsgeschwindigkeit: extend C-01 (collisions, temperature regler, stopwatch; sketch .vibe/sketches/c-01-stoesse.md), small, with tests, own commit; report it (#420 extends C-01 too). Sub-agent chapter 3
-- [ ] Experiment, with slice verbrennung: weigh steel wool open and closed (C-02); equal mass with a rigid closed vessel (add a stopper to C-02, own commit, report it), balloon only to show gas. Sub-agent chapter 2
+- [x] Experiment, with slice verbrennung: weigh steel wool open and closed (C-02); equal mass with a rigid closed vessel (add a stopper to C-02, own commit, report it), balloon only to show gas. Sub-agent chapter 2
 <!-- tasks: slices (10 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

@@ -3,9 +3,18 @@ title:
   de: Verbinden, zerlegen, verbrennen
   en: Combining, splitting, burning
 summary:
-  de: Du unterscheidest Synthese, Analyse und Verbrennung.
-  en: You tell synthesis, decomposition and combustion apart.
+  de: Du unterscheidest Synthese, Analyse und Verbrennung und sagst, was Feuer braucht.
+  en: You tell synthesis, decomposition and combustion apart and say what fire needs.
 pages:
   - vorwissen-elemente
   - synthese-analyse
   - verbrennung
+selfAssessment:
+  pages:
+    - exercises:
+        - /verbinden-zerlegen/synthese-analyse/#welche-analyse
+        - /verbinden-zerlegen/synthese-analyse/#element-oder-verbindung
+        - /verbinden-zerlegen/synthese-analyse/#silberoxid-sauerstoff
+        - /verbinden-zerlegen/verbrennung/#loeschen-seite
+        - /verbinden-zerlegen/verbrennung/#zuendung-ohne-funke
+        - /verbinden-zerlegen/verbrennung/#geschlossen-schwerer
