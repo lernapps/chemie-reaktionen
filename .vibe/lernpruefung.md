@@ -363,3 +363,23 @@ laufender Bewegung (nur „Ohne Bewegung messen“), Selbsteinschätzung, 1280 p
 `welche-analyse`, `kerze-glas-gruende`, `doppelpfeil`, `teilchen-kalt`) in beiden Sprachen einmal falsch und einmal
 richtig gelöst: Wertung und Rückmeldung gehören zur richtigen Option. Auch behoben: `koeffizient-kohlenstoffmonoxid`
 nennt „Kohlenstoffmonoxid (CO)“, englisch `stoesse-je-sekunde` endet auf „as when cold“. Sonst nichts neu geprüft.
+
+## Abnahme (2026-12-23, `work` cc33f45)
+
+Prüfer: neuer Agent (`fable`), hat nichts mitgebaut und keine frühere Prüfung gemacht. Nur die fünf Punkte unten, keine
+App-Datei geändert. Keine Anfrage an die GESTIS-Schnittstelle, kein Token.
+So geprüft: `vp dev`, Playwright mit 360 px, Deutsch und Englisch. Neun Themenseiten in beiden Sprachen ausgelesen (Text,
+Reihenfolge der Blöcke im DOM, Breite: überall 360 px ohne Überlauf). Die Versuche auf `massenerhaltung` durchgeklickt.
+`steckbrief-verdunsten`, `glas-ueber-flamme`, `waage-niederschlag`, `loeschen-sand` in beiden Sprachen zuerst falsch (ein
+bis drei Versuche), dann richtig gelöst.
+
+| Punkt | Urteil | Beleg | Rest |
+|---|---|---|---|
+| 1 Vermutung ohne Wertung | **in Ordnung** | Auf keiner Seite gibt es noch einen `self-test`. `reaktionen`, `zustandsaenderung` (Wachs und Tablette), `massenerhaltung`, `umkehrbarkeit` zeigen „Vermute und merk es dir: …“ als Text ohne Knopf und ohne richtig/falsch. Reihenfolge im DOM je: Vermutung, Versuch, „Zu deiner Vermutung: …“. `umkehrbarkeit` nennt vor der Frage kein „rückwärts“ mehr; das steht erst im Schlusssatz der Seite. Englisch gleich („Make a guess and remember it“, „About your guess“). | Klein: Der Seitentitel „Reaktionen umkehren“ deutet die Antwort weiter an; so hinnehmbar. |
+| 2 Verdunsten | **in Ordnung** | Regel und eigene Begriffserklärung „Verdunsten“ stehen vor der Übung: an der Oberfläche gasförmig, ohne die Siedetemperatur zu erreichen; beim Sieden ist sie erreicht. `steckbrief-verdunsten`: „Die Pfütze trocknet“ = „Verdunsten, Stoff bleibt“, „Sieden, Stoff bleibt“ ist Ablenker. Die Wiederholung Aggregatzustände passt („siedet und wird gasförmig“, „ganz gasförmig erst über der Siedetemperatur“). | Klein, Englisch: „evaporating“ steht in der Wiederholung für jedes Verdampfen (liquid → gas), auf der Seite nur für Verdunsten; die Regel sagt „boiling or evaporating“. Nicht falsch, aber zwei Bedeutungen. |
+| 3 Massenerhaltung | **in Ordnung** | Der Kasten „Gefahr“ sagt: kein Gefäß verschließen, in dem ein Gas entsteht. Der Versuch im verschlossenen Kolben ist eine Fällung ohne Gas und ohne Erhitzen (150,0 g vorher und nachher). `waage-niederschlag`: offene Gläser, „weißer Feststoff, kein Gas“, „Mach das nicht nach“. Kein verschlossenes Gefäß mit Gas mehr auf der Seite (auch im Quelltext gesucht). | – |
+| 4 Lernbarkeit | **in Ordnung, ein kleiner Rest** | `zustandsaenderung` endet mit `glas-ueber-flamme`: schwer, drei Vorgänge an einem neuen Fall trennen (schmelzen, Wasser entsteht, kondensiert); die Tafel „Wachs verbrennt“ muss man übertragen, die Lösung steht nicht da. Die Schlussaufgaben der Kapitel sind `koeffizient-methan`, `stahlwolle-glas`, `stoesse-rechnen`. Fund 16: Vermutung und Auflösung jetzt auch auf `wortgleichung`, `synthese-analyse`, `verbrennung`, `reaktionsgeschwindigkeit` und bei der Brausetablette. Fund 19: Satz „Aus je einem Teilchen A und B entstehen hier zwei neue Teilchen … du zählst die Reaktion als ein Paar“ steht am Modell, Englisch auch. Rückmeldungen der vier Aufgaben nennen den Denkfehler und nicht das Ergebnis; Wertung stimmt (z. B. 3 von 4, 1 von 3, dann „Richtig!“). | **Offen, klein:** Bei `steckbrief-verdunsten` steht die neue Zuordnung wörtlich auf der Seite („… wie bei einer Pfütze“ in der Begriffserklärung, „Die Pfütze trocknet“ in der Aufgabe): Ablesen. Vorschlag: in der Erklärung ein anderes Beispiel (nasse Wäsche), oder in der Aufgabe. `waage-niederschlag` ist leicht: Der Seitentitel „Die Masse bleibt gleich“ und die einzige Option ohne „weil“ verraten die Antwort; als Einstieg vertretbar. `loeschen-sand`: ein Paar von drei (Wasser kühlt) steht im Regeltext, Sand und Lagerfeuer muss man übertragen. |
+| 5 Holzkohle | **in Ordnung** | `loeschen-sand`: „Glühende Holzkohle mit Sand bedecken“ = Sauerstoff; die Erklärung sagt: „Glühende Kohle kommt nicht in einen Wassereimer: Der heiße Dampf kann verbrühen.“ Kein Wassereimer mehr als Löschweg. Wasser kommt nur noch beim Papierkorb vor (Wärme). | Die Quelle zur Verbrühung ist laut PR-Text nicht selbst geöffnet; das steht dort. |
+
+Nicht geprüft: fachliche Quellen (Silbernitrat, Feuerwehr), die nicht geänderten Übungen, Selbsteinschätzung, 1280 px,
+Tastatur, Vorlesen, `lernapps check`; das Stoßmodell nur am Text, nicht neu gemessen.
