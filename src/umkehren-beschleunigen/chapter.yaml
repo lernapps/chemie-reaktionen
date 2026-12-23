@@ -8,3 +8,13 @@ summary:
 pages:
   - umkehrbarkeit
   - reaktionsgeschwindigkeit
+selfAssessment:
+  pages:
+    - exercises:
+        - /umkehren-beschleunigen/umkehrbarkeit/#dose-blau
+        - /umkehren-beschleunigen/umkehrbarkeit/#wasser-weg
+        - /umkehren-beschleunigen/umkehrbarkeit/#umkehren-oder-zustand
+    - exercises:
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#teilchen-warm
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#kette-temperatur
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#kuehlschrank
