@@ -84,8 +84,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Das Modell zeigt nur das **öfter**: In jeder Stufe braucht es gleich viele Stöße, nur passieren sie schneller. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind."
-              en: "Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. The model shows only the **more often**: each setting needs the same number of collisions, they just happen faster. In reality more collisions also work when warm, because they are harder."
+              de: "Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Das Modell zeigt nur, dass die Stöße **öfter** passieren: In jeder Stufe braucht es gleich viele Stöße. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind."
+              en: "Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. The model only shows that collisions happen **more often**: each setting needs the same number of collisions. In reality more collisions also work when warm, because they are harder."
           - type: vue-component
             component: TeilchenStoesse
             props:
@@ -139,80 +139,85 @@ blocks:
     title: { de: Übung, en: Practice }
     blocks:
       - type: multiple-choice
-        id: teilchen-warm
+        id: teilchen-kalt
+        hint:
+          de: "Überlege zuerst, was beim Erwärmen passiert, und drehe es um."
+          en: "First think about what happens on heating, then turn it round."
         text:
-          de: Was ändert sich an den Teilchen, wenn du den Stoff erwärmst?
-          en: What changes about the particles when you heat the substance?
+          de: "Du kühlst die Ausgangsstoffe einer Reaktion ab. Was gilt jetzt für ihre Teilchen?"
+          en: "You cool the starting substances of a reaction. What is true of their particles now?"
         options:
-          - text: { de: Sie bewegen sich schneller., en: They move faster. }
-            correct: true
-            info:
-              {
-                de: "Wärme zeigt sich in der Bewegung der Teilchen.",
-                en: "Heat shows in the movement of the particles.",
-              }
-          - text: { de: Sie stoßen öfter zusammen., en: They collide more often. }
-            correct: true
-            info:
-              {
-                de: "Wer schneller fliegt, trifft in derselben Zeit mehr andere.",
-                en: "Faster particles hit more others in the same time.",
-              }
-          - text: { de: Sie werden größer., en: They get bigger. }
-            correct: false
-            info:
-              {
-                de: "Ein Teilchen behält seine Größe. Vergleiche die Kugeln im Modell bei kalt und warm.",
-                en: "A particle keeps its size. Compare the balls in the model at cold and warm.",
-              }
           - text:
               {
-                de: Die Luft zwischen ihnen wird warm und schiebt sie an.,
-                en: The air between them warms up and pushes them.,
+                de: "Sie werden kleiner und finden sich schlechter.",
+                en: "They shrink and find each other less easily.",
               }
             correct: false
             info:
               {
-                de: "Zwischen den Teilchen ist nichts, auch keine Luft.",
-                en: "There is nothing between the particles, not even air.",
+                de: "Ein Teilchen behält seine Größe. Was ändert sich beim Kühlen wirklich?",
+                en: "A particle keeps its size. What really changes on cooling?",
               }
+          - text: { de: "Sie stoßen seltener zusammen.", en: "They collide less often." }
+            correct: true
+            info:
+              {
+                de: "Langsamere Teilchen treffen in derselben Zeit weniger andere.",
+                en: "Slower particles hit fewer others in the same time.",
+              }
+          - text: { de: "Sie stehen still, bis du wieder erwärmst.", en: "They stand still until you heat again." }
+            correct: false
+            info:
+              {
+                de: "Teilchen bewegen sich auch in der Kälte, nur langsamer.",
+                en: "Particles move in the cold too, only more slowly.",
+              }
+          - text: { de: "Ihre Zusammenstöße sind weniger heftig.", en: "Their collisions are less hard." }
+            correct: true
+            info: { de: "Wer langsamer ist, stößt schwächer an.", en: "Slower ones hit less hard." }
         explanation:
-          de: Schneller, und deshalb öfter und heftiger, aber nicht größer.
-          en: Faster, and therefore more often and harder, but not bigger.
+          de: "Kälter heißt langsamer: seltener und schwächer stoßen, aber gleich groß bleiben."
+          en: "Colder means slower: collisions are rarer and weaker, the size stays the same."
       - type: number
-        id: zeit-lauwarm
+        id: zeit-vorsprung
         hint:
-          de: "Stelle den Regler auf die mittlere Stufe und lies die Stoppuhr ab, wenn sie anhält."
-          en: "Set the control to the middle step and read the stopwatch when it stops."
+          de: "Miss zweimal und lies jede Zeit in der Liste „Deine Messungen“ ab. Was heißt „früher“?"
+          en: "Measure twice and read each time in “Your measurements”. What does “sooner” mean?"
         text:
-          de: "Miss im Modell bei „lauwarm“. Wie viele Sekunden zeigt die Stoppuhr, wenn 6 Paare reagiert haben?"
-          en: "Measure in the model at “lukewarm”. How many seconds does the stopwatch show when 6 pairs have reacted?"
-        answer: 7.3
-        tolerance: 0.2
-        unit: { de: s, en: s }
+          de: "Miss im Modell bei „kalt“ und bei „warm“. Um wie viele Sekunden ist „warm“ früher fertig?"
+          en: "Measure in the model at “cold” and at “warm”. By how many seconds does “warm” finish sooner?"
+        answer: 11.0
+        tolerance: 0.3
+        unit: { de: "s", en: "s" }
         mistakes:
           - answer: 14.7
             message:
               {
-                de: "Das ist die Zeit bei „kalt“. Stelle den Regler auf „lauwarm“.",
-                en: "That is the time at “cold”. Move the control to “lukewarm”.",
+                de: "Das ist die Zeit bei „kalt“ allein. Gefragt ist der Unterschied zu „warm“.",
+                en: "That is the time at “cold” alone. The question is the difference to “warm”.",
               }
           - answer: 3.7
             message:
               {
-                de: "Das ist die Zeit bei „warm“. Stelle den Regler auf „lauwarm“.",
-                en: "That is the time at “warm”. Move the control to “lukewarm”.",
+                de: "Das ist die Zeit bei „warm“ allein. Gefragt ist der Unterschied zu „kalt“.",
+                en: "That is the time at “warm” alone. The question is the difference to “cold”.",
+              }
+          - answer: 18.4
+            message:
+              {
+                de: "Du hast die Zeiten addiert. Wie viel früher fertig heißt: eine Zeit von der anderen abziehen.",
+                en: "You added the times. “How much sooner” means subtracting one time from the other.",
               }
         explanation:
-          de: Lauwarm liegt zwischen kalt und warm, deshalb liegt auch die Zeit dazwischen.
-          en: Lukewarm lies between cold and warm, and so does the time.
+          de: "Warm sind die Teilchen schneller und stoßen öfter zusammen. Deshalb sind 6 Paare viel früher fertig."
+          en: "Warm particles are faster and collide more often. So 6 pairs are done much sooner."
       - type: number
         id: stoesse-je-sekunde
         hint:
           de: "In der Liste „Deine Messungen“ stehen die Stöße je Sekunde. Teile den größeren Wert durch den kleineren."
           en: "The list “Your measurements” shows collisions per second. Divide the larger value by the smaller one."
         text:
-          de: "Miss kalt und warm. Wie oft so viele Zusammenstöße je Sekunde gibt es warm wie kalt? Runde auf eine ganze Zahl."
+          de: "Miss kalt und warm. Wie viel Mal so viele Zusammenstöße je Sekunde gibt es bei „warm“ wie bei „kalt“? Runde auf eine ganze Zahl."
           en: "Measure cold and warm. How many times as many collisions per second are there when warm? Round to a whole number."
         answer: 4
         tolerance: 0
@@ -241,56 +246,97 @@ blocks:
           de: Warum ist eine Reaktion im Warmen schneller fertig? Verschiebe die Glieder der Kette in die richtige Reihenfolge.
           en: Why is a reaction finished sooner when warm? Move the links of the chain into the right order.
         items:
-          - { de: Stoff wird warm, en: Stuff warms }
-          - { de: Teilchen schneller, en: Faster balls }
-          - { de: Mehr harte Stöße, en: More hard hits }
-          - { de: Mehr neue Teilchen, en: More new balls }
+          - { de: Stoff wird warm, en: Substance warms }
+          - { de: Teilchen schneller, en: Particles faster }
+          - { de: Mehr harte Stöße, en: More hard col­lisions }
+          - { de: Mehr neue Teilchen, en: More new particles }
           - { de: Früher fertig, en: Done sooner }
         explanation:
           de: Die Temperatur wirkt über die Bewegung der Teilchen.
           en: Temperature acts through the movement of the particles.
       - type: single-choice
-        id: knicklicht-kalt
+        id: zwei-glaeser
         text:
-          de: In Eiswasser leuchtet ein Knicklicht schwächer als in warmem Wasser. Das Licht entsteht bei einer Reaktion. Wie erklärst du das?
-          en: In ice water a glow stick shines more weakly than in warm water. The light comes from a reaction. How do you explain this?
+          de: "In zwei Gläsern sind dieselben Ausgangsstoffe in gleicher Menge. Nur die Temperatur ist verschieden. In Glas A ist die Reaktion nach 40 s fertig, in Glas B erst nach 160 s. Jemand sagt: „In A sind mehr Teilchen, deshalb ging es schneller.“ Was stimmt?"
+          en: "Two glasses hold the same starting substances in the same amounts. Only the temperature differs. In glass A the reaction is finished after 40 s, in glass B only after 160 s. Someone says: “A has more particles, so it was faster.” What is true?"
         options:
           - text:
-              de: Die Teilchen sind langsamer und stoßen seltener und schwächer zusammen.
-              en: The particles are slower and collide less often and less hard.
+              {
+                de: "Stimmt, denn Wärme macht neue Teilchen der Ausgangsstoffe.",
+                en: "True, because heat makes new particles of the starting substances.",
+              }
+            correct: false
+            info:
+              {
+                de: "Erwärmen macht die Teilchen nicht mehr. Die Mengen sind laut Aufgabe gleich.",
+                en: "Heating does not make more particles. The task says the amounts are equal.",
+              }
+          - text:
+              { de: "Nein: B war wärmer, deshalb hat es länger gedauert.", en: "No: B was warmer, so it took longer." }
+            correct: false
+            info:
+              {
+                de: "Überlege, ob Wärme eine Reaktion schneller oder langsamer macht.",
+                en: "Think about whether heat makes a reaction faster or slower.",
+              }
+          - text:
+              {
+                de: "Nein: In A sind die Teilchen größer und treffen sich leichter.",
+                en: "No: in A the particles are bigger and meet more easily.",
+              }
+            correct: false
+            info:
+              { de: "Teilchen ändern beim Erwärmen ihre Größe nicht.", en: "Particles do not change size on heating." }
+          - text:
+              {
+                de: "Nein: Es sind gleich viele. A war wärmer, die Teilchen stießen öfter und heftiger.",
+                en: "No: there are equally many. A was warmer, the particles collided more often and harder.",
+              }
             correct: true
             info:
-              de: Je Sekunde klappen weniger Stöße, also entsteht weniger Licht.
-              en: Fewer collisions work per second, so less light is made.
-          - text:
-              de: Die Teilchen werden in der Kälte kleiner und finden sich nicht.
-              en: The particles shrink in the cold and cannot find each other.
-            correct: false
-            info:
-              de: Teilchen ändern ihre Größe nicht.
-              en: Particles do not change size.
-          - text:
-              de: Die Teilchen stehen still und stoßen gar nicht mehr.
-              en: The particles stand still and no longer collide at all.
-            correct: false
-            info:
-              de: Sie bewegen sich auch in der Kälte, nur langsamer. Das Licht leuchtet ja noch.
-              en: They still move in the cold, only more slowly. The stick still shines.
-          - text:
-              de: Die Kälte nimmt dem Knicklicht die Ausgangsstoffe weg.
-              en: The cold takes the starting substances out of the glow stick.
-            correct: false
-            info:
-              de: Die Stoffe sind noch da. Nur die Stöße ändern sich.
-              en: The substances are still there. Only the collisions change.
+              {
+                de: "Gleiche Menge heißt gleich viele Teilchen. Den Unterschied macht ihr Tempo.",
+                en: "The same amount means equally many particles. Their speed makes the difference.",
+              }
         explanation:
-          de: Kühlen bremst Reaktionen. Deshalb leuchtet das kalte Knicklicht schwächer.
-          en: Cooling slows reactions. That is why the cold glow stick shines more weakly.
+          de: "Die schnellere Reaktion lief im wärmeren Glas. Schnellere Teilchen stoßen öfter und heftiger zusammen."
+          en: "The faster reaction ran in the warmer glass. Faster particles collide more often and harder."
         links:
-          - title:
-              de: Leuchtstäbe und Temperatur (University of Washington, englisch)
-              en: Kinetics of light sticks (University of Washington)
-            url: https://chem.washington.edu/lecture-demos/kinetics-light-sticks
+          - title: { de: "Reaktionsgeschwindigkeit (Wikipedia)", en: "Reaction rate (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Reaktionsgeschwindigkeit
+      - type: number
+        id: stoesse-rechnen
+        hint:
+          de: "Rechne zuerst für jede Temperatur, wie lange die Stöße brauchen. Vergleiche dann die Zeiten."
+          en: "First work out for each temperature how long the collisions take. Then compare the times."
+        text:
+          de: "Neues Modell: Bis zum Ende braucht es immer 48 Zusammenstöße. Warm passieren 12 Stöße je Sekunde, kalt 3 je Sekunde. Um wie viele Sekunden dauert es kalt länger als warm?"
+          en: "A different model: it always takes 48 collisions to finish. Warm there are 12 collisions per second, cold 3 per second. How many seconds longer does it take when cold than when warm?"
+        answer: 12
+        tolerance: 0
+        unit: { de: "s", en: "s" }
+        mistakes:
+          - answer: 16
+            message:
+              {
+                de: "Das ist die ganze Zeit bei „kalt“. Ziehe noch die Zeit bei „warm“ ab.",
+                en: "That is the whole time at “cold”. Now subtract the time at “warm”.",
+              }
+          - answer: 4
+            message:
+              {
+                de: "Prüfe, was du berechnet hast: Ist das eine Zeit allein oder der Unterschied der zwei Zeiten?",
+                en: "Check what you worked out: is it one time alone or the difference between the two times?",
+              }
+          - answer: 9
+            message:
+              {
+                de: "Du hast die Stöße je Sekunde abgezogen. Rechne zuerst für jede Temperatur die Zeit aus.",
+                en: "You subtracted the collisions per second. First work out the time for each temperature.",
+              }
+        explanation:
+          de: "Kalt dauert es 48 : 3 = 16 s, warm 48 : 12 = 4 s. Der Unterschied ist 12 s. Gleich viele Stöße, aber weniger je Sekunde: Das dauert länger."
+          en: "Cold it takes 48 ÷ 3 = 16 s, warm 48 ÷ 12 = 4 s. The difference is 12 s. The same number of collisions but fewer per second takes longer."
       - type: text
         text:
           de: "Damit ist dein Laborbuch voll: Du erkennst neue Stoffe, verfolgst die Masse, kehrst Reaktionen um und erklärst ihr Tempo mit Teilchen."

@@ -176,39 +176,48 @@ blocks:
       en: Practice
     blocks:
       - type: true-false
-        id: glut-verbrennung
+        id: glut-ohne-flamme
         hint:
           de: "Lies die Erklärung des Begriffs: Womit reagiert der Stoff bei einer Verbrennung?"
           en: "Think of the definition: what does the substance react with in a combustion?"
         text:
-          de: "Glühende Stahlwolle zeigt keine Flamme. Deshalb ist das keine Verbrennung."
-          en: "Glowing steel wool shows no flame. So this is not a combustion."
-        answer: false
+          de: "Glühende Stahlwolle zeigt keine Flamme. Trotzdem ist das eine Verbrennung."
+          en: "Glowing steel wool shows no flame. It is a combustion all the same."
+        answer: true
         explanation:
-          de: Entscheidend ist die Reaktion mit Sauerstoff, bei der neue Stoffe entstehen. Eine Flamme ist nicht nötig, auch Glut zählt.
-          en: What counts is the reaction with oxygen that forms new substances. A flame is not needed, a glow counts too.
-      - type: matching
-        id: loeschen-seite
-        hint:
-          de: "Frage bei jeder Handlung: Fehlt danach Luft, Brennbares oder Wärme?"
-          en: "Ask for each action: is air, fuel or heat missing afterwards?"
-        text:
-          de: "Welche Seite des Dreiecks nimmst du weg?"
-          en: "Which side of the triangle do you take away?"
-        pairs:
-          - left: { de: Sand auf brennende Holzreste schütten, en: Pouring sand on burning wood scraps }
-            right: { de: Sauerstoff, en: oxygen }
-          - left: { de: Den Gashahn zudrehen, en: Closing the gas tap }
-            right: { de: Brennstoff, en: fuel }
-          - left: { de: Brennendes Holz mit Wasser übergießen, en: Pouring water over burning wood }
-            right: { de: Wärme, en: heat }
-        explanation:
-          de: Sand deckt zu und hält Luft fern. Der Hahn stoppt den Nachschub. Wasser kühlt unter die nötige Temperatur.
-          en: Sand covers and keeps air away. The tap stops the supply. Water cools below the temperature that is needed.
+          de: "Entscheidend ist die Reaktion mit Sauerstoff, bei der neue Stoffe entstehen. Eine Flamme ist nicht nötig, auch Glut zählt."
+          en: "What counts is the reaction with oxygen that forms new substances. A flame is not needed, a glow counts too."
         links:
-          - title:
-              de: Verbrennungsdreieck (Wikipedia)
-              en: Fire triangle (Wikipedia, German)
+          - title: { de: "Verbrennungsdreieck (Wikipedia)", en: "Fire triangle (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Verbrennungsdreieck
+      - type: matching
+        id: loeschen-faelle
+        hint:
+          de: "Frage bei jeder Handlung: Fehlt danach Sauerstoff, Brennstoff oder Wärme?"
+          en: "Ask for each action: is oxygen, fuel or heat missing afterwards?"
+        text:
+          de: "Welche Seite des Verbrennungsdreiecks nimmst du weg?"
+          en: "Which side of the fire triangle do you take away?"
+        pairs:
+          - left:
+              {
+                de: "Eine Löschdecke über brennende Kleidung werfen",
+                en: "Throwing a fire blanket over burning clothes",
+              }
+            right: { de: "Sauerstoff", en: "oxygen" }
+          - left: { de: "Kein Holz mehr ins Lagerfeuer nachlegen", en: "Putting no more wood on the campfire" }
+            right: { de: "Brennstoff", en: "fuel" }
+          - left:
+              {
+                de: "Glühende Holzkohle in einen Eimer Wasser legen",
+                en: "Putting glowing charcoal into a bucket of water",
+              }
+            right: { de: "Wärme", en: "heat" }
+        explanation:
+          de: "Die Decke hält die Luft fern. Ohne neues Holz geht der Brennstoff aus. Das Wasser kühlt die Kohle."
+          en: "The blanket keeps the air away. Without new wood the fuel runs out. The water cools the charcoal."
+        links:
+          - title: { de: "Verbrennungsdreieck (Wikipedia)", en: "Fire triangle (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Verbrennungsdreieck
       - type: number
         id: sauerstoff-aufgenommen
@@ -230,83 +239,105 @@ blocks:
           de: Der Unterschied zwischen nachher und vorher ist der Sauerstoff, 50,6 g − 50,0 g = 0,6 g.
           en: The difference between after and before is the oxygen, 50.6 g − 50.0 g = 0.6 g.
       - type: single-choice
-        id: zuendung-ohne-funke
+        id: zuendung-zwei-wege
         text:
-          de: "Öl in einer Pfanne wird immer heißer. Plötzlich brennt es, obwohl keine Flamme und kein Funke in der Nähe sind. Was ist passiert?"
-          en: "Oil in a pan gets hotter and hotter. Suddenly it burns although there is no flame or spark nearby. What happened?"
+          de: "Fall A: Du hältst ein brennendes Streichholz an Papier. Fall B: Öl wird in der Pfanne immer heißer und brennt plötzlich, ohne Flamme und Funke. Was stimmt?"
+          en: "Case A: you hold a burning match to paper. Case B: oil in a pan gets hotter and hotter and suddenly burns, without flame or spark. What is true?"
         options:
           - text:
-              de: Das Öl hat seine Zündtemperatur erreicht.
-              en: The oil reached its ignition temperature.
+              {
+                de: "A und B: Eine Zündquelle liefert Energie, in B ist sie nur unsichtbar.",
+                en: "A and B: an ignition source gives energy, in B it is just invisible.",
+              }
+            correct: false
+            info:
+              {
+                de: "In B gibt es weder Flamme noch Funke. Überlege, was das Öl allein heiß genug macht.",
+                en: "In B there is neither flame nor spark. Think about what makes the oil hot enough on its own.",
+              }
+          - text:
+              {
+                de: "In A liefert die Flamme Zündenergie, in B hat das Öl die Zündtemperatur erreicht.",
+                en: "In A the flame gives ignition energy, in B the oil reached its ignition temperature.",
+              }
             correct: true
             info:
-              de: Ab der Zündtemperatur beginnt ein Stoff ohne Zündquelle zu brennen.
-              en: From the ignition temperature a substance starts burning without an ignition source.
+              {
+                de: "Zwei Wege zum Brand: eine Zündquelle an einer Stelle oder genug Hitze im ganzen Stoff.",
+                en: "Two ways to start a fire: an ignition source at one spot, or enough heat in the whole substance.",
+              }
           - text:
-              de: Ein Funke hat Zündenergie geliefert.
-              en: A spark delivered ignition energy.
+              {
+                de: "In B brennt nicht das Öl, sondern die heiß gewordene Luft.",
+                en: "In B it is not the oil that burns but the air that got hot.",
+              }
             correct: false
             info:
-              de: Die Aufgabe sagt, dass es keinen Funken gab. Zündenergie kommt von einer Zündquelle.
-              en: The task says there was no spark. Ignition energy comes from an ignition source.
-          - text:
-              de: Der Sauerstoff der Luft ist heiß geworden und hat allein gebrannt.
-              en: The oxygen in the air got hot and burned on its own.
-            correct: false
-            info:
-              de: Sauerstoff ist nicht der Brennstoff. Ohne brennbaren Stoff brennt er nicht.
-              en: Oxygen is not the fuel. Without a flammable substance it does not burn.
+              {
+                de: "Sauerstoff ist nicht der Brennstoff. Ohne brennbaren Stoff brennt nichts.",
+                en: "Oxygen is not the fuel. Without a flammable substance nothing burns.",
+              }
         explanation:
-          de: "Das Erhitzen allein hat gereicht: Die Zündtemperatur war erreicht."
-          en: "Heating alone was enough: the ignition temperature was reached."
+          de: "In A startet eine Zündquelle den Brand. In B reicht das Erhitzen allein."
+          en: "In A an ignition source starts the fire. In B heating alone is enough."
         links:
-          - title:
-              de: Zündtemperatur (Wikipedia)
-              en: Autoignition temperature (Wikipedia, German)
+          - title: { de: "Zündtemperatur (Wikipedia)", en: "Autoignition temperature (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Z%C3%BCndtemperatur
       - type: multiple-choice
-        id: kerze-glas
+        id: kerze-glas-gruende
         text:
           de: "Die Kerze unter dem Glas geht aus. Welche Aussagen stimmen?"
           en: "The candle under the glass goes out. Which statements are true?"
         options:
-          - text:
-              de: Unter dem Glas fehlt der Nachschub an Sauerstoff.
-              en: Under the glass no new oxygen can get in.
-            correct: true
-            info:
-              de: Das Glas hält neue Luft fern. Damit fehlt eine Seite des Dreiecks.
-              en: The glass keeps fresh air away. So one side of the triangle is missing.
-          - text:
-              de: Das Wachs ist unter dem Glas verschwunden.
-              en: The wax vanished under the glass.
+          - text: { de: "Das Wachs ist unter dem Glas aufgebraucht.", en: "The wax under the glass is used up." }
             correct: false
             info:
-              de: Die Kerze steht noch da, mit Wachs und Docht. Außerdem verschwindet bei Reaktionen kein Stoff.
-              en: The candle is still there, with wax and wick. And no substance vanishes in a reaction.
+              {
+                de: "Die Kerze steht noch da, mit Wachs und Docht. Prüfe, was nicht mehr nachkommt.",
+                en: "The candle is still there, with wax and wick. Check what no longer gets in.",
+              }
           - text:
-              de: Ein Deckel auf einer brennenden Pfanne wirkt ähnlich.
-              en: A lid on a burning pan works in a similar way.
+              {
+                de: "Unter einem größeren Glas brennt sie länger, geht aber auch aus.",
+                en: "Under a bigger glass it burns longer but goes out as well.",
+              }
             correct: true
             info:
-              de: Auch der Deckel hält Luft vom Brennstoff fern.
-              en: The lid keeps air away from the fuel too.
+              {
+                de: "Mehr Glas heißt mehr Luft und damit mehr Sauerstoff. Nachschub kommt trotzdem keiner.",
+                en: "More glass means more air and so more oxygen. But still nothing new gets in.",
+              }
+          - text:
+              {
+                de: "Hebst du das Glas an, solange die Flamme noch brennt, kann sie weiterbrennen.",
+                en: "If you lift the glass while the flame still burns, it can keep burning.",
+              }
+            correct: true
+            info:
+              {
+                de: "Dann kommt wieder Luft an den Docht. Alle drei Seiten sind da.",
+                en: "Then air reaches the wick again. All three sides are there.",
+              }
+          - text:
+              {
+                de: "Das Glas kühlt die Flamme so stark, dass die Wärme fehlt.",
+                en: "The glass cools the flame so much that heat is missing.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Glas fasst die Flamme nicht an. Überlege, was es von außen fernhält.",
+                en: "The glass does not touch the flame. Think about what it keeps out.",
+              }
         explanation:
-          de: Das Glas nimmt die Seite Sauerstoff weg.
-          en: The glass takes away the oxygen side.
+          de: "Das Glas nimmt nicht den Brennstoff und nicht die Wärme weg, sondern den Nachschub an Sauerstoff."
+          en: "The glass takes away neither fuel nor heat but the supply of oxygen."
       - type: single-choice
         id: schneise
         text:
           de: Bei einem Waldbrand fällt die Feuerwehr vor dem Feuer alle Bäume in einem breiten Streifen und räumt sie weg. Warum kommt das Feuer dort meist nicht weiter?
           en: In a forest fire the fire brigade fells all trees in a wide strip ahead of the fire and clears them away. Why does the fire usually not get across?
         options:
-          - text:
-              de: Im Streifen fehlt der Brennstoff. Damit fehlt eine Seite des Dreiecks.
-              en: The strip has no fuel. So one side of the triangle is missing.
-            correct: true
-            info:
-              de: Ohne Holz und Laub kann das Feuer dort nicht weiterbrennen.
-              en: Without wood and leaves the fire cannot keep burning there.
           - text:
               de: Im Streifen ohne Bäume gibt es keinen Sauerstoff mehr.
               en: There is no oxygen left in the strip without trees.
@@ -328,9 +359,72 @@ blocks:
             info:
               de: Freie Fläche entzieht dem Feuer keine Wärme wie Wasser. Frage, was dort fehlt.
               en: Open ground does not take heat away like water. Ask what is missing there.
+          - text:
+              de: Im Streifen fehlt der Brennstoff. Damit fehlt eine Seite des Dreiecks.
+              en: The strip has no fuel. So one side of the triangle is missing.
+            correct: true
+            info:
+              de: Ohne Holz und Laub kann das Feuer dort nicht weiterbrennen.
+              en: Without wood and leaves the fire cannot keep burning there.
         explanation:
           de: Die Schneise nimmt den Brennstoff weg. Funken können trotzdem hinüberfliegen, deshalb bleibt die Feuerwehr wachsam.
           en: The firebreak takes away the fuel. Sparks can still fly across, so the fire brigade stays alert.
+      - type: single-choice
+        id: stahlwolle-glas
+        text:
+          de: "Zwei Schalen mit Stahlwolle wiegen je 50,0 g (Beispielwerte). Schale 1 verglüht offen und wiegt danach 50,6 g. Schale 2 verglüht unter einem Glas. Die Glut geht früh aus, die Schale wiegt 50,2 g. Was erklärt den Unterschied?"
+          en: "Two dishes with steel wool weigh 50.0 g each (example values). Dish 1 burns out in the open and then weighs 50.6 g. Dish 2 burns under a glass. The glow stops early and the dish weighs 50.2 g. What explains the difference?"
+        options:
+          - text:
+              {
+                de: "Unter dem Glas fehlte Sauerstoff: Sie hat nur 0,2 g statt 0,6 g aufgenommen.",
+                en: "Oxygen ran short under the glass: it took up only 0.2 g instead of 0.6 g.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Zunahme ist der aufgenommene Sauerstoff, und unter dem Glas kommt keiner nach.",
+                en: "The gain is the oxygen taken up, and under the glass no new oxygen gets in.",
+              }
+          - text:
+              {
+                de: "Unter dem Glas sind 0,4 g Stahlwolle verschwunden.",
+                en: "Under the glass 0.4 g of steel wool disappeared.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Schale ist schwerer als vorher, nicht leichter. Vergleiche jede Schale mit ihrem Anfang.",
+                en: "The dish is heavier than before, not lighter. Compare each dish with its start.",
+              }
+          - text:
+              {
+                de: "Unter dem Glas fehlte Brennstoff: Sie hat 0,4 g Sauerstoff zu viel.",
+                en: "Fuel ran short under the glass: it has 0.4 g of oxygen too much.",
+              }
+            correct: false
+            info:
+              {
+                de: "In beiden Schalen lag gleich viel Stahlwolle. Was unterscheidet die Schalen?",
+                en: "Both dishes held the same amount of steel wool. What is different between them?",
+              }
+          - text:
+              {
+                de: "Unter dem Glas fehlte Sauerstoff: Sie hat 50,2 g Sauerstoff aufgenommen.",
+                en: "Oxygen ran short under the glass: it took up 50.2 g of oxygen.",
+              }
+            correct: false
+            info:
+              {
+                de: "50,2 g ist die Masse am Ende. Gefragt ist, was dazugekommen ist.",
+                en: "50.2 g is the mass at the end. What was added?",
+              }
+        explanation:
+          de: "Offen kamen 50,6 g − 50,0 g = 0,6 g Sauerstoff dazu, unter dem Glas nur 50,2 g − 50,0 g = 0,2 g. Ohne Nachschub ging die Glut früh aus."
+          en: "In the open 50.6 g − 50.0 g = 0.6 g of oxygen were added, under the glass only 50.2 g − 50.0 g = 0.2 g. Without a supply the glow stopped early."
+        links:
+          - title: { de: "Verbrennungsdreieck (Wikipedia)", en: "Fire triangle (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Verbrennungsdreieck
       - type: text
         text:
           de: "Ob sich eine Reaktion auch zurückdrehen lässt, siehst du im Kapitel [Reaktionen umkehren](/umkehren-beschleunigen/umkehrbarkeit/)."

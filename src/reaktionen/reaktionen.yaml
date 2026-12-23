@@ -156,11 +156,11 @@ blocks:
       - type: text
         text:
           de: |-
-            Farbänderung, Gasblasen, Wärme und Licht sind **Hinweise**. Sie können auch ohne Reaktion auftreten.
+            Farbänderung, Gasblasen, Wärme und Licht sind **Hinweise**. Sie können auch ohne Reaktion auftreten. Auch beim Lösen bleibt der Stoff derselbe: Salz ist dann im Wasser verteilt.
 
             Der **Beweis** ist ein neuer Stoff. Du erkennst ihn an seinem Steckbrief: So nennt man die Eigenschaften, die zusammen einen Stoff beschreiben. Passt der Steckbrief nachher zu keinem Stoff von vorher, ist ein neuer Stoff entstanden.
           en: |-
-            A change of colour, gas bubbles, heat and light are **hints**. They can also happen without a reaction.
+            A change of colour, gas bubbles, heat and light are **hints**. They can also happen without a reaction. Dissolving does not change the substance either: the salt is then spread out in the water.
 
             The **proof** is a new substance. You recognise it by its profile: the properties that together describe a substance. If the profile afterwards fits none of the substances from before, a new substance has been formed.
   - type: section
@@ -234,11 +234,11 @@ blocks:
           - type: text
             text:
               de: |-
-                **Wortgleichung:** Kupfer + Schwefel → Kupfersulfid
+                **Wortgleichung** (die Reaktion kurz in Worten): Kupfer + Schwefel → Kupfersulfid
 
                 Die Tafel beantwortet die Frage: Ist nachher ein Stoff mit anderem Steckbrief da? Lies jede Zeile von links nach rechts. Das Zeichen + heißt „und“, der Pfeil heißt „reagieren zu“: Kupfer und Schwefel reagieren zu Kupfersulfid. Farbe und Form passen weder zu Kupfer noch zu Schwefel. Also ist Kupfersulfid ein neuer Stoff, und es war eine chemische Reaktion.
               en: |-
-                **Word equation:** copper + sulfur → copper sulfide
+                **Word equation** (the reaction briefly in words): copper + sulfur → copper sulfide
 
                 The board answers the question: is there a substance with a different profile afterwards? Read each row from left to right. The sign + means “and”, the arrow means “react to form”: copper and sulfur react to form copper sulfide. Colour and shape fit neither copper nor sulfur. So copper sulfide is a new substance, and it was a chemical reaction.
   - type: section
@@ -253,6 +253,13 @@ blocks:
           de: Welche Beobachtungen können auf eine chemische Reaktion hinweisen?
           en: Which observations can hint at a chemical reaction?
         options:
+          - text:
+              de: Kochsalz (Natriumchlorid) verschwindet beim Umrühren in Wasser.
+              en: Table salt (sodium chloride) disappears when stirred into water.
+            correct: false
+            info:
+              de: Das Salz ist nicht weg, es ist im Wasser gelöst. Lässt du das Wasser verdampfen, bleibt es zurück.
+              en: The salt is not gone, it is dissolved in the water. You can get it back by letting the water evaporate.
           - text:
               de: Ein Feststoff färbt sich beim Erhitzen schwarz.
               en: A solid turns black when heated.
@@ -274,13 +281,6 @@ blocks:
             info:
               de: Licht und Wärme zeigen oft eine Reaktion an, zum Beispiel beim Verbrennen.
               en: Light and heat often show a reaction, for example when burning.
-          - text:
-              de: Kochsalz (Natriumchlorid) verschwindet beim Umrühren in Wasser.
-              en: Table salt (sodium chloride) disappears when stirred into water.
-            correct: false
-            info:
-              de: Das Salz ist nicht weg, es ist im Wasser gelöst. Lässt du das Wasser verdampfen, bleibt es zurück.
-              en: The salt is not gone, it is dissolved in the water. You can get it back by letting the water evaporate.
         explanation:
           de: Farbe, Gas, Licht und Wärme sind Hinweise. Beim Lösen bleibt das Salz derselbe Stoff.
           en: Colour, gas, light and heat are hints. When salt dissolves, it stays the same substance.
@@ -306,45 +306,65 @@ blocks:
               de: Chemische Reaktion (Wikipedia)
               en: Chemical reaction (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
-      - type: matching
-        id: ohne-reaktion
+      - type: multiple-choice
+        id: hinweis-oder-beweis
         hint:
-          de: "Frage bei jedem Fall: Was ist noch da, wenn das Ereignis vorbei ist?"
-          en: "Ask for each case: what is still there when it is over?"
+          de: "Was bleibt übrig, wenn alles vorbei und wieder kalt ist?"
+          en: "What is left when it is all over and cool again?"
         text:
-          de: Jeder Hinweis kann auch ohne Reaktion auftreten. Warum ist in diesen Fällen kein neuer Stoff entstanden? Ordne jedem Fall die passende Begründung zu.
-          en: Every hint can also happen without a reaction. Why has no new substance been formed in these cases? Match each case with the right reason.
-        pairs:
-          - left:
-              de: "Wärme: Ein Löffel wird in heißem Tee warm."
-              en: "Heat: a spoon gets warm in hot tea."
-            right:
-              de: "Abgekühlt wie vorher."
-              en: "Cooled: as before."
-          - left:
-              de: "Gasblasen: Wasser kocht im Topf."
-              en: "Gas bubbles: water boils in a pot."
-            right:
-              de: "Dampf wird wieder flüssig."
-              en: "Vapour turns liquid again."
-          - left:
-              de: "Licht: Der Draht einer Glühlampe leuchtet."
-              en: "Light: the wire in a light bulb shines."
-            right:
-              de: "Ausgeschaltet wie vorher."
-              en: "Switched off: as before."
-          - left:
-              de: "Neue Farbe: Blaue Tinte färbt ein Glas Wasser."
-              en: "New colour: blue ink colours a glass of water."
-            right:
-              de: "Farbstoff nur verteilt."
-              en: "Dye only spread out."
-        distractors:
-          - de: "Stoff ist verbraucht."
-            en: "Substance is used up."
+          de: "In welchen Fällen ist bewiesen, dass ein neuer Stoff entstanden ist?"
+          en: "In which cases is it proven that a new substance has been formed?"
+        options:
+          - text:
+              {
+                de: "Ein grauer Metalldraht glüht in der Flamme. Kalt ist er wieder grau und biegsam.",
+                en: "A grey metal wire glows in the flame. When cool it is grey and bendy again.",
+              }
+            correct: false
+            info:
+              {
+                de: "Kalt hat der Draht denselben Steckbrief wie vorher. Das Glühen war nur ein Hinweis.",
+                en: "When cool the wire has the same profile as before. The glow was only a hint.",
+              }
+          - text:
+              {
+                de: "Ein glänzendes Blech ist nach dem Erhitzen schwarz und brüchig, auch kalt.",
+                en: "A shiny metal sheet is black and brittle after heating, even when cool.",
+              }
+            correct: true
+            info:
+              {
+                de: "Farbe und Form passen auch kalt nicht mehr zum Blech. Das ist ein neuer Steckbrief.",
+                en: "Colour and shape no longer fit the sheet, even when cool. That is a new profile.",
+              }
+          - text:
+              {
+                de: "Wasser sprudelt beim Kochen. Am kalten Deckel wird der Dampf wieder zu Wasser.",
+                en: "Water bubbles when boiling. On the cold lid the vapour turns into water again.",
+              }
+            correct: false
+            info:
+              {
+                de: "Blasen und Dampf sehen nach Veränderung aus. Am Deckel ist aber derselbe Stoff da.",
+                en: "Bubbles and vapour look like a change. But on the lid it is the same substance.",
+              }
+          - text:
+              {
+                de: "Zwei klare Flüssigkeiten werden gemischt. Ein gelber Feststoff entsteht, den es vorher nicht gab.",
+                en: "Two clear liquids are mixed. A yellow solid forms that was not there before.",
+              }
+            correct: true
+            info:
+              {
+                de: "Keiner der Stoffe von vorher war gelb und fest. Es ist ein Stoff mit neuem Steckbrief da.",
+                en: "None of the substances from before was yellow and solid. There is a substance with a new profile.",
+              }
         explanation:
-          de: "In allen vier Fällen sind die Stoffe nachher noch da: Metall, Wasser, Draht und der blaue Farbstoff. Deshalb reicht ein Hinweis allein nie."
-          en: "In all four cases the substances are still there afterwards: metal, water, wire and the blue dye. That is why one hint alone is never enough."
+          de: "Frage bei jedem Fall: Welche Stoffe sind nachher da, und hatten sie ihre Eigenschaften schon vorher?"
+          en: "Ask for each case: which substances are there afterwards, and did they have these properties before?"
+        links:
+          - title: { de: "Chemische Reaktion (Wikipedia)", en: "Chemical reaction (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: single-choice
         id: silberloeffel-tafel
         text:
@@ -451,13 +471,6 @@ blocks:
           en: You heat sugar in a pan and it turns brown. Which observation shows most surely that a new substance has been formed?
         options:
           - text:
-              de: "Auch abgekühlt bleibt er braun und riecht anders als Zucker."
-              en: "Even after cooling it stays brown and smells different from sugar."
-            correct: true
-            info:
-              de: "Farbe und Geruch passen nicht mehr zum Zucker, auch ohne Hitze. Das ist ein neuer Steckbrief."
-              en: "Colour and smell no longer fit sugar, even without the heat. That is a new profile."
-          - text:
               de: "Der Zucker ist sehr heiß geworden."
               en: "The sugar has become very hot."
             correct: false
@@ -471,6 +484,13 @@ blocks:
             info:
               de: "Flüssig werden ist zuerst ein Schmelzen: eine Zustandsänderung. Sie zeigt keinen neuen Stoff an."
               en: "Becoming liquid is melting: a change of state. It does not show a new substance."
+          - text:
+              de: "Auch abgekühlt bleibt er braun und riecht anders als Zucker."
+              en: "Even after cooling it stays brown and smells different from sugar."
+            correct: true
+            info:
+              de: "Farbe und Geruch passen nicht mehr zum Zucker, auch ohne Hitze. Das ist ein neuer Steckbrief."
+              en: "Colour and smell no longer fit sugar, even without the heat. That is a new profile."
           - text:
               de: "Die Pfanne gibt Wärme ab."
               en: "The pan gives off heat."
@@ -486,26 +506,82 @@ blocks:
               de: Karamellisierung (Wikipedia)
               en: Caramelisation (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Karamellisierung
-      - type: ordering
-        id: pruefen-reihenfolge
-        hint:
-          de: "Womit kannst du am Ende vergleichen, wenn du nichts aufgeschrieben hast?"
-          en: "What can you compare with at the end if you noted nothing?"
+      - type: single-choice
+        id: mia-blasen
         text:
-          de: Du willst beweisen, dass beim Erhitzen eines Stoffs eine Reaktion abläuft. Verschiebe die Schritte in eine sinnvolle Reihenfolge.
-          en: You want to prove that a reaction takes place when a substance is heated. Move the steps into a sensible order.
-        items:
-          - de: Stoff vorher prüfen
-            en: Test it before
-          - de: Stoff erhitzen
-            en: Heat it
-          - de: Stoff nachher prüfen
-            en: Test it after
-          - de: Beides ver­gleichen
-            en: Compare both
+          de: "Beim Erhitzen von Stoff X stiegen Blasen auf. Mia sagt: „Es war eine Reaktion, weil Blasen aufgestiegen sind.“ Lies die Tafel. Was stimmt?"
+          en: "When substance X was heated, bubbles rose. Mia says: “It was a reaction because bubbles rose.” Read the board. What is true?"
+        material:
+          - type: table
+            caption:
+              de: "Stoff · Tafel: Stoff X wird erhitzt und dann abgekühlt"
+              en: "Substance · board: substance X is heated, then cooled"
+            header:
+              - { de: Was, en: What }
+              - { de: Vorher, en: Before }
+              - { de: Nachher, en: After }
+            rowHeaders: true
+            rows:
+              - - { de: Farbe, en: Colour }
+                - { de: weiß, en: white }
+                - { de: braun, en: brown }
+              - - { de: Form, en: Shape }
+                - { de: glatt, en: smooth }
+                - { de: bröckelig, en: crumbly }
+              - - { de: Wärme, en: Heat }
+                - { de: kalt, en: cool }
+                - { de: kalt, en: cool }
+        options:
+          - text:
+              {
+                de: "Mia hat recht: Blasen beweisen immer einen neuen Stoff.",
+                en: "Mia is right: bubbles always prove a new substance.",
+              }
+            correct: false
+            info:
+              {
+                de: "Blasen steigen auch beim Kochen von Wasser auf. Sie sind nur ein Hinweis.",
+                en: "Bubbles also rise when water boils. They are only a hint.",
+              }
+          - text:
+              {
+                de: "Es war keine Reaktion, denn Blasen gibt es auch beim Kochen.",
+                en: "It was no reaction, because boiling also gives bubbles.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dass Blasen nichts beweisen, heißt nicht, dass es keine Reaktion war. Lies die Tafel.",
+                en: "That bubbles prove nothing does not mean there was no reaction. Read the board.",
+              }
+          - text:
+              {
+                de: "Es war eine Reaktion. Der Beweis sind aber Farbe und Form, nicht die Blasen.",
+                en: "It was a reaction. But the proof is colour and shape, not the bubbles.",
+              }
+            correct: true
+            info:
+              {
+                de: "Auch kalt sind Farbe und Form anders. Das ist ein neuer Steckbrief.",
+                en: "Even when cool, colour and shape are different. That is a new profile.",
+              }
+          - text:
+              {
+                de: "Es war keine Reaktion, denn am Ende ist der Stoff wieder kalt.",
+                en: "It was no reaction, because the substance is cool again at the end.",
+              }
+            correct: false
+            info:
+              {
+                de: "Kalt oder warm gehört nicht zum Steckbrief. Vergleiche die anderen Zeilen.",
+                en: "Cool or warm is not part of the profile. Compare the other rows.",
+              }
         explanation:
-          de: Ohne Notiz vorher kannst du später nicht vergleichen. Erst der Vergleich zeigt, ob ein neuer Stoff da ist.
-          en: Without a note from before you cannot compare later. Only the comparison shows whether there is a new substance.
+          de: "Mias Ergebnis kann stimmen und ihre Begründung trotzdem nicht reichen. Entscheidend sind die Eigenschaften nach dem Abkühlen."
+          en: "Mia can reach the right result and still give a reason that is not enough. What counts are the properties after cooling."
+        links:
+          - title: { de: "Chemische Reaktion (Wikipedia)", en: "Chemical reaction (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: text
         text:
           de: "Dein erster Eintrag steht: Hinweise beobachtet, neuen Stoff nachgewiesen. Als Nächstes prüfst du Vorgänge, die wie Reaktionen aussehen und keine sind: [Reaktion oder Zustandsänderung?](/reaktionen/zustandsaenderung/)"

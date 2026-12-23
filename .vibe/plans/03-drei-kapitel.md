@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 3
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 8, explainer-readable-without-js: 1, pages-reachable: 1 }
+failedChecks: { accessible: 1, checks-pass: 11, explainer-readable-without-js: 1, pages-reachable: 1 }
 ---
 
 # Increment: drei-kapitel

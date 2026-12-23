@@ -40,7 +40,7 @@ blocks:
       - type: text
         text:
           de: "Lies den Pfeil als „reagieren zu“ (bei einem Ausgangsstoff: „reagiert zu“). Er ist kein Gleichheitszeichen: Er zeigt die Richtung von vorher nach nachher. In die Gleichung kommen nur Stoffe. Licht, Wärme, Brenner und Gefäß sind keine Stoffe."
-          en: "Read the arrow as “react to form”. It is not an equals sign: it shows the direction from before to after. Only substances go into the equation. Light, heat, burner and vessel are not substances."
+          en: "Read the arrow as “react to form” (with one starting substance: “reacts to form”). It is not an equals sign: it shows the direction from before to after. Only substances go into the equation. Light, heat, burner and vessel are not substances."
   - type: section
     id: beispiel
     title:
@@ -116,13 +116,6 @@ blocks:
           en: Charcoal (carbon) glows brightly in oxygen. Afterwards the charcoal is gone and the vessel holds the gas carbon dioxide. Which word equation fits?
         options:
           - text:
-              de: Kohlenstoff + Sauerstoff → Kohlenstoffdioxid
-              en: carbon + oxygen → carbon dioxide
-            correct: true
-            info:
-              de: Beide Ausgangsstoffe links, das Produkt rechts.
-              en: Both starting substances on the left, the product on the right.
-          - text:
               de: Kohlenstoffdioxid → Kohlenstoff + Sauerstoff
               en: carbon dioxide → carbon + oxygen
             correct: false
@@ -143,6 +136,13 @@ blocks:
             info:
               de: "Frage bei jedem Stoff: War er vorher da oder erst nachher?"
               en: "Ask for each substance: was it there before or only afterwards?"
+          - text:
+              de: Kohlenstoff + Sauerstoff → Kohlenstoffdioxid
+              en: carbon + oxygen → carbon dioxide
+            correct: true
+            info:
+              de: Beide Ausgangsstoffe links, das Produkt rechts.
+              en: Both starting substances on the left, the product on the right.
         explanation:
           de: Links stehen die Stoffe von vorher, auch das unsichtbare Gas. Rechts steht der neue Stoff. Das Glühen ist kein Stoff.
           en: The substances from before go on the left, the invisible gas included. The new substance goes on the right. The glow is not a substance.
@@ -153,24 +153,13 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: multiple-choice
         id: linke-seite
+        hint:
+          de: "Zählen auch Stoffe, die du nicht sehen kannst? Und was ist gar kein Stoff?"
+          en: "Do substances you cannot see count too? And what is not a substance at all?"
         text:
           de: „In einer Flamme reagiert das Gas Methan mit Sauerstoff. Es wird heiß und hell, und es entstehen Kohlenstoffdioxid und Wasser.“ Was steht in der Wortgleichung links vom Pfeil?
           en: “In a flame the gas methane reacts with oxygen. It gets hot and bright, and carbon dioxide and water are formed.” What goes to the left of the arrow in the word equation?
         options:
-          - text:
-              de: Methan
-              en: methane
-            correct: true
-            info:
-              de: Methan ist vor der Reaktion da und wird verbraucht.
-              en: Methane is there before the reaction and is used up.
-          - text:
-              de: Sauerstoff
-              en: oxygen
-            correct: true
-            info:
-              de: Sauerstoff wird mit verbraucht, auch wenn man ihn nicht sieht.
-              en: Oxygen is used up too, even though you cannot see it.
           - text:
               de: Wärme
               en: heat
@@ -179,12 +168,26 @@ blocks:
               de: Wärme wird abgegeben, ist aber kein Stoff.
               en: Heat is given off, but it is not a substance.
           - text:
+              de: Methan
+              en: methane
+            correct: true
+            info:
+              de: Methan ist vor der Reaktion da und wird verbraucht.
+              en: Methane is there before the reaction and is used up.
+          - text:
               de: Wasser
               en: water
             correct: false
             info:
               de: Wasser entsteht erst bei der Reaktion.
               en: Water is only formed in the reaction.
+          - text:
+              de: Sauerstoff
+              en: oxygen
+            correct: true
+            info:
+              de: Sauerstoff wird mit verbraucht, auch wenn man ihn nicht sieht.
+              en: Oxygen is used up too, even though you cannot see it.
         explanation:
           de: Links stehen nur die Ausgangsstoffe. Produkte kommen nach rechts, Licht und Wärme sind keine Stoffe.
           en: Only the starting substances go on the left. Products go on the right; light and heat are not substances.
@@ -194,47 +197,96 @@ blocks:
               en: Chemical reaction (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
       - type: true-false
-        id: pfeil-richtung
+        id: pfeil-lesen
         hint:
           de: "Zähle die Stoffe links und rechts vom Pfeil. Welche Seite ist vorher?"
           en: "Count the substances left and right of the arrow. Which side is before?"
         text:
-          de: "Die Wortgleichung „Quecksilberoxid → Quecksilber + Sauerstoff“ sagt: Aus zwei Stoffen entsteht ein neuer."
-          en: "The word equation “mercury oxide → mercury + oxygen” says: two substances form one new substance."
-        answer: false
+          de: "Die Wortgleichung „Quecksilberoxid → Quecksilber + Sauerstoff“ sagt: Aus einem Stoff entstehen zwei neue."
+          en: "The word equation “mercury oxide → mercury + oxygen” says: one substance forms two new substances."
+        answer: true
         explanation:
-          de: Links vom Pfeil steht nur ein Stoff, rechts stehen zwei. Aus Quecksilberoxid entstehen also zwei neue Stoffe.
-          en: There is only one substance to the left of the arrow and two to the right. So mercury oxide forms two new substances.
+          de: "Links vom Pfeil steht nur ein Stoff, rechts stehen zwei. Der Pfeil zeigt von vorher nach nachher."
+          en: "There is only one substance to the left of the arrow and two to the right. The arrow points from before to after."
         links:
-          - title:
-              de: Chemische Reaktion (Wikipedia)
-              en: Chemical reaction (Wikipedia, German)
+          - title: { de: "Chemische Reaktion (Wikipedia)", en: "Chemical reaction (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
-      - type: ordering
-        id: gleichung-bauen
+      - type: matching
+        id: gleichung-luecken
         hint:
-          de: "Du schreibst erst, wenn du weißt, was da ist. Dann in Leserichtung."
-          en: "You only write once you know what is there. Then in reading direction."
+          de: "Was wird beim Brennen verbraucht? Was ist erst nachher da?"
+          en: "What is used up in burning? What is there only afterwards?"
         text:
-          de: Du willst zu einem Versuch die Wortgleichung aufschreiben, von links nach rechts. Verschiebe die Schritte in die richtige Reihenfolge.
-          en: You want to write the word equation for an experiment, from left to right. Move the steps into the right order.
-        items:
-          - de: Alle Stoffe prüfen
-            en: Check all items
-          - de: "Links: Stoffe mit +"
-            en: "Left side, with +"
-          - de: Pfeil setzen
-            en: Set the arrow
-          - de: "Rechts: Produkte"
-            en: "Right: products"
+          de: "Wasserstoff brennt an der Luft mit einer Flamme. Im Glasgefäß darüber bilden sich Wassertropfen. Fülle die zwei Lücken: Wasserstoff + (1) → (2)"
+          en: "Hydrogen burns in air with a flame. Drops of water form in the glass vessel above it. Fill the two gaps: hydrogen + (1) → (2)"
+        pairs:
+          - left: { de: "Lücke 1", en: "Gap 1" }
+            right: { de: "Sauerstoff", en: "oxygen" }
+          - left: { de: "Lücke 2", en: "Gap 2" }
+            right: { de: "Wasser", en: "water" }
+        distractors:
+          - { de: "Flamme", en: "flame" }
+          - { de: "Wärme", en: "heat" }
+          - { de: "Glasgefäß", en: "glass vessel" }
         explanation:
-          de: "Erst prüfst du, welche Stoffe vorher und nachher da sind. Danach schreibst du in Leserichtung: Ausgangsstoffe, Pfeil, Produkte."
-          en: "First you find out what is there before and after. Then you write in reading direction: starting substances, arrow, products."
+          de: "Sauerstoff aus der Luft ist vorher da und wird verbraucht, Wasser entsteht neu. Flamme, Wärme und Gefäß sind keine Stoffe der Reaktion."
+          en: "Oxygen from the air is there before and is used up; water is newly formed. Flame, heat and vessel are not substances of the reaction."
         links:
-          - title:
-              de: Chemische Reaktion (Wikipedia)
-              en: Chemical reaction (Wikipedia, German)
+          - title: { de: "Chemische Reaktion (Wikipedia)", en: "Chemical reaction (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
+      - type: open-task
+        id: zerlegung-aufschreiben
+        task:
+          de: "Lies die Tafel. Schreibe die ganze Wortgleichung selbst auf und erkläre in einem Satz, warum der Brenner nicht darin steht. Für den Pfeil kannst du -> tippen."
+          en: "Read the board. Write the whole word equation yourself and explain in one sentence why the burner is not in it. You can type -> for the arrow."
+        material:
+          - type: table
+            caption:
+              de: "Stoff · Vorher-Nachher-Tafel: Silberoxid wird erhitzt"
+              en: "Substance · before-and-after board: silver oxide is heated"
+            header:
+              - { de: Was, en: What }
+              - { de: Vorher, en: Before }
+              - { de: Nachher, en: After }
+            rowHeaders: true
+            rows:
+              - - { de: Name, en: Name }
+                - { de: Silber­oxid, en: silver oxide }
+                - de: |-
+                    Silber\
+                    + Sauer­stoff
+                  en: |-
+                    silver\
+                    + oxygen
+              - - { de: Farbe, en: Colour }
+                - { de: braun, en: brown }
+                - de: |-
+                    grau\
+                    + farblos
+                  en: |-
+                    grey\
+                    + colourless
+        answer: [text]
+        points:
+          - text: { de: "Links vom Pfeil steht nur Silberoxid.", en: "Only silver oxide is to the left of the arrow." }
+            source: /reaktionen/wortgleichung/#regel
+          - text:
+              {
+                de: "Rechts stehen Silber und Sauerstoff, mit + verbunden.",
+                en: "Silver and oxygen are on the right, joined by +.",
+              }
+            source: /reaktionen/wortgleichung/#regel
+          - text: { de: "Der Pfeil zeigt von vorher nach nachher.", en: "The arrow points from before to after." }
+            source: /reaktionen/wortgleichung/#regel
+          - text:
+              {
+                de: "Der Brenner steht nicht darin, weil er kein Stoff der Reaktion ist.",
+                en: "The burner is not in it because it is not a substance of the reaction.",
+              }
+            source: /reaktionen/wortgleichung/#regel
+        solution:
+          de: "Silberoxid → Silber + Sauerstoff. Der Brenner steht nicht darin: Er ist ein Gerät und kein Stoff, der reagiert oder entsteht."
+          en: "silver oxide → silver + oxygen. The burner is not in it: it is a device, not a substance that reacts or is formed."
       - type: text
         text:
           de: "Du kannst Reaktionen jetzt in Worten notieren. Offen ist: Geht dabei Stoff verloren? Das zeigt die [Waage](/reaktionen/massenerhaltung/)."

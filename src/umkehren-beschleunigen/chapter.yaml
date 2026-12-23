@@ -11,10 +11,10 @@ pages:
 selfAssessment:
   pages:
     - exercises:
-        - /umkehren-beschleunigen/umkehrbarkeit/#wasser-weg
+        - /umkehren-beschleunigen/umkehrbarkeit/#wasser-tropfen
         - /umkehren-beschleunigen/umkehrbarkeit/#umkehren-oder-zustand
         - /umkehren-beschleunigen/umkehrbarkeit/#dose-blau
     - exercises:
-        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#teilchen-warm
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#teilchen-kalt
         - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#kette-temperatur
-        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#knicklicht-kalt
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#zwei-glaeser

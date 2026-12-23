@@ -153,8 +153,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser, wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser."
-          en: "Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater, the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water."
+          de: "Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser (eine klare Flüssigkeit zum Nachweisen), wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser."
+          en: "Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater (a clear liquid used as a test), the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water."
   - type: section
     id: regel
     title:
@@ -166,8 +166,8 @@ blocks:
           de: Zustandsänderung
           en: Change of state
         explanation:
-          de: Bei einer Zustandsänderung wie Schmelzen, Erstarren oder Verdampfen bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich.
-          en: In a change of state such as melting, solidifying or evaporating the substance stays the same. Only the state of matter changes.
+          de: Bei einer Zustandsänderung wie Schmelzen, Erstarren oder Verdampfen bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
+          en: In a change of state such as melting, solidifying or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
       - type: text
         text:
           de: "Frage immer: Ist nachher noch derselbe Stoff da? Wenn ja, war es eine [Zustandsänderung](/vorwissen/aggregatzustaende/). Wenn ein Stoff mit neuem Steckbrief da ist, war es eine chemische Reaktion. „Lässt sich umkehren“ reicht als Prüfung nicht: Manche Reaktionen lassen sich auch umkehren."
@@ -255,6 +255,41 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: single-choice
+        id: wachs-beweis
+        text:
+          de: Kerzenwachs wird in einem Topf warm und flüssig. Womit beweist du am besten, dass es eine Zustandsänderung war?
+          en: Candle wax becomes warm and liquid in a pot. What proves best that it was a change of state?
+        options:
+          - text:
+              de: Es wurde beim Erwärmen kein Gas sichtbar.
+              en: No gas was visible while warming.
+            correct: false
+            info:
+              de: Auch Reaktionen können ohne sichtbares Gas ablaufen. Vergleiche die Stoffe.
+              en: Reactions can also happen without visible gas. Compare the substances.
+          - text:
+              de: Kalt ist es wieder fest und hat dieselben Eigenschaften wie vorher.
+              en: Cool, it is solid again with the same properties as before.
+            correct: true
+            info:
+              de: "Der Steckbrief stimmt wieder: Es ist noch Wachs."
+              en: "The profile fits again: it is still wax."
+          - text:
+              de: Es wurde dafür Wärme gebraucht.
+              en: Heat was needed for it.
+            correct: false
+            info:
+              de: Auch viele Reaktionen brauchen Wärme. Wärme entscheidet nichts.
+              en: Many reactions need heat too. Heat decides nothing.
+        explanation:
+          de: Kommt der Stoff mit demselben Steckbrief zurück, ist er derselbe geblieben.
+          en: If the substance comes back with the same profile, it has stayed the same.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
       - type: multiple-choice
         id: vorgang-neuer-stoff
         text:
@@ -262,19 +297,19 @@ blocks:
           en: In which processes is a new substance formed?
         options:
           - text:
-              de: Ein Eisennagel bekommt draußen eine braune, bröckelige Schicht.
-              en: An iron nail left outside gets a brown, crumbly layer.
-            correct: true
-            info:
-              de: Die Schicht (Rost) hat andere Eigenschaften als Eisen. Sie ist ein neuer Stoff.
-              en: The layer (rust) has different properties from iron. It is a new substance.
-          - text:
               de: Ein Stück Trockeneis wird immer kleiner und wird zu Gas, ohne zu schmelzen.
               en: A piece of dry ice gets smaller and smaller and turns into gas without melting.
             correct: false
             info:
               de: "Trockeneis ist festes Kohlenstoffdioxid. Das Gas ist derselbe Stoff: Er sublimiert."
               en: "Dry ice is solid carbon dioxide. The gas is the same substance: it sublimes."
+          - text:
+              de: Ein Eisennagel bekommt draußen eine braune, bröckelige Schicht.
+              en: An iron nail left outside gets a brown, crumbly layer.
+            correct: true
+            info:
+              de: Die Schicht (Rost) hat andere Eigenschaften als Eisen. Sie ist ein neuer Stoff.
+              en: The layer (rust) has different properties from iron. It is a new substance.
           - text:
               de: Am kalten Fenster bilden sich Wassertropfen.
               en: Water drops form on a cold window.
@@ -297,41 +332,6 @@ blocks:
               de: Chemische Reaktion (Wikipedia)
               en: Chemical reaction (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Chemische_Reaktion
-      - type: single-choice
-        id: wachs-beweis
-        text:
-          de: Kerzenwachs wird in einem Topf warm und flüssig. Womit beweist du am besten, dass es eine Zustandsänderung war?
-          en: Candle wax becomes warm and liquid in a pot. What proves best that it was a change of state?
-        options:
-          - text:
-              de: Kalt ist es wieder fest und hat dieselben Eigenschaften wie vorher.
-              en: Cool, it is solid again with the same properties as before.
-            correct: true
-            info:
-              de: "Der Steckbrief stimmt wieder: Es ist noch Wachs."
-              en: "The profile fits again: it is still wax."
-          - text:
-              de: Es wurde beim Erwärmen kein Gas sichtbar.
-              en: No gas was visible while warming.
-            correct: false
-            info:
-              de: Auch Reaktionen können ohne sichtbares Gas ablaufen. Vergleiche die Stoffe.
-              en: Reactions can also happen without visible gas. Compare the substances.
-          - text:
-              de: Es wurde dafür Wärme gebraucht.
-              en: Heat was needed for it.
-            correct: false
-            info:
-              de: Auch viele Reaktionen brauchen Wärme. Wärme entscheidet nichts.
-              en: Many reactions need heat too. Heat decides nothing.
-        explanation:
-          de: Kommt der Stoff mit demselben Steckbrief zurück, ist er derselbe geblieben.
-          en: If the substance comes back with the same profile, it has stayed the same.
-        links:
-          - title:
-              de: Aggregatzustand (Wikipedia)
-              en: State of matter (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Aggregatzustand
       - type: true-false
         id: zucker-braun
         hint:
@@ -369,7 +369,7 @@ blocks:
               en: Water in the freezer
             right:
               de: "Erstarren, Stoff bleibt"
-              en: "Freezing, same substance"
+              en: "Solidifying, same substance"
           - left:
               de: Holz wird zu Asche und Gasen
               en: Wood turns into ash and gases

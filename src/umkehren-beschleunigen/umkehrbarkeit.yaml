@@ -184,8 +184,8 @@ blocks:
           de: "Was hat die Lehrkraft oder das Beispiel jeweils getan, damit sich etwas änderte?"
           en: "What was done in each case to make something change?"
         text:
-          de: Was lässt jede Richtung ablaufen?
-          en: What makes each direction run?
+          de: Was lässt die Hinreaktion oder die Rückreaktion ablaufen?
+          en: What makes the forward or the reverse reaction run?
         pairs:
           - left: { de: "blaues → weißes Kupfersulfat + Wasser", en: "blue → white copper sulfate + water" }
             right: { de: erhitzen, en: heating }
@@ -199,17 +199,63 @@ blocks:
           de: Hin- und Rückreaktion brauchen oft verschiedene Bedingungen.
           en: Forward and reverse reaction often need different conditions.
       - type: true-false
-        id: wasser-weg
+        id: wasser-tropfen
         hint:
           de: "Was hat sich oben am kühlen Glas gesammelt?"
           en: "What collected on the cool glass at the top?"
         text:
-          de: Beim Erhitzen verschwindet das Wasser aus dem blauen Kupfersulfat. Danach ist es nicht mehr da.
-          en: On heating, the water disappears from blue copper sulfate. After that it is gone.
-        answer: false
+          de: "Beim Erhitzen verliert blaues Kupfersulfat Wasser. Dieses Wasser ist nicht vernichtet, sondern nur an einer anderen Stelle."
+          en: "On heating, blue copper sulfate loses water. This water is not destroyed, it is only somewhere else."
+        answer: true
         explanation:
-          de: Das Wasser geht als Dampf weg und setzt sich oben am kühlen Glas als Tropfen ab. Kein Stoff verschwindet.
-          en: The water leaves as vapour and settles as drops on the cool glass at the top. No substance disappears.
+          de: "Das Wasser geht als Dampf weg und setzt sich oben am kühlen Glas als Tropfen ab. Kein Stoff verschwindet."
+          en: "The water leaves as vapour and settles as drops on the cool glass at the top. No substance disappears."
+        links:
+          - title: { de: "Kupfersulfat (Wikipedia)", en: "Copper sulfate (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Kupfersulfat
+      - type: multiple-choice
+        id: doppelpfeil
+        hint:
+          de: "Zwei Fragen je Vorgang: Ist es eine Reaktion? Kommt man zu den Ausgangsstoffen zurück?"
+          en: "Two questions for each: is it a reaction? Can you get back to the starting substances?"
+        text:
+          de: "Welche Vorgänge bekommen in der Wortgleichung einen Doppelpfeil ⇌?"
+          en: "Which processes get a double arrow ⇌ in the word equation?"
+        options:
+          - text: { de: "Holz verbrennt zu Asche und Gasen.", en: "Wood burns to ash and gases." }
+            correct: false
+            info:
+              {
+                de: "Durch Abkühlen wird daraus nicht wieder Holz. So lässt sich die Reaktion nicht umkehren.",
+                en: "Cooling does not turn it back into wood. The reaction cannot be reversed like this.",
+              }
+          - text:
+              {
+                de: "Blaues Kupfersulfat wird zu weißem Kupfersulfat und Wasser.",
+                en: "Blue copper sulfate becomes white copper sulfate and water.",
+              }
+            correct: true
+            info: { de: "Gibst du Wasser zu, läuft die Rückreaktion.", en: "Add water and the reverse reaction runs." }
+          - text: { de: "Eis wird zu Wasser.", en: "Ice becomes water." }
+            correct: false
+            info:
+              {
+                de: "Das lässt sich umkehren, ist aber keine Reaktion: Es bleibt Wasser.",
+                en: "This can be reversed but is not a reaction: it stays water.",
+              }
+          - text: { de: "Wasser wird zu Wasserstoff und Sauerstoff.", en: "Water becomes hydrogen and oxygen." }
+            correct: true
+            info:
+              {
+                de: "Zündet man das Gasgemisch, entsteht wieder Wasser.",
+                en: "If the gas mixture is ignited, water is formed again.",
+              }
+        explanation:
+          de: "Ein Doppelpfeil steht bei Reaktionen, die in beide Richtungen ablaufen können: hin und zurück."
+          en: "A double arrow belongs to reactions that can run in both directions: forward and reverse."
+        links:
+          - title: { de: "Umkehrreaktion (Wikipedia)", en: "Reversible reaction (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Reversible_Reaktion
       - type: multiple-choice
         id: umkehren-oder-zustand
         text:
@@ -260,40 +306,41 @@ blocks:
           de: Umkehren heißt, aus Produkten wieder die Ausgangsstoffe zu machen. Zurück nach einer Zustandsänderung zählt nicht.
           en: Reversing means turning products back into starting substances. Going back after a change of state does not count.
       - type: ordering
-        id: nachweis-reihenfolge
+        id: nachweis-kette
         hint:
-          de: "Womit vergleichst du am Ende die Farbe?"
-          en: "What do you compare the colour with at the end?"
+          de: "Welche Farbe siehst du zuerst, welche danach? Wann brauchst du Wasser?"
+          en: "Which colour do you see first, which next? When do you need water?"
         text:
-          de: Du willst zeigen, dass die Reaktion mit blauem Kupfersulfat umkehrbar ist. Verschiebe die Schritte in die richtige Reihenfolge.
-          en: You want to show that the reaction of blue copper sulfate is reversible. Move the steps into the right order.
+          de: "Du zeigst mit blauem Kupfersulfat, dass die Reaktion umkehrbar ist. Verschiebe die Schritte in die richtige Reihenfolge."
+          en: "You show with blue copper sulfate that the reaction is reversible. Move the steps into the right order."
         items:
-          - { de: Farbe notieren, en: Note colour }
-          - { de: Stoff erhitzen, en: Heat it }
-          - { de: Wasser zugeben, en: Add water }
-          - { de: Farbe prüfen, en: Check colour }
+          - { de: "Blau notieren", en: "Note blue" }
+          - { de: "Stoff erhitzen", en: "Heat it" }
+          - { de: "Weiß sehen", en: "See white" }
+          - { de: "Wasser zugeben", en: "Add water" }
+          - { de: "Wieder blau", en: "Blue again" }
         explanation:
-          de: Ohne Notiz vom Anfang kannst du nicht prüfen, ob der Ausgangsstoff zurück ist.
-          en: Without a note from the start you cannot check whether the starting substance is back.
+          de: "Die Notiz vom Anfang ist der Vergleich. Kommt nach dem Wasser wieder Blau, ist der Ausgangsstoff zurück."
+          en: "The note from the start is what you compare with. If blue returns after the water, the starting substance is back."
       - type: single-choice
         id: dose-blau
         text:
           de: Eine offene Dose mit weißem Kupfersulfat stand lange im feuchten Keller. Das Pulver ist jetzt blau. Was ist passiert?
           en: An open tin of white copper sulfate stood in a damp cellar for a long time. The powder is now blue. What happened?
         options:
-          - text: { de: Es hat Wasser aus der Luft aufgenommen., en: It took up water from the air. }
-            correct: true
-            info:
-              {
-                de: "Das ist die Rückreaktion. Sie braucht Wasser, auch Wasser aus feuchter Luft.",
-                en: "This is the reverse reaction. It needs water, also water from damp air.",
-              }
           - text: { de: Es hat sich in der Kälte verfärbt., en: It changed colour in the cold. }
             correct: false
             info:
               {
                 de: "Im Versuch wurde die Farbe nicht durch Abkühlen wieder blau. Prüfe, was dazukam.",
                 en: "In the experiment cooling did not bring back the blue. Check what was added.",
+              }
+          - text: { de: Es hat Wasser aus der Luft aufgenommen., en: It took up water from the air. }
+            correct: true
+            info:
+              {
+                de: "Das ist die Rückreaktion. Sie braucht Wasser, auch Wasser aus feuchter Luft.",
+                en: "This is the reverse reaction. It needs water, also water from damp air.",
               }
           - text: { de: Staub hat sich darauf gesammelt., en: Dust settled on it. }
             correct: false

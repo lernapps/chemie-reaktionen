@@ -210,17 +210,13 @@ blocks:
           en: First check whether new substances are formed. Ice and water are the same substance. Then count the substances on both sides.
       - type: multiple-choice
         id: welche-analyse
+        hint:
+          de: "Zähle bei jedem Vorgang: Wie viele Stoffe vorher, wie viele neue nachher? Auch Strom kann etwas antreiben."
+          en: "Count for each process: how many substances before, how many new ones after? Electric current can drive a process too."
         text:
           de: Welche Vorgänge sind Analysen?
           en: Which processes are decompositions?
         options:
-          - text:
-              de: Ein weißer Stoff wird erhitzt. Es entstehen ein anderer Feststoff und ein Gas.
-              en: A white substance is heated. A different solid and a gas are formed.
-            correct: true
-            info:
-              de: Aus einem Stoff sind zwei neue geworden. Das ist eine Analyse.
-              en: One substance has become two new ones. That is a decomposition.
           - text:
               de: Zink und Schwefel reagieren zu Zinksulfid.
               en: Zinc and sulfur react to form zinc sulfide.
@@ -228,6 +224,13 @@ blocks:
             info:
               de: Aus zwei Stoffen wird einer. Das ist eine Synthese.
               en: Two substances become one. That is a synthesis.
+          - text:
+              de: Ein weißer Stoff wird erhitzt. Es entstehen ein anderer Feststoff und ein Gas.
+              en: A white substance is heated. A different solid and a gas are formed.
+            correct: true
+            info:
+              de: Aus einem Stoff sind zwei neue geworden. Das ist eine Analyse.
+              en: One substance has become two new ones. That is a decomposition.
           - text:
               de: Wasser mit Kochsalz (Natriumchlorid) wird eingedampft, und Kochsalz bleibt zurück.
               en: Water with table salt (sodium chloride) is evaporated and the salt stays behind.
@@ -257,13 +260,6 @@ blocks:
           en: "A substance X is heated. Afterwards there is a silvery solid and a gas, both new. What do you now know about X?"
         options:
           - text:
-              de: X war eine Verbindung.
-              en: X was a compound.
-            correct: true
-            info:
-              de: Nur eine Verbindung kann durch eine Reaktion in mehrere Stoffe zerfallen.
-              en: Only a compound can split into several substances in a reaction.
-          - text:
               de: X war ein Element.
               en: X was an element.
             correct: false
@@ -277,6 +273,13 @@ blocks:
             info:
               de: Die Aufgabe sagt, dass beide neu sind. In einem Gemisch wären sie schon vorher da gewesen.
               en: The task says both are new. In a mixture they would already have been there before.
+          - text:
+              de: X war eine Verbindung.
+              en: X was a compound.
+            correct: true
+            info:
+              de: Nur eine Verbindung kann durch eine Reaktion in mehrere Stoffe zerfallen.
+              en: Only a compound can split into several substances in a reaction.
         explanation:
           de: Zerfällt ein Stoff in neue Stoffe, war er eine Verbindung.
           en: If a substance splits into new substances, it was a compound.

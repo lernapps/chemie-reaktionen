@@ -19,7 +19,7 @@ Umkehrbarkeit und Temperatur.
 - Jede Wahr/Falsch-, Zuordnungs-, Ordnen- und Zahlenaufgabe hat einen eigenen Tipp.
 - Jedes Kapitel beginnt mit einfacheren und endet mit schwierigeren Aufgaben (Nachtrag 3); neu dafür: zwei Gase auf
   der Waage, Schneise beim Waldbrand.
-- Selbsteinschätzung: 20 Aufgaben. Die Seite Reaktionsgleichungen fragt sie nicht ab (sie zieht um).
+- Selbsteinschätzung: 20 Aufgaben (nach der Lernprüfung neu gewählt). Die Seite Reaktionsgleichungen fragt sie nicht ab (sie zieht um).
 - Neue Übungs-ids, weil der Inhalt ersetzt wurde: `stahlwolle-offen` → `kerze-waage`, `masse-magnesium` →
   `magnesium-sauerstoff`, `atome-entstehen` → `masse-aus-nichts`, `sicheres-zeichen` → `zucker-zeichen`,
   `vorgang-art` → `vorgang-neuer-stoff`, `kerzenwachs` → `wachs-beweis`. Wer die alten gelöst hat, sieht die neuen als
@@ -49,7 +49,53 @@ Volle Funde: `.vibe/notes/check-fach.md`, `.vibe/notes/check-kind.md`.
 - Nicht geändert: Marke „Stoff“ an Tafeln (Regel §3); Vorlage und Komponenten (unten); keine °C im Stoßmodell, weil es
   dafür keine Werte gibt.
 
-**Noch offen:** die Prüfung der Lernbarkeit nach Nachtrag 3 (folgt nach diesem Stand).
+**Prüfung der Lernbarkeit (Nachtrag 3):** eigener Abschnitt unten.
+
+## Prüfung der Lernbarkeit (Nachtrag 3)
+
+Voller Bericht: `.vibe/lernpruefung.md` (8 Funde „muss vor dem Merge“, 12 „kann später“).
+
+**Behoben, alle 8:**
+
+1. Richtige Option an wechselnden Stellen (die Übungsseiten mischen nicht; Reihenfolge in den YAML geändert). Drei
+   Wahr/Falsch-Aussagen sind jetzt wahr.
+2. Mehrdeutiges Ordnen: Wortgleichung durch Lückenaufgabe und offene Aufgabe ersetzt; Kupfersulfat jetzt fünf Schritte.
+3. Ohne Seite lösbar: „Hinweis oder Beweis“ neu, Ordnen durch eine Tafel-Aufgabe mit Begründung ersetzt.
+4. Koeffizient Wasser ersetzt durch 2 CO + O₂ → 2 CO₂ (Wikipedia „Kohlenstoffmonoxid“).
+5. Verbrennung: neue Löschfälle, zwei Wege zum Brand, neue Glas-Aussagen, Schluss mit zwei Schritten.
+6. Geschwindigkeit: Vorhersage-/Rechenaufgaben statt Ablesen, Schluss mit neuem Fall und zwei Rechenschritten.
+7. Wortgleichung: Lernende bauen sie selbst (Lücken; ganze Gleichung als offene Aufgabe mit Selbstkontrolle, nicht
+   automatisch geprüft).
+8. Englische Kette: „particles“ und „substance“ statt „balls“.
+
+**Aus „kann später“ behoben:** 9 (teils: Frage zu den Stößen, Modellsatz, Luftballon-Satz gestrichen, Kalkwasser,
+Kolben, Lösung, Indizes, Wortgleichung beim ersten Vorkommen), 10, 11 (Tipps), 12 (nur Reihenfolge), 13
+(Doppelpfeil-Aufgabe, Hin- und Rückreaktion), 14, 15, 18 (Dreieck im Aufgabentext, Auswahl neu).
+
+**Neue Übungs-ids:** `ohne-reaktion` → `hinweis-oder-beweis`, `pruefen-reihenfolge` → `mia-blasen`, `pfeil-richtung` →
+`pfeil-lesen`, `gleichung-bauen` → `gleichung-luecken` und `zerlegung-aufschreiben`, `koeffizient-wasser` →
+`koeffizient-kohlenstoffmonoxid`, `glut-verbrennung` → `glut-ohne-flamme`, `loeschen-seite` → `loeschen-faelle`,
+`zuendung-ohne-funke` → `zuendung-zwei-wege`, `kerze-glas` → `kerze-glas-gruende`, neu `stahlwolle-glas`,
+`wasser-weg` → `wasser-tropfen`, neu `doppelpfeil`, `nachweis-reihenfolge` → `nachweis-kette`, `teilchen-warm` →
+`teilchen-kalt`, `zeit-lauwarm` → `zeit-vorsprung`, `knicklicht-kalt` → `zwei-glaeser`, neu `stoesse-rechnen`.
+
+**Geändert bei gleicher id** (Reihenfolge, Tipp oder Wortlaut): `beobachtung-hinweis`, `zucker-zeichen`,
+`wachs-beweis`, `vorgang-neuer-stoff`, `steckbrief-pruefen` (nur englisch), `gleichung-wahl`, `linke-seite`,
+`waage-geschlossen`, `kerze-waage`, `koeffizient-magnesium`, `koeffizient-ammoniak`, `koeffizient-methan`,
+`welche-analyse`, `element-oder-verbindung`, `schneise`, `richtung-bedingung`, `dose-blau`, `stoesse-je-sekunde`,
+`kette-temperatur`.
+
+**Offen, mit Grund:**
+
+- 9 Rest: Glossar-Einträge und „Element“ in `formeln` (Umbau der Wiederholungen, nicht nötig zum Lösen).
+- 12 Rest: `zucker-braun` wiederholt die Seite davor, kein schwieriger Schluss auf `zustandsaenderung` (ein neuer Fall
+  bräuchte unbelegte Stoffaussagen; das Kapitel endet auf den Folgeseiten schwieriger).
+- 16, 17: weitere Vorhersagen und Ablenker, ein Ausbau.
+- 19: Modellbild nach der Reaktion (Komponente, nicht geprüft). 20: Aufbau wie geplant.
+- Die neuen Fälle (Löschdecke, Lagerfeuer, Holzkohle, Glas) sind aus dem Verbrennungsdreieck abgeleitet; die Zahlen in
+  den neuen Aufgaben sind Beispielwerte; der Metalldraht, das Blech und Stoff X sind erdachte Beobachtungen.
+- Vorlage: Beim Ordnen bleiben ×-Marken an nicht verschobenen Einträgen stehen, auch wenn die Antwort dann richtig ist.
+- Die Nachprüfung der behobenen Stellen durch einen neuen Prüfer (Nachtrag 3) steht noch aus.
 
 ## Ungeprüft und unbelegt
 
