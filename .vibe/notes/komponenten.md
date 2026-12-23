@@ -45,12 +45,14 @@ Full READMEs: `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (an
 - Balance: not together with `brenner`. Balloon: on flask or test tube, texts `ballonSchlaff`, `ballonPrall`; use it
   to make gas visible. Compare masses only with a slack balloon; equal mass in a closed system needs a rigid closed
   vessel: `stand: { stopfen: true }` (below).
-- Check safety signs per experiment against GESTIS (open, also for the demo).
+- Check safety signs per experiment against safety data sheets, ECHA or RiSU (open, also for the demo); never the
+  GESTIS interface (rules, addendum 2).
 
 ### Stopper: the rigid closed vessel on the balance
 
 `stand.stopfen: true` puts a stopper into flask or test tube (not beaker; a `ballon` in the same step wins). `texte` needs
-`stopfen`; it is read instead of `offen`. A heated closed glass vessel builds up pressure: check with GESTIS.
+`stopfen`; it is read instead of `offen`. A heated closed glass vessel builds up pressure: check with a safety data
+sheet, ECHA or RiSU (open, unsourced).
 
 ```yaml
     texte: # plus bild, ebene, schritt, zurueck, weiter, sicherheit, waage, dezimal as above
@@ -70,7 +72,7 @@ Full READMEs: `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (an
 - type: vue-component
   component: TeilchenAnzeige
   props:
-    modell: kugel # the only model now; atom, ion come with #420
+    modell: kugel # also atom, ion: C-01 README on vorgaben
     texte:
       ebene: { de: Teilchen, en: Particles }
       wahl: { de: Temperatur, en: Temperature }
