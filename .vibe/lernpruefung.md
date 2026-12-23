@@ -354,3 +354,12 @@ die Lage der richtigen Option auf allen 9 Übungsseiten im Browser ausgelesen (j
 
 Nicht geprüft: die Funde 9 bis 20, die nicht geänderten Übungen, fachliche Richtigkeit der neuen Fälle, das Modell mit
 laufender Bewegung (nur „Ohne Bewegung messen“), Selbsteinschätzung, 1280 px, Tastatur, `lernapps check`.
+
+### Nachprüfung 2 zu Fund 1 (2026-12-23, `work` e5989e9)
+
+**Behoben.** Im Browser ausgelesen (360 px, Deutsch und Englisch gleich, je zweimal geladen): Die richtigen Optionen der
+9 `multiple-choice` liegen jetzt auf 1+2+4, 2+4, 1+4, 2+4, 1+2, 1+4, 3+4, 2+3, 1+3. Option 1 ist in 5 von 9 richtig,
+„2 und 4“ kommt nur noch zweimal vor. Die sechs umgestellten Aufgaben (`beobachtung-hinweis`, `vorgang-neuer-stoff`,
+`welche-analyse`, `kerze-glas-gruende`, `doppelpfeil`, `teilchen-kalt`) in beiden Sprachen einmal falsch und einmal
+richtig gelöst: Wertung und Rückmeldung gehören zur richtigen Option. Auch behoben: `koeffizient-kohlenstoffmonoxid`
+nennt „Kohlenstoffmonoxid (CO)“, englisch `stoesse-je-sekunde` endet auf „as when cold“. Sonst nichts neu geprüft.
