@@ -16,27 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Dein Laborbuch bekommt zwei neue Einträge: In beiden Versuchen scheint etwas zu verschwinden oder sich zu verwandeln. Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen."
-          en: "Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire."
-      - type: self-test
-        question:
-          de: "Rate zuerst: Was liegt im Glas, wenn das Wachs wieder kalt ist?"
-          en: "Guess first: what is in the beaker when the wax is cool again?"
-        options:
-          - text:
-              de: Ein anderer Stoff als vorher
-              en: A different substance from before
-            correct: false
-            info:
-              de: Vergleiche im letzten Schritt Farbe und Form mit dem ersten.
-              en: In the last step compare colour and shape with the first one.
-          - text:
-              de: Wieder Wachs
-              en: Wax again
-            correct: true
-            info:
-              de: Gute Vermutung. Prüfe es im Versuch.
-              en: Good guess. Check it in the experiment.
+          de: "Dein Laborbuch bekommt zwei neue Einträge: In beiden Versuchen scheint etwas zu verschwinden oder sich zu verwandeln. Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst: Wachs kann zu heiß werden und brennen.\n\n**Vermute und merk es dir:** Was liegt im Glas, wenn das Wachs wieder kalt ist?"
+          en: "Your lab notebook gets two new entries: in both experiments something seems to vanish or to change. After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself: wax can get too hot and catch fire.\n\n**Make a guess and remember it:** What is in the beaker when the wax is cool again?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -89,8 +70,8 @@ blocks:
           en: "Picture: solid white candle wax in a beaker. In a hot water bath it becomes liquid and clear. Back on the table it is solid and white again after a while."
       - type: text
         text:
-          de: Jetzt kommt eine Brausetablette in Wasser.
-          en: Now an effervescent tablet goes into water.
+          de: "Zu deiner Vermutung: Im Glas ist wieder Wachs.\n\nJetzt kommt eine Brausetablette in Wasser. **Vermute und merk es dir:** Entsteht dabei ein neuer Stoff?"
+          en: "About your guess: there is wax in the beaker again.\n\nNow an effervescent tablet goes into water. **Make a guess and remember it:** Is a new substance formed?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -153,8 +134,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser (eine klare Flüssigkeit zum Nachweisen), wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser."
-          en: "Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater (a clear liquid used as a test), the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water."
+          de: "Zu deiner Vermutung: Bei der Tablette entsteht ein neuer Stoff. Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser (eine klare Flüssigkeit zum Nachweisen), wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser."
+          en: "About your guess: the tablet forms a new substance. Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater (a clear liquid used as a test), the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water."
   - type: section
     id: regel
     title:
@@ -166,8 +147,15 @@ blocks:
           de: Zustandsänderung
           en: Change of state
         explanation:
-          de: Bei einer Zustandsänderung wie Schmelzen, Erstarren oder Verdampfen bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
-          en: In a change of state such as melting, solidifying or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
+          de: Bei einer Zustandsänderung wie Schmelzen, Erstarren, Verdampfen oder Verdunsten bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
+          en: In a change of state such as melting, solidifying, boiling or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
+      - type: definition
+        term:
+          de: Verdunsten
+          en: Evaporation
+        explanation:
+          de: "Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei einer Pfütze. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe."
+          en: "Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as in a puddle. In boiling, the boiling point is reached. Both times the substance stays the same."
       - type: text
         text:
           de: "Frage immer: Ist nachher noch derselbe Stoff da? Wenn ja, war es eine [Zustandsänderung](/vorwissen/aggregatzustaende/). Wenn ein Stoff mit neuem Steckbrief da ist, war es eine chemische Reaktion. „Lässt sich umkehren“ reicht als Prüfung nicht: Manche Reaktionen lassen sich auch umkehren."
@@ -350,7 +338,7 @@ blocks:
               en: Caramelisation (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Karamellisierung
       - type: matching
-        id: steckbrief-pruefen
+        id: steckbrief-verdunsten
         hint:
           de: "Frage zuerst: Ist nachher noch derselbe Stoff da? Dann: Von welchem Zustand in welchen?"
           en: "First ask: is it still the same substance? Then: from which state to which?"
@@ -380,11 +368,13 @@ blocks:
               de: Die Pfütze trocknet
               en: A puddle dries
             right:
-              de: "Verdampfen, Stoff bleibt"
+              de: "Verdunsten, Stoff bleibt"
               en: "Evaporating, same substance"
         distractors:
           - de: "Kondensieren, Stoff bleibt"
             en: "Condensing, same substance"
+          - de: "Sieden, Stoff bleibt"
+            en: "Boiling, same substance"
         explanation:
           de: Jeder Eintrag sagt, was der Vergleich der Stoffe zeigt. Ein anderer Zustand allein ist noch kein neuer Stoff.
           en: Each entry says what comparing the substances shows. A different state alone is not a new substance.
@@ -393,6 +383,51 @@ blocks:
               de: Aggregatzustand (Wikipedia)
               en: State of matter (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: multiple-choice
+        id: glas-ueber-flamme
+        hint:
+          de: "Frage bei jedem Stoff: Woraus ist er geworden? Ist es noch derselbe Stoff wie vorher?"
+          en: "Ask for each substance: what was it formed from? Is it still the same substance as before?"
+        text:
+          de: "Die Lehrkraft hält kurz ein kaltes, trockenes Glas über eine Kerzenflamme. Innen beschlägt es mit Wassertröpfchen. Um den Docht steht flüssiges Wachs. Welche Sätze stimmen?"
+          en: "The teacher briefly holds a cold, dry glass above a candle flame. Small drops of water appear inside. Liquid wax stands around the wick. Which sentences are true?"
+        options:
+          - text:
+              de: Das flüssige Wachs am Docht ist noch derselbe Stoff wie das feste.
+              en: The liquid wax at the wick is still the same substance as the solid wax.
+            correct: true
+            info:
+              de: Es ist nur geschmolzen. Das ist eine Zustandsänderung.
+              en: It has only melted. This is a change of state.
+          - text:
+              de: Die Tröpfchen sind Wachs, das verdampft und am Glas wieder flüssig geworden ist.
+              en: The drops are wax that evaporated and became liquid again on the glass.
+            correct: false
+            info:
+              de: "Lies noch einmal, woraus die Tröpfchen bestehen. Vergleiche mit der Tafel zum Verbrennen von Wachs."
+              en: "Read again what the drops consist of. Compare with the board for burning wax."
+          - text:
+              de: Das Wasser ist erst in der Flamme als neuer Stoff entstanden.
+              en: The water was formed as a new substance in the flame.
+            correct: true
+            info:
+              de: Beim Verbrennen von Wachs entsteht Wasser. Das ist eine chemische Reaktion.
+              en: Burning wax forms water. This is a chemical reaction.
+          - text:
+              de: Weil das Wasser am Glas nur kondensiert, läuft hier keine chemische Reaktion ab.
+              en: Because the water only condenses on the glass, no chemical reaction happens here.
+            correct: false
+            info:
+              de: "Kondensieren ist nur der letzte Schritt. Frage, woher das Wasser davor kommt."
+              en: "Condensing is only the last step. Ask where the water comes from before that."
+        explanation:
+          de: "Hier laufen beide Arten ab: Wachs schmilzt (Zustandsänderung), in der Flamme entstehen neue Stoffe, auch Wasser (Reaktion), und dieses Wasser kondensiert am kalten Glas (Zustandsänderung)."
+          en: "Both kinds happen here: wax melts (change of state), new substances including water are formed in the flame (reaction), and this water condenses on the cold glass (change of state)."
+        links:
+          - title:
+              de: Kerze (Wikipedia)
+              en: Candle (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Kerze
       - type: text
         text:
           de: "Nächster Eintrag im Laborbuch: Wie schreibst du eine Reaktion kurz auf? Weiter zur [Wortgleichung](/reaktionen/wortgleichung/)."

@@ -88,10 +88,8 @@ Kolben, Lösung, Indizes, Wortgleichung beim ersten Vorkommen), 10, 11 (Tipps), 
 **Offen, mit Grund:**
 
 - 9 Rest: Glossar-Einträge und „Element“ in `formeln` (Umbau der Wiederholungen, nicht nötig zum Lösen).
-- 12 Rest: `zucker-braun` wiederholt die Seite davor, kein schwieriger Schluss auf `zustandsaenderung` (ein neuer Fall
-  bräuchte unbelegte Stoffaussagen; das Kapitel endet auf den Folgeseiten schwieriger).
-- 16, 17: weitere Vorhersagen und Ablenker, ein Ausbau.
-- 19: Modellbild nach der Reaktion (Komponente, nicht geprüft). 20: Aufbau wie geplant.
+- 12 Rest: `zucker-braun` wiederholt die Seite davor.
+- 17: weitere Ablenker, ein Ausbau. 20: Aufbau wie geplant.
 - Die neuen Fälle (Löschdecke, Lagerfeuer, Holzkohle, Glas) sind aus dem Verbrennungsdreieck abgeleitet; die Zahlen in
   den neuen Aufgaben sind Beispielwerte; der Metalldraht, das Blech und Stoff X sind erdachte Beobachtungen.
 - Vorlage: Beim Ordnen bleiben ×-Marken an nicht verschobenen Einträgen stehen, auch wenn die Antwort dann richtig ist.
@@ -107,11 +105,31 @@ Fund 7 behoben mit Grenze, Fund 1 teils offen: In allen 9 Mehrfachauswahlen war 
 
 **Offen aus der Nachprüfung:**
 
-- `loeschen-faelle`: „Holzkohle in Wasser“ liegt nah am Regelsatz „Wasser auf brennendes Holz kühlt“.
 - `teilchen-kalt` löst man noch durch Umkehren des Kastens „Kurz wiederholt“.
 - `zerlegung-aufschreiben` prüft die App nicht; später eine geprüfte Aufgabe zu einer Zerlegung.
 - Nicht nachgeprüft: Funde 9 bis 20, nicht geänderte Übungen, fachliche Richtigkeit der neuen Fälle, Modell mit
   laufender Bewegung, Selbsteinschätzung, 1280 px, Tastatur.
+
+## Abnahme
+
+Änderungen aus der Abnahme, Deutsch und Englisch:
+
+- „Rate zuerst“ mit sofortiger Wertung ersetzt durch reinen Text „Vermute und merk es dir“; die Auflösung folgt nach
+  dem Versuch. Neue Vorhersagen (Fund 16): Brausetablette, Wortgleichung, Synthese und Analyse, Verbrennung,
+  Geschwindigkeit. Auf Umkehrbarkeit steht die Antwort nicht mehr über der Frage.
+- Verdunsten eingeführt (gegen Sieden abgegrenzt, Wikipedia „Verdunstung“); die Wiederholung Aggregatzustände passt
+  dazu.
+- Massenerhaltung: Die Essig-Natron-Aufgabe im druckfesten Gefäß hatte keine offene Quelle. Ersetzt durch eine
+  Fällung ohne Gas im offenen Glas (Silbernitrat und Kochsalz, Wikipedia „Silberchlorid“); der Gefahrenkasten bleibt.
+- Fund 12: `zustandsaenderung` endet mit einer mehrschrittigen Aufgabe (Glas über der Kerzenflamme).
+- Fund 19: Ein Satz erklärt, warum aus A und B zwei neue Teilchen werden.
+- Glühende Holzkohle wird mit Sand bedeckt, nicht in Wasser gelegt (Feuerwehr Heusweiler, Grillempfehlung 06/2020,
+  Sand zum Löschen bereithalten; die Verbrühungsgefahr durch Dampf nur aus Suchergebnissen, nicht selbst geöffnet).
+- Adresse der GESTIS-Schnittstelle aus den Notizen entfernt (steht noch im Git-Verlauf), Plan 03 bereinigt.
+
+Neue Übungs-ids: `steckbrief-pruefen` → `steckbrief-verdunsten`, `waage-geschlossen` → `waage-niederschlag`,
+`loeschen-faelle` → `loeschen-sand`, neu `glas-ueber-flamme` (in der Selbsteinschätzung statt `wachs-beweis`).
+Diese neuen Stellen hat kein Lernprüfer angesehen.
 
 ## Ungeprüft und unbelegt
 

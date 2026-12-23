@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 3
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 11, explainer-readable-without-js: 1, pages-reachable: 1 }
+failedChecks: { accessible: 1, checks-pass: 13, explainer-readable-without-js: 1, pages-reachable: 1 }
 ---
 
 # Increment: drei-kapitel
@@ -121,13 +121,13 @@ aggregatzustaende-beschreiben, teilchenmodell, formeln-von-verbindungen.
 - Not checked (HTTP 429), each author opens them before writing: Verbrennung, Verbrennungsdreieck, Reversible
   Reaktion, Kupfer(II)-sulfat, Kupfer(I)-sulfid, Elektrolyse, Analyse/Zersetzung, Löschen.
 - Serlo (CC BY-SA 4.0): address answers, not read. Linked only.
-- Hazards: GESTIS, not checked yet. Pictograms: `konzepte/daten/piktogramme/` (public domain, `nachweis.yaml`).
+- Hazards: safety data sheets, ECHA or RiSU (rules, addendum 2). Pictograms: `konzepte/daten/piktogramme/` (public domain, `nachweis.yaml`).
 
 ### Open
 
 - C-01 has no collisions, `regler` or stopwatch yet (task in Code).
 - C-02 has no stopper for a rigid closed vessel, only a balloon or an open mouth (task in Code).
-- GESTIS check of every experiment (the C-02 README says it is open for the demo too).
+- Hazard check of every experiment against these sources (the C-02 README says it is open for the demo too).
 - Source for Zündtemperatur and Zündenergie: not opened yet.
 
 ## Explore

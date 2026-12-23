@@ -24,7 +24,7 @@ PR nennen.
 
 **H1 · `reaktionen/reaktionen.yaml`, `sicherheit: ghs07`, Text „Schwefel: reizt die Haut“ / “Sulfur: irritates the skin”.**
 Herkunft belastet. Laut Sitzungsprotokoll rief der Musterseiten-Agent um 14:36 UTC
-`gestis-api.dguv.de/api/article/de/008130` mit Token ab und las die Gefahren (H315, Handschuhe). Um 14:38 schrieb er
+die Schnittstelle von GESTIS mit Token ab und las die Gefahren (H315, Handschuhe). Um 14:38 schrieb er
 dieses Zeichen mit genau dieser Aussage und ein Handschuh-Zeichen. Das Handschuh-Zeichen ist entfernt (in `src/` keins
 mehr), das Schwefel-Zeichen blieb. `stoffe.yaml` nennt nur „07“, nicht „Haut“. `.vibe/notes/muster.md` nennt nur
 stoffe.yaml als Herkunft.

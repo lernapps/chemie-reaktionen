@@ -19,34 +19,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Dein Laborbuch fragt heute: Wird ein Stoff bei einer Reaktion schwerer oder leichter? Nach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst."
-          en: "Today your lab notebook asks: does matter get heavier or lighter in a reaction? After this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself."
-      - type: self-test
-        question:
-          de: "Rate zuerst: Was zeigt die Waage nach dem Verbrennen?"
-          en: "Guess first: what does the balance show after burning?"
-        options:
-          - text:
-              de: Weniger als vorher
-              en: Less than before
-            correct: false
-            info:
-              de: Schau im letzten Schritt auf die Zahl an der Waage.
-              en: Look at the number on the balance in the last step.
-          - text:
-              de: Mehr als vorher
-              en: More than before
-            correct: true
-            info:
-              de: Gute Vermutung. Prüfe die Zahl im Versuch.
-              en: Good guess. Check the number in the experiment.
-          - text:
-              de: Genau so viel
-              en: Exactly the same
-            correct: false
-            info:
-              de: Vergleiche die Zahlen im ersten und letzten Schritt.
-              en: Compare the numbers in the first and the last step.
+          de: "Dein Laborbuch fragt heute: Wird ein Stoff bei einer Reaktion schwerer oder leichter? Nach dieser Seite kannst du mit einem Versuch zeigen und erklären, was mit der Masse geschieht. Zuerst verbrennt eine Lehrkraft Stahlwolle (dünne Fäden aus Eisen). Mach das nicht selbst.\n\n**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?"
+          en: "Today your lab notebook asks: does matter get heavier or lighter in a reaction? After this page you can show and explain with an experiment what happens to the mass. First a teacher burns steel wool (thin threads of iron). Do not do this yourself.\n\n**Make a guess and remember it:** What does the balance show after burning?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -112,8 +86,8 @@ blocks:
           en: "Picture: steel wool in an open flask on a balance. It glows and turns black. The balance shows 120.0 g first and 120.4 g at the end."
       - type: text
         text:
-          de: "Der Kolben war offen: Luft konnte hinein. Nun der zweite Versuch mit geschlossenem Kolben. Hier wird nichts erhitzt: Eine Lehrkraft lässt zwei Lösungen miteinander reagieren: Calciumchlorid-Lösung und Natriumcarbonat-Lösung. Die zweite steckt in einem kleinen Röhrchen im Kolben. Das Röhrchen ist im Bild nicht gezeichnet. Alle Massen auf dieser Seite sind Beispielwerte."
-          en: "The flask was open: air could get in. Now the second experiment with a closed flask. Nothing is heated here. A teacher lets two solutions react: calcium chloride solution and sodium carbonate solution. The second one sits in a small tube inside the flask. The tube is not drawn in the picture. All masses on this page are example values."
+          de: "Zu deiner Vermutung: Die Waage zeigt am Ende mehr an als vorher. Der Kolben war offen: Luft konnte hinein. Nun der zweite Versuch mit geschlossenem Kolben. Hier wird nichts erhitzt: Eine Lehrkraft lässt zwei Lösungen miteinander reagieren: Calciumchlorid-Lösung und Natriumcarbonat-Lösung. Die zweite steckt in einem kleinen Röhrchen im Kolben. Das Röhrchen ist im Bild nicht gezeichnet. Alle Massen auf dieser Seite sind Beispielwerte."
+          en: "About your guess: at the end the balance shows more than before. The flask was open: air could get in. Now the second experiment with a closed flask. Nothing is heated here. A teacher lets two solutions react: calcium chloride solution and sodium carbonate solution. The second one sits in a small tube inside the flask. The tube is not drawn in the picture. All masses on this page are example values."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -285,40 +259,47 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: waage-geschlossen
+        id: waage-niederschlag
         text:
-          de: Eine Lehrkraft lässt Essig und Natron reagieren, in einem druckfesten, fest verschlossenen Gefäß auf der Waage. Dabei entsteht ein Gas. Was zeigt die Waage danach? (Mach das nicht nach.)
-          en: A teacher lets vinegar and baking soda react in a pressure-resistant, tightly closed vessel on the balance. A gas is formed. What does the balance show afterwards? (Do not copy this.)
+          de: "Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)"
+          en: "A teacher puts an open glass of silver nitrate solution and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)"
         options:
           - text:
-              de: Weniger, weil Gas fast nichts wiegt.
-              en: Less, because gas weighs almost nothing.
+              de: Mehr als vorher, weil ein Feststoff entstanden ist.
+              en: More than before, because a solid has formed.
             correct: false
             info:
-              de: Auch Gas hat Masse. Solange es im Gefäß bleibt, liegt es mit auf der Waage.
-              en: Gas has mass too. As long as it stays in the vessel, it is on the balance.
+              de: Der Feststoff ist aus Stoffen entstanden, die schon auf der Waage lagen. Es kam nichts von außen dazu.
+              en: The solid formed from substances that were already on the balance. Nothing came from outside.
           - text:
-              de: Mehr, weil ein neuer Stoff entstanden ist.
-              en: More, because a new substance was formed.
+              de: Es lässt sich nicht sagen, weil die Gläser offen sind.
+              en: It cannot be said, because the glasses are open.
             correct: false
             info:
-              de: Ein neuer Stoff entsteht aus den alten. Es kommt nichts hinzu.
-              en: A new substance is formed from the old ones. Nothing is added.
+              de: Ein offenes Glas ändert die Anzeige, wenn ein Stoff hinein- oder hinausgeht. Prüfe, ob das hier passiert.
+              en: An open glass changes the reading if a substance gets in or out. Check whether that happens here.
           - text:
               de: Dieselbe Masse wie vorher.
               en: The same mass as before.
             correct: true
             info:
-              de: Das Gas bleibt im Gefäß und wird mitgewogen.
-              en: The gas stays in the vessel and is weighed.
+              de: Kein Gas entweicht und keines wird aufgenommen. Alle Stoffe liegen noch auf der Waage.
+              en: No gas escapes and none is taken up. All substances are still on the balance.
+          - text:
+              de: Weniger als vorher, weil sich zwei Lösungen verbraucht haben.
+              en: Less than before, because two solutions have been used up.
+            correct: false
+            info:
+              de: Verbraucht heißt nicht verschwunden. Frage, wo die Stoffe jetzt sind.
+              en: Used up does not mean gone. Ask where the substances are now.
         explanation:
-          de: Kein Stoff kommt hinein oder hinaus, deshalb bleibt die Gesamtmasse gleich.
-          en: No substance gets in or out, so the total mass stays the same.
+          de: Kein Stoff kommt hinein oder hinaus, deshalb bleibt die Gesamtmasse gleich, auch in offenen Gläsern.
+          en: No substance gets in or out, so the total mass stays the same, even in open glasses.
         links:
           - title:
-              de: Massenerhaltungssatz (Wikipedia)
-              en: Law of conservation of mass (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Massenerhaltungssatz
+              de: Silberchlorid (Wikipedia)
+              en: Silver chloride (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Silberchlorid
       - type: single-choice
         id: kerze-waage
         text:

@@ -18,8 +18,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Neuer Eintrag im Laborbuch: Eine Lehrkraft erhitzt dunkelbraunes Silberoxid im Reagenzglas. Über das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen."
-          en: "A new entry in your lab notebook: a teacher heats dark brown silver oxide in a test tube. Above it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life."
+          de: "Neuer Eintrag im Laborbuch: Eine Lehrkraft erhitzt dunkelbraunes Silberoxid im Reagenzglas. Über das Glas hält sie einen glimmenden Holzspan, der nur noch glüht. Flammt er auf, ist viel Sauerstoff da (Glimmspanprobe). Mach diesen Versuch nicht selbst: Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.\n\n**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?"
+          en: "A new entry in your lab notebook: a teacher heats dark brown silver oxide in a test tube. Above it they hold a wooden splint that only glows. If it bursts into flame, there is a lot of oxygen (glowing splint test). Do not do this experiment yourself: silver oxide can make a fire stronger, damages the eyes and is very toxic to water life.\n\n**Make a guess and remember it:** Does heating form one new substance, or several?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -76,8 +76,12 @@ blocks:
       - type: text
         text:
           de: |
+            Zu deiner Vermutung: Aus einem Stoff sind mehrere geworden.
+
             Bisher hast du gesehen, wie aus zwei Stoffen ein neuer entsteht, zum Beispiel [Kupfersulfid aus Kupfer und Schwefel](/reaktionen/reaktionen/#beispiel). Geht es auch andersherum: aus einem Stoff zwei? Im Versuch blieb ein grauer Feststoff, das ist Silber. Der Span zeigte außerdem Sauerstoff.
           en: |
+            About your guess: one substance became several.
+
             So far you have seen two substances form a new one, for example [copper sulfide from copper and sulfur](/reaktionen/reaktionen/#beispiel). Does it also work the other way round: two from one? In the experiment a grey solid remained, that is silver. The splint also showed oxygen.
   - type: section
     id: regel

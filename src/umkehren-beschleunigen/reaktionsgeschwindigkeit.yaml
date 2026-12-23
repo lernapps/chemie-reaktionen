@@ -13,8 +13,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Ein Knicklicht leuchtet in warmem Wasser heller als in Eiswasser. Sein Licht kommt von einer Reaktion. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren."
-          en: "A glow stick shines brighter in warm water than in ice water. Its light comes from a reaction. A new experiment for your lab notebook: an effervescent tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water."
+          de: "Ein Knicklicht leuchtet in warmem Wasser heller als in Eiswasser. Sein Licht kommt von einer Reaktion. Ein neuer Versuch für dein Laborbuch: Eine Brausetablette kommt einmal in kaltes und einmal in warmes Wasser. Die Bläschen sind ein Gas, das bei der Reaktion entsteht. Die Zeiten im Bild sind Beispielwerte. Zu Hause kannst du es mit Leitungswasser ausprobieren.\n\n**Vermute und merk es dir:** In welchem Wasser ist die Tablette zuerst weg, und wie viel früher?"
+          en: "A glow stick shines brighter in warm water than in ice water. Its light comes from a reaction. A new experiment for your lab notebook: an effervescent tablet goes into cold water and into warm water. The bubbles are a gas formed in the reaction. The times in the picture are example values. At home you can try it with tap water.\n\n**Make a guess and remember it:** In which water is the tablet gone first, and how much sooner?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -55,6 +55,10 @@ blocks:
         nojs:
           de: "Bild: In kaltem Wasser (10 °C) löst sich eine Brausetablette in 90 Sekunden auf, in warmem Wasser (40 °C) in 30 Sekunden. Beispielwerte."
           en: "Picture: in cold water (10 °C) an effervescent tablet is gone after 90 seconds, in warm water (40 °C) after 30 seconds. Example values."
+      - type: text
+        text:
+          de: "Zu deiner Vermutung: Im warmen Wasser war die Tablette nach 30 statt nach 90 Sekunden weg, also 60 Sekunden früher (Beispielwerte)."
+          en: "About your guess: in warm water the tablet was gone after 30 instead of 90 seconds, so 60 seconds sooner (example values)."
   - type: section
     id: regel
     title: { de: Regel, en: Rule }
@@ -84,8 +88,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Das Modell zeigt nur, dass die Stöße **öfter** passieren: In jeder Stufe braucht es gleich viele Stöße. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind."
-              en: "Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. The model only shows that collisions happen **more often**: each setting needs the same number of collisions. In reality more collisions also work when warm, because they are harder."
+              de: "Stelle die Temperatur ein und drücke „Start“. Die Stoppuhr hält an, wenn 6 Paare reagiert haben. Miss kalt, lauwarm und warm und vergleiche. Stellst du die Temperatur um, beginnt die Messung neu. Die Sekunden sind Modellzeit, und das Bild hat keinen Maßstab. Aus je einem Teilchen A und B entstehen hier zwei neue Teilchen: Beim Stoß bauen sich beide um. Deshalb bleiben sie nicht als Paar zusammen, und du zählst die Reaktion als ein Paar. Das Modell zeigt nur, dass die Stöße **öfter** passieren: In jeder Stufe braucht es gleich viele Stöße. In Wirklichkeit klappen im Warmen auch mehr Stöße, weil sie heftiger sind."
+              en: "Set the temperature and press “Start”. The stopwatch stops when 6 pairs have reacted. Measure cold, lukewarm and warm and compare. If you change the temperature, the measurement starts again. The seconds are model time, and the picture is not to scale. Here one particle A and one particle B give two new particles: in the collision both are rebuilt. So they do not stay together as a pair, and the model counts this as one reacted pair. The model only shows that collisions happen **more often**: each setting needs the same number of collisions. In reality more collisions also work when warm, because they are harder."
           - type: vue-component
             component: TeilchenStoesse
             props:

@@ -16,34 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Du führst ein Laborbuch. Dein erster Eintrag: Im Fachraum erhitzt eine Lehrkraft Kupfer und Schwefel. Nach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause."
-          en: "You keep a lab notebook. Your first entry: in the science room a teacher heats copper and sulfur. After this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home."
-      - type: self-test
-        question:
-          de: "Rate zuerst: Was liegt am Ende im Reagenzglas?"
-          en: "Guess first: what is in the test tube at the end?"
-        options:
-          - text:
-              de: Kupfer und Schwefel, nur heißer als vorher
-              en: Copper and sulfur, just hotter than before
-            correct: false
-            info:
-              de: "Schau im Versuch auf Farbe und Form: Passen sie noch zu Kupfer und Schwefel?"
-              en: "Watch colour and shape in the experiment: do they still fit copper and sulfur?"
-          - text:
-              de: Geschmolzenes Kupfer in gelbem Schwefel
-              en: Melted copper in yellow sulfur
-            correct: false
-            info:
-              de: Achte im Versuch darauf, was flüssig wird und wie das Ende aussieht.
-              en: Watch in the experiment what becomes liquid and what the end looks like.
-          - text:
-              de: Ein Stoff, der vorher nicht da war
-              en: A substance that was not there before
-            correct: true
-            info:
-              de: Gute Vermutung. Prüfe im Versuch, woran man das sieht.
-              en: Good guess. Check in the experiment how you can see that.
+          de: "Du führst ein Laborbuch. Dein erster Eintrag: Im Fachraum erhitzt eine Lehrkraft Kupfer und Schwefel. Nach dieser Seite kannst du an Beobachtungen erkennen, ob eine chemische Reaktion abgelaufen ist. Mach diesen Versuch nicht zu Hause.\n\n**Vermute und merk es dir:** Was liegt am Ende im Reagenzglas?"
+          en: "You keep a lab notebook. Your first entry: in the science room a teacher heats copper and sulfur. After this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home.\n\n**Make a guess and remember it:** What is in the test tube at the end?"
       - type: text
         text:
           de: "Klicke auf „Nächster Schritt“ und achte auf Farbe und Form. Mit „Zurück“ kannst du vergleichen. Die Marke „Stoff“ heißt: Das Bild zeigt, was du mit bloßem Auge sehen kannst. Auch Tafeln und Bilder tragen so eine Marke."
@@ -138,8 +112,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Du hast gesehen, wie das Kupfer aufglüht. Aber eine Herdplatte glüht auch, und dabei bleibt sie, was sie ist. Deshalb reicht das Glühen nicht als Beweis. Du musst die Stoffe vorher und nachher vergleichen, und zwar an ihren [Stoffeigenschaften](/vorwissen/stoffeigenschaften/).
-          en: You saw the copper glow. But a hotplate glows too and stays what it is. So the glow is not enough as proof. You have to compare the substances before and after, by their [properties](/vorwissen/stoffeigenschaften/).
+          de: "Zu deiner Vermutung: Am Ende liegt ein Stoff im Glas, der vorher nicht da war. Du hast gesehen, wie das Kupfer aufglüht. Aber eine Herdplatte glüht auch, und dabei bleibt sie, was sie ist. Deshalb reicht das Glühen nicht als Beweis. Du musst die Stoffe vorher und nachher vergleichen, und zwar an ihren [Stoffeigenschaften](/vorwissen/stoffeigenschaften/)."
+          en: "About your guess: at the end there is a substance in the tube that was not there before. You saw the copper glow. But a hotplate glows too and stays what it is. So the glow is not enough as proof. You have to compare the substances before and after, by their [properties](/vorwissen/stoffeigenschaften/)."
   - type: section
     id: regel
     title:

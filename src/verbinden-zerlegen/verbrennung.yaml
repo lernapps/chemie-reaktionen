@@ -19,9 +19,13 @@ blocks:
       - type: text
         text:
           de: |
-            In der Fachraumstunde stehen zwei brennende Kerzen auf dem Tisch. Die Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht. Was fehlt der einen?
+            In der Fachraumstunde stehen zwei brennende Kerzen auf dem Tisch. Die Lehrkraft stülpt über eine ein Glas. Nach kurzer Zeit geht diese Flamme aus, die andere brennt weiter. Beide hatten Wachs und einen Docht.
+
+            **Vermute und merk es dir:** Was fehlt der einen?
           en: |
-            In the science room two candles burn on the table. The teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick. What does the first one lack?
+            In the science room two candles burn on the table. The teacher puts a glass over one of them. Soon that flame goes out, the other keeps burning. Both had wax and a wick.
+
+            **Make a guess and remember it:** What does the first one lack?
       - type: figure
         image: images/kap2-kerzen.svg
         alt:
@@ -79,8 +83,8 @@ blocks:
             A fire starts in two ways. Either the substance gets so hot that it starts without a flame or spark (**ignition temperature**). Or a spark or flame delivers energy at one spot ([**ignition energy**](https://de.wikipedia.org/wiki/Z%C3%BCndenergie)). The flame then keeps itself going. That is why some pictures write “ignition energy” on the third side.
       - type: text
         text:
-          de: "**Löschen** heißt: eine Seite wegnehmen. Deckel drauf nimmt den Sauerstoff, Wasser auf brennendes Holz kühlt, und ein zugedrehter Gashahn nimmt den Brennstoff. Bei einem Feuer holst du immer sofort Erwachsene."
-          en: "**Putting out** means taking one side away. A lid takes away the oxygen, water on burning wood cools it, and a closed gas tap takes away the fuel. With any fire, get an adult at once."
+          de: "Zu deiner Vermutung: Der Kerze unter dem Glas fehlt Sauerstoff.\n\n**Löschen** heißt: eine Seite wegnehmen. Deckel drauf nimmt den Sauerstoff, Wasser auf brennendes Holz kühlt, und ein zugedrehter Gashahn nimmt den Brennstoff. Bei einem Feuer holst du immer sofort Erwachsene."
+          en: "About your guess: the candle under the glass lacks oxygen.\n\n**Putting out** means taking one side away. A lid takes away the oxygen, water on burning wood cools it, and a closed gas tap takes away the fuel. With any fire, get an adult at once."
   - type: section
     id: beispiel
     title:
@@ -191,7 +195,7 @@ blocks:
           - title: { de: "Verbrennungsdreieck (Wikipedia)", en: "Fire triangle (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Verbrennungsdreieck
       - type: matching
-        id: loeschen-faelle
+        id: loeschen-sand
         hint:
           de: "Frage bei jeder Handlung: Fehlt danach Sauerstoff, Brennstoff oder Wärme?"
           en: "Ask for each action: is oxygen, fuel or heat missing afterwards?"
@@ -199,23 +203,16 @@ blocks:
           de: "Welche Seite des Verbrennungsdreiecks nimmst du weg?"
           en: "Which side of the fire triangle do you take away?"
         pairs:
-          - left:
-              {
-                de: "Eine Löschdecke über brennende Kleidung werfen",
-                en: "Throwing a fire blanket over burning clothes",
-              }
+          - left: { de: "Glühende Holzkohle mit Sand bedecken", en: "Covering glowing charcoal with sand" }
             right: { de: "Sauerstoff", en: "oxygen" }
           - left: { de: "Kein Holz mehr ins Lagerfeuer nachlegen", en: "Putting no more wood on the campfire" }
             right: { de: "Brennstoff", en: "fuel" }
           - left:
-              {
-                de: "Glühende Holzkohle in einen Eimer Wasser legen",
-                en: "Putting glowing charcoal into a bucket of water",
-              }
+              { de: "Einen brennenden Papierkorb mit Wasser löschen", en: "Putting out a burning paper bin with water" }
             right: { de: "Wärme", en: "heat" }
         explanation:
-          de: "Die Decke hält die Luft fern. Ohne neues Holz geht der Brennstoff aus. Das Wasser kühlt die Kohle."
-          en: "The blanket keeps the air away. Without new wood the fuel runs out. The water cools the charcoal."
+          de: "Der Sand hält die Luft fern. Ohne neues Holz geht der Brennstoff aus. Das Wasser kühlt das Papier. Glühende Kohle kommt nicht in einen Wassereimer: Der heiße Dampf kann verbrühen."
+          en: "The sand keeps the air away. Without new wood the fuel runs out. The water cools the paper. Glowing charcoal does not go into a bucket of water: the hot steam can scald."
         links:
           - title: { de: "Verbrennungsdreieck (Wikipedia)", en: "Fire triangle (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Verbrennungsdreieck

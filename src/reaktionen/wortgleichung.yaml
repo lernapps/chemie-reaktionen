@@ -20,10 +20,14 @@ blocks:
             Die Lehrkraft hält ein silbriges Magnesiumband in die Flamme. Es verbrennt mit grellem weißem Licht, in das man nicht schauen darf. Zurück bleibt ein weißes Pulver. Diesen Versuch machst du nicht selbst.
 
             Dein Laborbuch soll festhalten, was geschehen ist. Ganze Sätze werden bei vielen Versuchen lang. Gesucht ist eine kurze Schreibweise, die jeder gleich liest.
+
+            **Vermute und merk es dir:** Wie könnte man das in einer Zeile schreiben?
           en: |-
             The teacher holds a silvery magnesium ribbon into a flame. It burns with a glaring white light that you must not look into. A white powder is left. Do not do this experiment yourself.
 
             Your lab notebook should record what happened. Full sentences get long with many experiments. You need a short notation that everyone reads the same way.
+
+            **Make a guess and remember it:** How could you write this in one line?
   - type: section
     id: regel
     title:
@@ -97,8 +101,8 @@ blocks:
                   en: solid
           - type: text
             text:
-              de: "**Wortgleichung:** Magnesium + Sauerstoff → Magnesiumoxid"
-              en: "**Word equation:** magnesium + oxygen → magnesium oxide"
+              de: "**Wortgleichung:** Magnesium + Sauerstoff → Magnesiumoxid. Vergleiche mit deiner Vermutung."
+              en: "**Word equation:** magnesium + oxygen → magnesium oxide. Compare with your guess."
           - type: text
             text:
               de: Den Sauerstoff aus der Luft siehst du nicht. Er ist trotzdem ein Ausgangsstoff, denn ohne ihn brennt das Band nicht. Das Licht steht nicht in der Gleichung.

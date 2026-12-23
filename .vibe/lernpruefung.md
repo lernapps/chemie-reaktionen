@@ -2,7 +2,7 @@
 
 Prüfer: neuer Agent (`fable`), hat an der App nicht mitgebaut. Nur geprüft, keine App-Datei geändert, nichts committet.
 Auftrag: `konzepte/epic/lernpruefung.md` (Branch `vorgaben`), Issue 419, `regeln.md` mit Nachträgen 1–3.
-Keine Anfrage an `gestis-api.dguv.de`, kein Token benutzt.
+Keine Anfrage an die GESTIS-Schnittstelle, kein Token benutzt.
 
 **So geprüft:** `npm run dev`, Playwright mit 360 px. Alle 19 Seiten auf Deutsch gelesen, alle 9 Versuchsbilder Schritt für
 Schritt durchgeklickt, alle 4 „Rate zuerst“ beantwortet, das Stoß-Modell bei allen drei Stufen gemessen (mit und ohne
@@ -336,7 +336,7 @@ verweist für die Masse auf Kapitel 1 und übt sie zweimal.
 ## Nachprüfung (2026-12-23, `work` cadf6a5)
 
 Prüfer: neuer Agent (`fable`), hat weder mitgebaut noch die erste Prüfung gemacht. Nur die Funde 1 bis 8, keine
-App-Datei geändert, nichts committet. Keine Anfrage an `gestis-api.dguv.de`, kein Token.
+App-Datei geändert, nichts committet. Keine Anfrage an die GESTIS-Schnittstelle, kein Token.
 So geprüft: `vp dev`, Playwright mit 360 px, Deutsch und Englisch. Alle 21 neuen oder umgebauten Übungen in beiden
 Sprachen gelöst, zuerst mit ein bis drei falschen Antworten, dann richtig; das Stoßmodell bei allen drei Stufen gemessen;
 die Lage der richtigen Option auf allen 9 Übungsseiten im Browser ausgelesen (je zweimal geladen).
