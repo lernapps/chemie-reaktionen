@@ -3,6 +3,8 @@
 Herkunft: lernapps/anorganische-chemie, Commit d3da4a1 (Branch `work`): `src/components/` und `komponenten/teilchen-anzeige/`.
 Das Modell `kugel` stammt ursprünglich aus lernapps/chemie-stoffe, Commit 1d89e8b.
 
+Zusammenstöße, Temperatur-Regler und Stoppuhr (#419): [README-stoesse.md](README-stoesse.md), eigene Dateien.
+
 Die Demo liegt hier in `demo/`. Ihre Pfade gelten für die Herkunft: Zum Starten die Komponente nach `src/components/`
 und die Demo nach `komponenten/teilchen-anzeige/` legen.
 
