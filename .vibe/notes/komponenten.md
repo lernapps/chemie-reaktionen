@@ -44,8 +44,25 @@ Full READMEs: `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (an
   `konzepte/komponenten/C-02/demo/versuche.js`), else it is left out of what screen readers hear.
 - Balance: not together with `brenner`. Balloon: on flask or test tube, texts `ballonSchlaff`, `ballonPrall`; use it
   to make gas visible. Compare masses only with a slack balloon; equal mass in a closed system needs a rigid closed
-  vessel (stopper: not in the component yet).
+  vessel: `stand: { stopfen: true }` (below).
 - Check safety signs per experiment against GESTIS (open, also for the demo).
+
+### Stopper: the rigid closed vessel on the balance
+
+`stand.stopfen: true` puts a stopper into flask or test tube (not beaker; a `ballon` in the same step wins). `texte` needs
+`stopfen`; it is read instead of `offen`. A heated closed glass vessel builds up pressure: check with GESTIS.
+
+```yaml
+    texte: # plus bild, ebene, schritt, zurueck, weiter, sicherheit, waage, dezimal as above
+      stopfen: { de: Ein Stopfen verschließt den Kolben, en: A stopper closes the flask }
+    schritte:
+      - satz: { de: "Ein Stopfen verschließt den Kolben mit der Stahlwolle. Die Waage zeigt 135,0 g.", en: "A stopper closes the flask with the steel wool. The balance shows 135.0 g." }
+        inhalt: { feststoff: grau }
+        stand: { waage: 135, stopfen: true }
+      - satz: { de: "Die Stahlwolle glüht nicht mehr und ist schwarz. Die Waage zeigt 135,0 g.", en: "The steel wool no longer glows and is black. The balance shows 135.0 g." }
+        inhalt: { feststoff: schwarz }
+        stand: { waage: 135, stopfen: true }
+```
 
 ## C-01 `TeilchenAnzeige`: particles as balls (Teilchen)
 
@@ -75,4 +92,46 @@ Full READMEs: `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (an
 
 - At most 40 balls; keep the number per kind the same in all scenes. `id`, `art`, `start` are not translated.
 - Say "kein Maßstab" once in the app. For exercises use still pictures (`figure`), not the component.
-- Not there yet: collisions between balls, temperature `regler`, stopwatch (task for chapter 3).
+- Collisions, temperature and stopwatch are a component of their own: `TeilchenStoesse` (below).
+
+## C-01 `TeilchenStoesse`: collisions, temperature, stopwatch (chapter 3)
+
+Own files; `TeilchenAnzeige` is unchanged. A and B collide, every third A–B hit makes new particles; the stopwatch stops
+after `ziel` pairs (default 6, of `anzahl` 10 each). Nothing moves before "Start". With the defaults the stopwatch shows
+14,7 s (tempo 0.5), and 3,7 s (tempo 2): model seconds, say so on the page, and "kein Maßstab". Lukewarm (tempo 1): read
+it from the component before asking it in an exercise.
+
+```yaml
+- type: vue-component
+  component: TeilchenStoesse
+  props:
+    arten: # exactly three: A, B, the new substance
+      - { name: { de: Teilchen A, en: particle A } }
+      - { name: { de: Teilchen B, en: particle B } }
+      - { name: { de: Teilchen des neuen Stoffs, en: particle of the new substance } }
+    stufen: # cold first
+      - { name: { de: kalt, en: cold }, tempo: 0.5 }
+      - { name: { de: lauwarm, en: lukewarm }, tempo: 1 }
+      - { name: { de: warm, en: warm }, tempo: 2 }
+    texte:
+      ebene: { de: Teilchen, en: Particles }
+      regler: { de: Temperatur, en: Temperature }
+      starten: { de: Start, en: Start }
+      pause: { de: Pause, en: Pause }
+      weiter: { de: Weiter, en: Continue }
+      neu: { de: Zurücksetzen, en: Reset }
+      sofort: { de: Ohne Bewegung messen, en: Measure without motion }
+      uhr: { de: "Stoppuhr: {t} s", en: "Stopwatch: {t} s" }
+      stoesse: { de: "Zusammenstöße: {s}", en: "Collisions: {s}" }
+      reagiert: { de: "Reagiert: {n} von {m} Paaren", en: "Reacted: {n} of {m} pairs" }
+      bereit: { de: Stelle die Temperatur ein und starte die Messung., en: Set the temperature and start the measurement. }
+      laeuft: { de: Die Teilchen fliegen und stoßen zusammen. Manche Stöße machen neue Teilchen., en: The particles fly and collide. Some collisions make new particles. }
+      angehalten: { de: Angehalten., en: Paused. }
+      fertig: { de: "Fertig. Temperatur {temperatur}: {n} Paare haben nach {t} s reagiert, bei {s} Zusammenstößen.", en: "Done. Temperature {temperatur}: {n} pairs reacted after {t} s, with {s} collisions." }
+      messungen: { de: Deine Messungen, en: Your measurements }
+      messung: { de: "{temperatur}: {t} s, {j} Zusammenstöße je Sekunde", en: "{temperatur}: {t} s, {j} collisions per second" }
+      dezimal: { de: ",", en: "." }
+  nojs:
+    de: "Bild: Teilchen A und B fliegen und stoßen zusammen; manche Stöße machen neue Teilchen. Wärmer sind sie schneller und gleich groß: Bis 6 Paare reagiert haben, dauert es kalt 14,7 s und warm 3,7 s (Modellzeit)."
+    en: "Picture: particles A and B fly and collide; some collisions make new particles. Warmer, they are faster and the same size: until 6 pairs have reacted it takes 14.7 s cold and 3.7 s warm (model time)."
+```
