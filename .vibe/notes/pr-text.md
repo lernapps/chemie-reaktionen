@@ -95,7 +95,23 @@ Kolben, Lösung, Indizes, Wortgleichung beim ersten Vorkommen), 10, 11 (Tipps), 
 - Die neuen Fälle (Löschdecke, Lagerfeuer, Holzkohle, Glas) sind aus dem Verbrennungsdreieck abgeleitet; die Zahlen in
   den neuen Aufgaben sind Beispielwerte; der Metalldraht, das Blech und Stoff X sind erdachte Beobachtungen.
 - Vorlage: Beim Ordnen bleiben ×-Marken an nicht verschobenen Einträgen stehen, auch wenn die Antwort dann richtig ist.
-- Die Nachprüfung der behobenen Stellen durch einen neuen Prüfer (Nachtrag 3) steht noch aus.
+
+**Nachprüfung (neuer Prüfer, `work` cadf6a5, Deutsch und Englisch bei 360 px):** Funde 2 bis 6 und 8 behoben,
+Fund 7 behoben mit Grenze, Fund 1 teils offen: In allen 9 Mehrfachauswahlen war Option 1 falsch und Option 2 richtig.
+
+**Danach geändert, nicht erneut von einem Prüfer angesehen:** Optionen in `teilchen-kalt` (richtig jetzt 1, 3),
+`doppelpfeil` (3, 4), `vorgang-neuer-stoff` (1, 4), `welche-analyse` (1, 2), `beobachtung-hinweis` (1, 2, 4) und
+`kerze-glas-gruende` (1, 4) umgestellt; unverändert `hinweis-oder-beweis` (2, 4), `linke-seite` (2, 4),
+`umkehren-oder-zustand` (2, 3). Die ids bleiben. „CO“ wird in der Aufgabe benannt, die englische Frage in
+`stoesse-je-sekunde` nennt „as when cold“.
+
+**Offen aus der Nachprüfung:**
+
+- `loeschen-faelle`: „Holzkohle in Wasser“ liegt nah am Regelsatz „Wasser auf brennendes Holz kühlt“.
+- `teilchen-kalt` löst man noch durch Umkehren des Kastens „Kurz wiederholt“.
+- `zerlegung-aufschreiben` prüft die App nicht; später eine geprüfte Aufgabe zu einer Zerlegung.
+- Nicht nachgeprüft: Funde 9 bis 20, nicht geänderte Übungen, fachliche Richtigkeit der neuen Fälle, Modell mit
+  laufender Bewegung, Selbsteinschätzung, 1280 px, Tastatur.
 
 ## Ungeprüft und unbelegt
 

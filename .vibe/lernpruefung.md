@@ -332,3 +332,25 @@ verweist für die Masse auf Kapitel 1 und übt sie zweimal.
 - Nicht jede falsche Option jeder Übung im Browser gewählt; die übrigen Rückmeldungen in den YAML gelesen.
 - Die „Kannst du das?“ der fünf Wiederholungen nur gelesen, nicht beantwortet.
 - Ob vorhandene Lernende durch neue ids Fortschritt verlieren, und die externen Links der Übungen.
+
+## Nachprüfung (2026-12-23, `work` cadf6a5)
+
+Prüfer: neuer Agent (`fable`), hat weder mitgebaut noch die erste Prüfung gemacht. Nur die Funde 1 bis 8, keine
+App-Datei geändert, nichts committet. Keine Anfrage an `gestis-api.dguv.de`, kein Token.
+So geprüft: `vp dev`, Playwright mit 360 px, Deutsch und Englisch. Alle 21 neuen oder umgebauten Übungen in beiden
+Sprachen gelöst, zuerst mit ein bis drei falschen Antworten, dann richtig; das Stoßmodell bei allen drei Stufen gemessen;
+die Lage der richtigen Option auf allen 9 Übungsseiten im Browser ausgelesen (je zweimal geladen).
+
+| Fund | Stand | Beleg | Vorschlag |
+|---|---|---|---|
+| 1 Lage der richtigen Antwort | **teils offen** | `single-choice` (13): Stelle 1/2/3/4 = 1/5/4/3. `true-false` (7): 3 wahr, 4 falsch. Beides behoben. **Neu:** bei allen 9 `multiple-choice` ist Option 1 falsch und Option 2 richtig, 6 von 9 haben genau „2 und 4“ (`hinweis-oder-beweis`, `vorgang-neuer-stoff`, `linke-seite`, `welche-analyse`, `doppelpfeil`, `teilchen-kalt`). Die Seite mischt weiter nicht (zwei Ladungen gleich). | In vier bis fünf `multiple-choice` die Optionen umstellen: zweimal Option 1 richtig, Muster wie 1+3, 1+4, 3+4, einmal drei richtige. Reihenfolge allein braucht keine neue id. |
+| 2 Mehrdeutiges Ordnen | **behoben** | `gleichung-bauen` gibt es nicht mehr. `nachweis-kette`: fünf Glieder („Blau notieren, Stoff erhitzen, Weiß sehen, Wasser zugeben, Wieder blau“), nur eine Reihenfolge ist sinnvoll; zwei falsche Reihenfolgen geben „3 von 5“ und den Tipp, die richtige „Richtig!“. Englisch gleich („Note blue … Blue again“). Passt bei 360 px. | – |
+| 3 Ohne Seite lösbar | **behoben** | `hinweis-oder-beweis`: vier Fälle, jeder braucht den Steckbrief (Draht kalt wieder grau gegen Blech kalt schwarz und brüchig); falsche Wahl bekommt den Gedanken genannt. `mia-blasen` am Schluss: Tafel lesen und Mias Begründung von ihrem Ergebnis trennen (mittel, zwei Gedanken); jede der drei falschen Optionen hat eine eigene Rückmeldung. | – |
+| 4 `koeffizient-wasser` | **behoben** | Jetzt `x CO + O₂ → 2CO₂`; die Gleichung steht sonst nirgends auf der Seite. „1“ und „4“ bekommen eigene Hinweise ohne Ergebnis. | Klein: „CO“ wird auf der Seite nicht benannt; ein Wort („Kohlenstoffmonoxid, CO“) in der Aufgabe. |
+| 5 Verbrennung | **behoben** | `loeschen-faelle` (Löschdecke, Lagerfeuer, Holzkohle im Eimer), `zuendung-zwei-wege` (zwei Fälle vergleichen, glaubhafter Ablenker „unsichtbare Zündquelle“), `kerze-glas-gruende` (größeres Glas, Glas anheben: steht nicht auf der Seite). Schluss `stahlwolle-glas`: zwei Schritte (zwei Differenzen und die Seite des Dreiecks), vier Rückmeldungen passen. | Klein: „Holzkohle in Wasser“ liegt nah am Regelsatz „Wasser auf brennendes Holz kühlt“; z. B. „Glut mit Sand bedecken“. |
+| 6 Geschwindigkeit | **behoben** | `zeit-vorsprung`: zwei Messungen und eine Differenz; Modell zeigt kalt 14,7 s, warm 3,7 s, Lösung 11 s stimmt (beide Sprachen). „7,3“ und die Zeit bei warm bekommen eigene Hinweise. `zwei-glaeser`: neuer Fall mit der Fehlvorstellung „mehr Teilchen“. Schluss `stoesse-rechnen`: neues Modell, zwei Rechenschritte; 4, 16 und 9 werden je als Denkfehler erkannt. | Klein: `teilchen-kalt` löst man noch durch Umkehren des Kastens „Kurz wiederholt“. Englisch `stoesse-je-sekunde`: „… when warm?“ fehlt „as when cold“. |
+| 7 Wortgleichung aufschreiben | **behoben, mit Grenze** | `gleichung-luecken`: zwei Lücken, drei Ablenker (Flamme, Wärme, Glasgefäß), wird geprüft; rechte Seite ist dabei. `zerlegung-aufschreiben`: ganze Gleichung aus der Tafel schreiben. Die App prüft sie nicht: Meine falsche Antwort „Silber + Sauerstoff -> Silberoxid + Brenner“ wurde angenommen; danach kommen die Abhakliste und die Lösung. Leere Antwort öffnet die Lösung nicht. Englisch gleich. | Später: eine geprüfte Aufgabe zu einer Zerlegung (je Stoff „links / rechts / gehört nicht hinein“), damit ein verkehrter Pfeil auffällt. |
+| 8 Englische Kette | **behoben** | „Substance warms, Particles faster, More hard collisions, More new particles, Done sooner“; im Browser bei 360 px ohne Überlauf, als Antwort gewertet. „balls“ steht nur noch, wo das Modellbild beschrieben wird. | – |
+
+Nicht geprüft: die Funde 9 bis 20, die nicht geänderten Übungen, fachliche Richtigkeit der neuen Fälle, das Modell mit
+laufender Bewegung (nur „Ohne Bewegung messen“), Selbsteinschätzung, 1280 px, Tastatur, `lernapps check`.

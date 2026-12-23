@@ -254,13 +254,6 @@ blocks:
           en: Which observations can hint at a chemical reaction?
         options:
           - text:
-              de: Kochsalz (Natriumchlorid) verschwindet beim Umrühren in Wasser.
-              en: Table salt (sodium chloride) disappears when stirred into water.
-            correct: false
-            info:
-              de: Das Salz ist nicht weg, es ist im Wasser gelöst. Lässt du das Wasser verdampfen, bleibt es zurück.
-              en: The salt is not gone, it is dissolved in the water. You can get it back by letting the water evaporate.
-          - text:
               de: Ein Feststoff färbt sich beim Erhitzen schwarz.
               en: A solid turns black when heated.
             correct: true
@@ -274,6 +267,13 @@ blocks:
             info:
               de: Ein neues Gas kann bei einer Reaktion entstehen. Ein Hinweis auf einen neuen Stoff.
               en: A new gas can be formed in a reaction. A hint at a new substance.
+          - text:
+              de: Kochsalz (Natriumchlorid) verschwindet beim Umrühren in Wasser.
+              en: Table salt (sodium chloride) disappears when stirred into water.
+            correct: false
+            info:
+              de: Das Salz ist nicht weg, es ist im Wasser gelöst. Lässt du das Wasser verdampfen, bleibt es zurück.
+              en: The salt is not gone, it is dissolved in the water. You can get it back by letting the water evaporate.
           - text:
               de: Ein Metallstück glüht hell auf und gibt Wärme ab.
               en: A piece of metal glows brightly and gives off heat.

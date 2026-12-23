@@ -289,13 +289,6 @@ blocks:
           de: "Die Kerze unter dem Glas geht aus. Welche Aussagen stimmen?"
           en: "The candle under the glass goes out. Which statements are true?"
         options:
-          - text: { de: "Das Wachs ist unter dem Glas aufgebraucht.", en: "The wax under the glass is used up." }
-            correct: false
-            info:
-              {
-                de: "Die Kerze steht noch da, mit Wachs und Docht. Prüfe, was nicht mehr nachkommt.",
-                en: "The candle is still there, with wax and wick. Check what no longer gets in.",
-              }
           - text:
               {
                 de: "Unter einem größeren Glas brennt sie länger, geht aber auch aus.",
@@ -307,16 +300,12 @@ blocks:
                 de: "Mehr Glas heißt mehr Luft und damit mehr Sauerstoff. Nachschub kommt trotzdem keiner.",
                 en: "More glass means more air and so more oxygen. But still nothing new gets in.",
               }
-          - text:
-              {
-                de: "Hebst du das Glas an, solange die Flamme noch brennt, kann sie weiterbrennen.",
-                en: "If you lift the glass while the flame still burns, it can keep burning.",
-              }
-            correct: true
+          - text: { de: "Das Wachs ist unter dem Glas aufgebraucht.", en: "The wax under the glass is used up." }
+            correct: false
             info:
               {
-                de: "Dann kommt wieder Luft an den Docht. Alle drei Seiten sind da.",
-                en: "Then air reaches the wick again. All three sides are there.",
+                de: "Die Kerze steht noch da, mit Wachs und Docht. Prüfe, was nicht mehr nachkommt.",
+                en: "The candle is still there, with wax and wick. Check what no longer gets in.",
               }
           - text:
               {
@@ -328,6 +317,17 @@ blocks:
               {
                 de: "Das Glas fasst die Flamme nicht an. Überlege, was es von außen fernhält.",
                 en: "The glass does not touch the flame. Think about what it keeps out.",
+              }
+          - text:
+              {
+                de: "Hebst du das Glas an, solange die Flamme noch brennt, kann sie weiterbrennen.",
+                en: "If you lift the glass while the flame still burns, it can keep burning.",
+              }
+            correct: true
+            info:
+              {
+                de: "Dann kommt wieder Luft an den Docht. Alle drei Seiten sind da.",
+                en: "Then air reaches the wick again. All three sides are there.",
               }
         explanation:
           de: "Das Glas nimmt nicht den Brennstoff und nicht die Wärme weg, sondern den Nachschub an Sauerstoff."

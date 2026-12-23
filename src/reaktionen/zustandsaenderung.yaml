@@ -297,19 +297,19 @@ blocks:
           en: In which processes is a new substance formed?
         options:
           - text:
-              de: Ein Stück Trockeneis wird immer kleiner und wird zu Gas, ohne zu schmelzen.
-              en: A piece of dry ice gets smaller and smaller and turns into gas without melting.
-            correct: false
-            info:
-              de: "Trockeneis ist festes Kohlenstoffdioxid. Das Gas ist derselbe Stoff: Er sublimiert."
-              en: "Dry ice is solid carbon dioxide. The gas is the same substance: it sublimes."
-          - text:
               de: Ein Eisennagel bekommt draußen eine braune, bröckelige Schicht.
               en: An iron nail left outside gets a brown, crumbly layer.
             correct: true
             info:
               de: Die Schicht (Rost) hat andere Eigenschaften als Eisen. Sie ist ein neuer Stoff.
               en: The layer (rust) has different properties from iron. It is a new substance.
+          - text:
+              de: Ein Stück Trockeneis wird immer kleiner und wird zu Gas, ohne zu schmelzen.
+              en: A piece of dry ice gets smaller and smaller and turns into gas without melting.
+            correct: false
+            info:
+              de: "Trockeneis ist festes Kohlenstoffdioxid. Das Gas ist derselbe Stoff: Er sublimiert."
+              en: "Dry ice is solid carbon dioxide. The gas is the same substance: it sublimes."
           - text:
               de: Am kalten Fenster bilden sich Wassertropfen.
               en: Water drops form on a cold window.

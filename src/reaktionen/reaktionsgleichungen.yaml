@@ -133,8 +133,8 @@ blocks:
           de: "Zähle die Sauerstoffatome (O) rechts. Wie viele davon bringt das O₂ links schon mit?"
           en: "Count the oxygen atoms (O) on the right. How many of them does the O₂ on the left already bring?"
         text:
-          de: "Welche Zahl gehört an die Stelle von x? x CO + O₂ → 2CO₂"
-          en: "Which number belongs in place of x? x CO + O₂ → 2CO₂"
+          de: "Kohlenstoffmonoxid (CO) verbrennt. Welche Zahl gehört an die Stelle von x? x CO + O₂ → 2CO₂"
+          en: "Carbon monoxide (CO) burns. Which number belongs in place of x? x CO + O₂ → 2CO₂"
         answer: 2
         tolerance: 0
         mistakes:

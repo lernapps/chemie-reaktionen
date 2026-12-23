@@ -147,6 +147,13 @@ blocks:
           de: "Du kühlst die Ausgangsstoffe einer Reaktion ab. Was gilt jetzt für ihre Teilchen?"
           en: "You cool the starting substances of a reaction. What is true of their particles now?"
         options:
+          - text: { de: "Sie stoßen seltener zusammen.", en: "They collide less often." }
+            correct: true
+            info:
+              {
+                de: "Langsamere Teilchen treffen in derselben Zeit weniger andere.",
+                en: "Slower particles hit fewer others in the same time.",
+              }
           - text:
               {
                 de: "Sie werden kleiner und finden sich schlechter.",
@@ -158,13 +165,9 @@ blocks:
                 de: "Ein Teilchen behält seine Größe. Was ändert sich beim Kühlen wirklich?",
                 en: "A particle keeps its size. What really changes on cooling?",
               }
-          - text: { de: "Sie stoßen seltener zusammen.", en: "They collide less often." }
+          - text: { de: "Ihre Zusammenstöße sind weniger heftig.", en: "Their collisions are less hard." }
             correct: true
-            info:
-              {
-                de: "Langsamere Teilchen treffen in derselben Zeit weniger andere.",
-                en: "Slower particles hit fewer others in the same time.",
-              }
+            info: { de: "Wer langsamer ist, stößt schwächer an.", en: "Slower ones hit less hard." }
           - text: { de: "Sie stehen still, bis du wieder erwärmst.", en: "They stand still until you heat again." }
             correct: false
             info:
@@ -172,9 +175,6 @@ blocks:
                 de: "Teilchen bewegen sich auch in der Kälte, nur langsamer.",
                 en: "Particles move in the cold too, only more slowly.",
               }
-          - text: { de: "Ihre Zusammenstöße sind weniger heftig.", en: "Their collisions are less hard." }
-            correct: true
-            info: { de: "Wer langsamer ist, stößt schwächer an.", en: "Slower ones hit less hard." }
         explanation:
           de: "Kälter heißt langsamer: seltener und schwächer stoßen, aber gleich groß bleiben."
           en: "Colder means slower: collisions are rarer and weaker, the size stays the same."
@@ -218,7 +218,7 @@ blocks:
           en: "The list “Your measurements” shows collisions per second. Divide the larger value by the smaller one."
         text:
           de: "Miss kalt und warm. Wie viel Mal so viele Zusammenstöße je Sekunde gibt es bei „warm“ wie bei „kalt“? Runde auf eine ganze Zahl."
-          en: "Measure cold and warm. How many times as many collisions per second are there when warm? Round to a whole number."
+          en: "Measure cold and warm. How many times as many collisions per second are there when warm as when cold? Round to a whole number."
         answer: 4
         tolerance: 0
         mistakes:

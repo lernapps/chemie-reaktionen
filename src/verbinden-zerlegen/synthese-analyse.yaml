@@ -218,13 +218,6 @@ blocks:
           en: Which processes are decompositions?
         options:
           - text:
-              de: Zink und Schwefel reagieren zu Zinksulfid.
-              en: Zinc and sulfur react to form zinc sulfide.
-            correct: false
-            info:
-              de: Aus zwei Stoffen wird einer. Das ist eine Synthese.
-              en: Two substances become one. That is a synthesis.
-          - text:
               de: Ein weißer Stoff wird erhitzt. Es entstehen ein anderer Feststoff und ein Gas.
               en: A white substance is heated. A different solid and a gas are formed.
             correct: true
@@ -232,19 +225,26 @@ blocks:
               de: Aus einem Stoff sind zwei neue geworden. Das ist eine Analyse.
               en: One substance has become two new ones. That is a decomposition.
           - text:
-              de: Wasser mit Kochsalz (Natriumchlorid) wird eingedampft, und Kochsalz bleibt zurück.
-              en: Water with table salt (sodium chloride) is evaporated and the salt stays behind.
-            correct: false
-            info:
-              de: Kochsalz und Wasser waren nur gemischt. Es entsteht kein neuer Stoff, also ist es keine Reaktion.
-              en: Salt and water were only mixed. No new substance is formed, so it is not a reaction.
-          - text:
               de: Elektrischer Strom macht aus Wasser zwei Gase.
               en: Electric current turns water into two gases.
             correct: true
             info:
               de: Ein Stoff wird zu zwei neuen Stoffen. Auch Strom kann eine Analyse antreiben.
               en: One substance becomes two new substances. Current can drive a decomposition too.
+          - text:
+              de: Zink und Schwefel reagieren zu Zinksulfid.
+              en: Zinc and sulfur react to form zinc sulfide.
+            correct: false
+            info:
+              de: Aus zwei Stoffen wird einer. Das ist eine Synthese.
+              en: Two substances become one. That is a synthesis.
+          - text:
+              de: Wasser mit Kochsalz (Natriumchlorid) wird eingedampft, und Kochsalz bleibt zurück.
+              en: Water with table salt (sodium chloride) is evaporated and the salt stays behind.
+            correct: false
+            info:
+              de: Kochsalz und Wasser waren nur gemischt. Es entsteht kein neuer Stoff, also ist es keine Reaktion.
+              en: Salt and water were only mixed. No new substance is formed, so it is not a reaction.
         explanation:
           de: "Bei der Analyse steht links ein Stoff und rechts mehrere neue."
           en: "In a decomposition there is one substance on the left and several new ones on the right."

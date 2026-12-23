@@ -229,13 +229,6 @@ blocks:
                 de: "Durch Abkühlen wird daraus nicht wieder Holz. So lässt sich die Reaktion nicht umkehren.",
                 en: "Cooling does not turn it back into wood. The reaction cannot be reversed like this.",
               }
-          - text:
-              {
-                de: "Blaues Kupfersulfat wird zu weißem Kupfersulfat und Wasser.",
-                en: "Blue copper sulfate becomes white copper sulfate and water.",
-              }
-            correct: true
-            info: { de: "Gibst du Wasser zu, läuft die Rückreaktion.", en: "Add water and the reverse reaction runs." }
           - text: { de: "Eis wird zu Wasser.", en: "Ice becomes water." }
             correct: false
             info:
@@ -243,6 +236,13 @@ blocks:
                 de: "Das lässt sich umkehren, ist aber keine Reaktion: Es bleibt Wasser.",
                 en: "This can be reversed but is not a reaction: it stays water.",
               }
+          - text:
+              {
+                de: "Blaues Kupfersulfat wird zu weißem Kupfersulfat und Wasser.",
+                en: "Blue copper sulfate becomes white copper sulfate and water.",
+              }
+            correct: true
+            info: { de: "Gibst du Wasser zu, läuft die Rückreaktion.", en: "Add water and the reverse reaction runs." }
           - text: { de: "Wasser wird zu Wasserstoff und Sauerstoff.", en: "Water becomes hydrogen and oxygen." }
             correct: true
             info:
