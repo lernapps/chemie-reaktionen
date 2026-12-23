@@ -227,7 +227,8 @@ const hauptknopf = computed(() =>
   </div>
 </template>
 
-<style scoped>
+<style>
+/* not scoped, like TeilchenAnzeige: Vue would add a helper chunk whose name starts with "_", which GitHub Pages does not serve */
 .stoesse {
   max-width: 34rem;
 }
@@ -259,13 +260,13 @@ const hauptknopf = computed(() =>
   stroke: var(--page-text);
   stroke-width: 1.5;
 }
-.sorte-0 {
+.stoesse .sorte-0 {
   fill: #5b8def;
 }
-.sorte-1 {
+.stoesse .sorte-1 {
   fill: #f2a93b;
 }
-.sorte-2 {
+.stoesse .sorte-2 {
   fill: #4fb286;
 }
 .stoesse-muster {

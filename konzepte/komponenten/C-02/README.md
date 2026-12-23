@@ -87,7 +87,8 @@ Für den offenen Versuch lässt du `ballon` in allen Schritten weg. Beide Versuc
 im selben Schritt geht vor). Wort in `texte`: `stopfen`, z. B. `{ de: "Ein Stopfen verschließt den Kolben", en: "A stopper closes the flask" }`;
 es wird statt `offen` vorgelesen. Damit zeigst du gleiche Masse im geschlossenen System (Stahlwolle): das Volumen bleibt,
 also auch der Auftrieb. Beispiel `stahlwolle-stopfen` in [`versuche.js`](demo/versuche.js). Ein Stopfen auf einem
-erhitzten Gefäß ist im echten Versuch gefährlich (Druck): je Versuch mit GESTIS und der Fachprüfung abgleichen.
+erhitzten Gefäß ist im echten Versuch gefährlich (Druck): je Versuch mit Sicherheitsdatenblatt, ECHA oder RiSU
+und in der Fachprüfung abgleichen (noch offen).
 
 ## Einbinden
 
