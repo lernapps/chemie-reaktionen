@@ -16,13 +16,33 @@ blocks:
       - type: text
         text:
           de: |
-            Mit einer Reaktionsgleichung beschreibst du eine Reaktion kurz und genau: Welche Stoffe gehen hinein, welche kommen heraus und in welchem Verhältnis.
+            Im Labor verbrennt Kohle. Dabei reagiert sie mit Sauerstoff aus der Luft. In dein Laborbuch kannst du das in Worten schreiben. Das ist eine Wortgleichung. Wie viel Sauerstoff zu wie viel Kohle gehört, zeigt sie nicht. Das zeigt eine Reaktionsgleichung.
 
-            Du brauchst dafür vier Dinge, die du vorher gelernt hast: die Massenerhaltung (die Seite davor), Formeln lesen (kurz wiederholt auf der Seite „Symbole und Formeln“), die Wortgleichung ([so schreibst du eine Reaktion in Worten auf](https://lernapps.net/apps/map/chemie/c/wortgleichung/)) und das Atommodell nach Dalton ([was Atome sind und wie sie sich neu gruppieren](https://lernapps.net/apps/map/chemie/c/daltonsches-atommodell/)).
+            Dafür brauchst du die [Massenerhaltung](/reaktionen/massenerhaltung/) und die [Wortgleichung](/reaktionen/wortgleichung/). Du musst auch Formeln lesen können ([Symbole und Formeln](/vorwissen/formeln/)).
           en: |
-            With a reaction equation you describe a reaction briefly and precisely: which substances go in, which come out and in which ratio.
+            In the lab coal burns. It reacts with oxygen from the air. In your lab notebook you can write this in words. This is a word equation. It does not show how much oxygen belongs to how much coal. A reaction equation shows that.
 
-            You need four things you have learned before: conservation of mass (the page before), reading formulas (briefly recapped on the page “Symbols and formulas”), the word equation ([how to write a reaction in words](https://lernapps.net/apps/map/chemie/c/wortgleichung/)) and Dalton's atomic model ([what atoms are and how they regroup](https://lernapps.net/apps/map/chemie/c/daltonsches-atommodell/)).
+            For this you need [conservation of mass](/reaktionen/massenerhaltung/) and the [word equation](/reaktionen/wortgleichung/). You also need to read formulas ([symbols and formulas](/vorwissen/formeln/)).
+      - type: text
+        text:
+          de: |
+            **Was bei einer Reaktion mit den Atomen geschieht:** Stoffe bestehen aus winzigen Teilchen, den Atomen. Ein Molekül besteht aus mehreren verbundenen Atomen. Bei einer Reaktion verschwindet kein Atom und keins entsteht neu. Die Atome gruppieren sich nur um. So erklärt es das Atommodell von Dalton.
+
+            Symbole auf dieser Seite: H (Wasserstoff), O (Sauerstoff), C (Kohlenstoff), N (Stickstoff), Mg (Magnesium).
+          en: |
+            **What happens to the atoms in a reaction:** substances consist of tiny particles, the atoms. A molecule consists of several joined atoms. In a reaction no atom vanishes and none is newly made. The atoms only regroup. This is how Dalton's atomic model explains it.
+
+            Symbols on this page: H (hydrogen), O (oxygen), C (carbon), N (nitrogen), Mg (magnesium).
+      - type: figure
+        image: images/kap1-umgruppieren.svg
+        alt:
+          de: "Links zwei Paare kleiner Kugeln H und ein Paar großer Kugeln O. Rechts zwei Gruppen aus je einer Kugel O und zwei Kugeln H. Vorher und nachher sind es vier H und zwei O."
+          en: "On the left two pairs of small balls H and one pair of large balls O. On the right two groups of one ball O and two balls H. Before and after there are four H and two O."
+        caption:
+          de: "Teilchen · Die Atome gruppieren sich um. Kein Maßstab."
+          en: "Particles · The atoms regroup. Not to scale."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
   - type: section
     id: regel
     title:
@@ -46,9 +66,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wegen der Massenerhaltung bleiben die Atome bei einer Reaktion erhalten. Deshalb muss jede Atomsorte links und rechts gleich oft vorkommen. Du erreichst das mit Koeffizienten. Die Indizes in den Formeln änderst du nie, sonst wäre es ein anderer Stoff.
+            Wegen der Massenerhaltung bleiben die Atome bei einer Reaktion erhalten. Deshalb muss jede Atomsorte links und rechts gleich oft vorkommen. Du erreichst das mit Koeffizienten. Die Indizes (die kleinen Zahlen) in den Formeln änderst du nie, sonst wäre es ein anderer Stoff. So sieht es mit Formeln aus (Ebene „Formel“): Wasserstoff und Sauerstoff reagieren zu Wasser.
           en: |
-            Because of conservation of mass the atoms are kept in a reaction. So every kind of atom must occur equally often on the left and on the right. You achieve that with coefficients. You never change the indices in the formulas, otherwise it would be a different substance.
+            Because of conservation of mass the atoms are kept in a reaction. So every kind of atom must occur equally often on the left and on the right. You achieve that with coefficients. You never change the indices (the small numbers) in the formulas, otherwise it would be a different substance. This is how it looks with formulas (“formula” level): hydrogen and oxygen react to form water.
       - type: formula
         formula: \ce{2H2 + O2 -> 2H2O}
   - type: section
@@ -78,28 +98,65 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: number
-        id: koeffizient-wasser
+      - type: ordering
+        id: gleichung-schritte
+        hint:
+          de: "Womit kannst du erst zählen? Und was tust du ganz am Schluss?"
+          en: "What do you need before you can count? And what do you do at the very end?"
         text:
-          de: Welche Zahl gehört an die Stelle von x? x H₂ + O₂ → 2H₂O
-          en: Which number belongs in place of x? x H₂ + O₂ → 2H₂O
-        answer: 2
-        tolerance: 0
-        mistakes:
-          - answer: 1
-            message:
-              de: Dann stünden links nur 2 Wasserstoffatome, rechts aber 4 (2 · 2).
-              en: Then there would be only 2 hydrogen atoms on the left, but 4 (2 · 2) on the right.
+          de: Verschiebe die Schritte beim Aufstellen einer Reaktionsgleichung in die richtige Reihenfolge.
+          en: Move the steps for writing a reaction equation into the right order.
+        items:
+          - de: Formeln hin­schreiben
+            en: Write formulas
+          - de: Atome zählen
+            en: Count atoms
+          - de: Zahlen davor­setzen
+            en: Add numbers
+          - de: Erneut prüfen
+            en: Check again
         explanation:
-          de: Rechts stehen 2 · 2 = 4 Wasserstoffatome. Links braucht man deshalb 2 Teilchen H₂.
-          en: On the right there are 2 · 2 = 4 hydrogen atoms. So you need 2 particles of H₂ on the left.
+          de: Erst kommen die Formeln, dann zählst du, dann gleichst du mit Koeffizienten aus und zuletzt prüfst du.
+          en: First come the formulas, then you count, then you balance with coefficients, and finally you check.
         links:
           - title:
               de: Reaktionsgleichung (Wikipedia)
               en: Reaction equation (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
+        id: koeffizient-kohlenstoffmonoxid
+        hint:
+          de: "Zähle die Sauerstoffatome (O) rechts. Wie viele davon bringt das O₂ links schon mit?"
+          en: "Count the oxygen atoms (O) on the right. How many of them does the O₂ on the left already bring?"
+        text:
+          de: "Kohlenstoffmonoxid (CO) verbrennt. Welche Zahl gehört an die Stelle von x? x CO + O₂ → 2CO₂"
+          en: "Carbon monoxide (CO) burns. Which number belongs in place of x? x CO + O₂ → 2CO₂"
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message:
+              {
+                de: "Zähle die Kohlenstoffatome links und rechts. Sind es gleich viele?",
+                en: "Count the carbon atoms on the left and on the right. Are there equally many?",
+              }
+          - answer: 4
+            message:
+              {
+                de: "Die Zahl vor CO zählt Kohlenstoff und Sauerstoff mit. Zähle beide Atomsorten einzeln.",
+                en: "The number in front of CO counts for carbon and oxygen. Count each kind of atom separately.",
+              }
+        explanation:
+          de: "Rechts stehen 2 Kohlenstoffatome und 4 Sauerstoffatome. Links liefern 2 CO die 2 C und 2 O, das O₂ die übrigen 2 O."
+          en: "On the right there are 2 carbon atoms and 4 oxygen atoms. On the left 2 CO give the 2 C and 2 O, the O₂ gives the other 2 O."
+        links:
+          - title: { de: "Kohlenstoffmonoxid (Wikipedia)", en: "Carbon monoxide (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Kohlenstoffmonoxid
+      - type: number
         id: koeffizient-magnesium
+        hint:
+          de: "Zähle die Sauerstoffatome (O) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the oxygen atoms (O) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? 2Mg + O₂ → x MgO
           en: Which number belongs in place of x? 2Mg + O₂ → x MgO
@@ -108,8 +165,8 @@ blocks:
         mistakes:
           - answer: 1
             message:
-              de: Dann stünde rechts nur 1 Sauerstoffatom, links aber 2 (O₂).
-              en: Then there would be only 1 oxygen atom on the right, but 2 (O₂) on the left.
+              de: Zähle die Sauerstoffatome links. Reichen die rechts?
+              en: Count the oxygen atoms on the left. Are there enough on the right?
         explanation:
           de: Links sind 2 Magnesiumatome und 2 Sauerstoffatome. Rechts braucht man 2 Teilchen MgO, damit beides stimmt.
           en: On the left there are 2 magnesium atoms and 2 oxygen atoms. On the right you need 2 particles of MgO for both to be right.
@@ -120,6 +177,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
         id: koeffizient-ammoniak
+        hint:
+          de: "Zähle die Wasserstoffatome (H) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the hydrogen atoms (H) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? N₂ + x H₂ → 2NH₃
           en: Which number belongs in place of x? N₂ + x H₂ → 2NH₃
@@ -128,8 +188,8 @@ blocks:
         mistakes:
           - answer: 2
             message:
-              de: Dann wären links 4 Wasserstoffatome, rechts aber 6 (2 · 3).
-              en: Then there would be 4 hydrogen atoms on the left, but 6 (2 · 3) on the right.
+              de: Zähle die Wasserstoffatome rechts. Passt das zu den Atomen links?
+              en: Count the hydrogen atoms on the right. Does that match the atoms on the left?
         explanation:
           de: Rechts stehen 2 · 3 = 6 Wasserstoffatome. Mit 3 Teilchen H₂ sind es links ebenfalls 6.
           en: On the right there are 2 · 3 = 6 hydrogen atoms. With 3 particles of H₂ there are also 6 on the left.
@@ -140,6 +200,9 @@ blocks:
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
       - type: number
         id: koeffizient-methan
+        hint:
+          de: "Zähle die Sauerstoffatome (O) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel."
+          en: "Count the oxygen atoms (O) on the side without x. The number in front of a formula counts for the whole formula."
         text:
           de: Welche Zahl gehört an die Stelle von x? CH₄ + x O₂ → CO₂ + 2H₂O
           en: Which number belongs in place of x? CH₄ + x O₂ → CO₂ + 2H₂O
@@ -148,8 +211,8 @@ blocks:
         mistakes:
           - answer: 1
             message:
-              de: Dann wären links nur 2 Sauerstoffatome, rechts aber 4 (2 in CO₂ und 2 im Wasser).
-              en: Then there would be only 2 oxygen atoms on the left, but 4 on the right (2 in CO₂ and 2 in the water).
+              de: Zähle die Sauerstoffatome rechts, in beiden Produkten. Reichen die links?
+              en: Count the oxygen atoms on the right, in both products. Are there enough on the left?
         explanation:
           de: Rechts stehen 2 + 2 = 4 Sauerstoffatome. Mit 2 Teilchen O₂ sind es links ebenfalls 4.
           en: On the right there are 2 + 2 = 4 oxygen atoms. With 2 particles of O₂ there are also 4 on the left.
@@ -158,25 +221,7 @@ blocks:
               de: Reaktionsgleichung (Wikipedia)
               en: Reaction equation (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Reaktionsgleichung
-      - type: ordering
-        id: gleichung-schritte
+      - type: text
         text:
-          de: Bringe die Schritte beim Aufstellen einer Reaktionsgleichung in die richtige Reihenfolge.
-          en: Put the steps for writing a reaction equation in the right order.
-        items:
-          - de: Formeln der Ausgangsstoffe und Produkte aufschreiben
-            en: Write down the formulas of the starting substances and products
-          - de: Atome links und rechts zählen
-            en: Count the atoms on the left and on the right
-          - de: Koeffizienten vor die Formeln setzen
-            en: Put coefficients in front of the formulas
-          - de: Noch einmal zählen und prüfen
-            en: Count again and check
-        explanation:
-          de: Erst kommen die Formeln, dann zählst du, dann gleichst du mit Koeffizienten aus und zuletzt prüfst du.
-          en: First come the formulas, then you count, then you balance with coefficients, and finally you check.
-        links:
-          - title:
-              de: Reaktionsgleichung (Wikipedia)
-              en: Reaction equation (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Reaktionsgleichung
+          de: "Letzter Eintrag dieses Kapitels: Du kannst Reaktionen jetzt auch mit Formeln schreiben. Weiter geht es mit [Verbinden, zerlegen, verbrennen](/verbinden-zerlegen/synthese-analyse/)."
+          en: "Last entry of this chapter: you can now write reactions with formulas too. Next comes [combining, splitting, burning](/verbinden-zerlegen/synthese-analyse/)."

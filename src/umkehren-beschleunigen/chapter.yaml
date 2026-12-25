@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Reaktionen umkehren und beschleunigen
+  en: Reversing and speeding up reactions
+summary:
+  de: Du siehst, dass manche Reaktionen umkehrbar sind, und erklärst, warum Wärme Reaktionen schneller macht.
+  en: You see that some reactions can be reversed, and explain why heat makes reactions faster.
+pages:
+  - umkehrbarkeit
+  - reaktionsgeschwindigkeit
+selfAssessment:
+  pages:
+    - exercises:
+        - /umkehren-beschleunigen/umkehrbarkeit/#wasser-tropfen
+        - /umkehren-beschleunigen/umkehrbarkeit/#umkehren-oder-zustand
+        - /umkehren-beschleunigen/umkehrbarkeit/#dose-blau
+    - exercises:
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#teilchen-kalt
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#kette-temperatur
+        - /umkehren-beschleunigen/reaktionsgeschwindigkeit/#zwei-glaeser

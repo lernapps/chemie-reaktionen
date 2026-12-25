@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Verbinden, zerlegen, verbrennen
+  en: Combining, splitting, burning
+summary:
+  de: Du unterscheidest Synthese, Analyse und Verbrennung und sagst, was Feuer braucht.
+  en: You tell synthesis, decomposition and combustion apart and say what fire needs.
+pages:
+  - vorwissen-elemente
+  - synthese-analyse
+  - verbrennung
+selfAssessment:
+  pages:
+    - exercises:
+        - /verbinden-zerlegen/synthese-analyse/#welche-analyse
+        - /verbinden-zerlegen/synthese-analyse/#element-oder-verbindung
+        - /verbinden-zerlegen/synthese-analyse/#silberoxid-sauerstoff
+    - exercises:
+        - /verbinden-zerlegen/verbrennung/#loeschen-sand
+        - /verbinden-zerlegen/verbrennung/#zuendung-zwei-wege
+        - /verbinden-zerlegen/verbrennung/#stahlwolle-glas

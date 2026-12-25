@@ -5,15 +5,18 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Explainer "Chemie – Chemische Reaktionen" (de, en) for Klasse 7/8 (assumption of the creator, not fixed by a Lehrplan).
-Plan: `.vibe/plans/01-split-from-anorganische-chemie.md`.
+Explainer "Chemie – Chemische Reaktionen" (de, en), strand `chemie/chemische-reaktion`. Plan: the highest in
+`.vibe/plans/`. Notes for authors (Tafel, experiments): `.vibe/notes/tafel.md`. The rules of the epic bind:
+`git show FETCH_HEAD:konzepte/epic/regeln.md` after `git fetch origin vorgaben`.
+
+**Never name a school grade** in any text, title, README or description.
 
 ## Curriculum
 
-- Schulform, Land: none. Jahrgang: Klasse 7/8 (assumption).
+- Schulform, Land, Jahrgang: none named in the app.
 - Orientation: KMK, Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (Jahrgangsstufe 10), Beschluss
   vom 16.12.2004, https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2004/2004_12_16-Bildungsstandards-Chemie.pdf.
-  Used: F 3.1, F 3.4. Order and depth for Klasse 7/8 are derived by us, not quoted from a Lehrplan.
+  Used: F 3.1, F 3.4. Order and depth are derived by us, not quoted from a Lehrplan.
 - Die App gehört zum Strang `chemie/chemische-reaktion` der Lernlandkarte (`strand` in `src/app.yaml`, Format 2). Jede
   Übungsseite nennt in `competencies` die Bausteine, die sie übt: ids aus `map/chemie.yaml` in lernapps/apps, nur aus
   diesem Strang. Fehlt ein Baustein, wird er dem Katalog vorgeschlagen, nicht in der App erfunden.
@@ -22,34 +25,61 @@ Plan: `.vibe/plans/01-split-from-anorganische-chemie.md`.
 
 ## Competencies
 
-Je Seite die Bausteine der Karte (Strang `chemische-reaktion`), Datei `src/<kapitel>/<seite>.yaml`.
+Je Seite ein Baustein, Datei `src/<kapitel>/<seite>.yaml`. Pages, files and state: plan 03.
 
-- Kapitel `reaktionen` (Chemische Reaktionen), vier Seiten, je ein Baustein, in der Reihenfolge der `requires`:
-  - `reaktionen`: `kennzeichen-chemischer-reaktionen`. Übungen: `beobachtung-hinweis`, `gas-beweis`, `sicheres-zeichen`.
-  - `zustandsaenderung`: `reaktion-oder-zustandsaenderung`. Übungen: `vorgang-art`, `kerzenwachs`, `zucker-braun`.
-  - `massenerhaltung`: `massenerhaltung` (Versuch mit der Waage, offen und geschlossen, dazu die Atome). Übungen:
-    `waage-geschlossen`, `stahlwolle-offen`, `masse-magnesium`, `atome-entstehen`.
-  - `reaktionsgleichungen`: `reaktionsgleichung-aufstellen`. Übungen: `koeffizient-wasser`, `koeffizient-magnesium`,
-    `koeffizient-ammoniak`, `koeffizient-methan`, `gleichung-schritte`.
-  - Neue Seite: 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
-- Kapitel `vorwissen` (Wiederholungsseiten, `recap`): Voraussetzungen dieser Bausteine aus dem Strang
-  `stoffe-und-teilchen`, die die App nicht übt.
-  - `stoffeigenschaften` (`chemie/stoffeigenschaften-beschreiben`), `aggregatzustaende`
-    (`chemie/aggregatzustaende-beschreiben`) vor `reaktionen/reaktionen`;
-  - `teilchenmodell` (`chemie/teilchenmodell`), `formeln` (`chemie/formeln-von-verbindungen`) vor
-    `reaktionen/reaktionsgleichungen`.
-- Nicht wiederholt, nur im Text von `reaktionsgleichungen` zur Karte verlinkt: `wortgleichung` (eigener Strang, noch
-  nicht geübt) und `daltonsches-atommodell`. Wird eine davon eine Seite der App, den Link durch die Seite ersetzen.
+- `reaktionen` (Neue Stoffe entstehen): kennzeichen-chemischer-reaktionen (`reaktionen`),
+  reaktion-oder-zustandsaenderung (`zustandsaenderung`), wortgleichung, massenerhaltung,
+  reaktionsgleichung-aufstellen (`reaktionsgleichungen`, moves to the app of lernapps/apps#421 later).
+- `verbinden-zerlegen`: recap elemente-und-verbindungen (`vorwissen-elemente`), synthese-und-analyse, verbrennung.
+- `umkehren-beschleunigen`: umkehrbarkeit-chemischer-reaktionen, temperatur-und-reaktionsgeschwindigkeit.
+- `vorwissen`: recaps stoffeigenschaften, aggregatzustaende, teilchenmodell, formeln.
+- Existing exercise and page ids never change. A page's exercises go into the chapter's `selfAssessment`
+  (skill `lernapps-explainer-self-assessment`).
+
+## Principles of the subject
+
+- Observe before explaining: each chapter starts with an experiment (section `versuch`); the sentences name only what
+  one sees, the explanation follows. Open spot for the lab component: `.vibe/notes/tafel.md`.
+- Three levels: each picture or table says "Stoff", "Teilchen" or "Formel"; the text never changes level silently
+  ("copper is red" is about the substance, not the atom).
+- Models grow: a new model starts with a finding the old one does not explain.
+- Misconceptions are the distractors: particles grow when heated, air between them, matter vanishes when burning, salt
+  vanishes when dissolving, breaking bonds releases energy.
+- Outside this explainer: formulas (except the old equation page), oxidation/reduction, energy of reactions.
+- Never heat a stoppered vessel in an experiment. Replaced question content gets a new exercise id.
+- Every `true-false`, `matching`, `ordering` and `number` exercise has a `hint`. `ordering` items are short (2–3 words,
+  soft hyphens in long words), else words break at 360 px. Table cells with two substances: second line starts with "+".
+- Each chapter starts with simple but non-trivial exercises and ends with harder ones (several steps, new substances
+  or situations, reasoning); exercises test exactly the learning goal (rules, addendum 3).
+- No trivial exercises; feedback names the error and the way, never the result. No numbers in `ordering` options.
+- Dangerous experiments: no amounts, no instructions.
+
+## Openings (rules, addendum 4; `konzepte/epic/einstieg.md` on `vorgaben`)
+
+- Pick the learner up before the topic: world, role, thing, question; introduce a word before using it.
+- World and role of this app: you are in a lab and write your experiments into your lab notebook (your "Laborbuch"); a
+  teacher shows the experiments. Every opening is understandable on its own.
+- Sentences: one thought each, about 15 words at most; a new word gets its own sentence, no insertions between commas.
+  "Stell dir vor" only once, on the first learning page (`reaktionen`). The app intro is no table of contents.
+- First learning page: all four steps, 3 to 5 short sentences. Other pages: only what links to the known, in a few short
+  sentences. Recap pages: no world, no role.
+- Learning goal after the world. No opening reveals the result of a guess. Danger notes stay at the experiment.
+
+## Spelling
+
+Iod, Oxid, Cobalt, Bismut, Calcium; Kochsalz (Natriumchlorid) once, then one name; alkalisch (solution), Base
+(particle); Oxonium-Ion H₃O⁺, Hydroxid-Ion OH⁻; Ausgangsstoffe, Produkte (Edukte only as glossary word);
+Schmelztemperatur, Siedetemperatur; "Wasser" for the substance, "Wasser-Molekül" for the particle.
 
 ## Content structure
 
-- Chapter folder `src/<chapter>/` with `chapter.yaml` (title, summary, pages), listed in `src/app.yaml`. Chapters
-  `vorwissen` (recaps first) and `reaktionen`.
+- Chapter folder `src/<chapter>/` with `chapter.yaml` (title, summary, pages), listed in `src/app.yaml`: `vorwissen`,
+  `reaktionen`, `verbinden-zerlegen`, `umkehren-beschleunigen` (the last two come with plan 03).
 - Übungsseiten: the sections in this order and with these ids: `warum`, `regel`, `beispiel` (a box `example`), `uebung`.
-  Titles: Warum, Regel, Beispiel, Übung (English: Why, Rule, Example, Practice). Every page has at least one exercise in
+  The first practice page of a chapter has a section `versuch` before `warum`. Titles: Warum, Regel, Beispiel, Übung (English: Why, Rule, Example, Practice). Every page has at least one exercise in
   `uebung`.
-- Wiederholungsseiten: `recap: chemie/<id>` instead of `competencies`, only descriptive blocks (`regel`, `beispiel`),
-  no exercise, one competency each; title "… – kurz wiederholt". The content comes from the page of the app
+- Wiederholungsseiten: `recap: chemie/<id>` instead of `competencies`, only descriptive blocks (`regel`, `beispiel`)
+  and one `self-test` at the end, no exercise, one competency each, with `recapTitles` (title from the learning map); title "… – kurz wiederholt". The content comes from the page of the app
   anorganische-chemie that teaches the competency; correct it there as well.
 - A page explains one competency group in about 150–250 words in plain German plus exercises.
 - Ids short and stable; never reuse a removed id (`explainer-stable-ids`).
@@ -78,13 +108,14 @@ Je Seite die Bausteine der Karte (Strang `chemische-reaktion`), Datei `src/<kapi
   the typical mistake per exercise with its message. The equations are fixed in the YAML; every equation was checked
   against a Wikipedia article (water, magnesium oxide, ammonia, methane).
 - Ordnen: `ordering` for a fixed order (`gleichung-schritte`).
-- Self-assessment: one in the chapter `reaktionen` (3 exercises on each of its two pages). The chapter `vorwissen` has
+- Self-assessment: one per chapter with practice pages. The chapter `vorwissen` has
   none: recap pages have no exercise. New exercises: add 1 to 3 of them to `selfAssessment`, as skill
   `lernapps-explainer-self-assessment` says.
 
 ## Figures
 
-- No figures so far: no images, no components. A figure would need `alt`, a caption and a look at 360 px.
+- Own SVG or pictograms in `src/images/` (public domain); `alt`, caption with the level, look at 360 px. No own
+  component for what C-01/C-02 will show.
 
 ## Sources
 

@@ -1,24 +1,25 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Chemische Reaktionen
-  en: Chemical reactions
+  de: Neue Stoffe entstehen
+  en: New substances are formed
 summary:
-  de: Du erkennst chemische Reaktionen, unterscheidest sie von Zustandsänderungen, erklärst die Massenerhaltung und stellst einfache Reaktionsgleichungen auf.
-  en: You recognise chemical reactions, tell them from changes of state, explain conservation of mass and write simple reaction equations.
+  de: Du erkennst chemische Reaktionen, unterscheidest sie von Zustandsänderungen, schreibst sie als Wortgleichung und zeigst, dass die Masse gleich bleibt.
+  en: You recognise chemical reactions, tell them from changes of state, write them as word equations and show that the mass stays the same.
 pages:
   - reaktionen
   - zustandsaenderung
+  - wortgleichung
   - massenerhaltung
   - reaktionsgleichungen
 selfAssessment:
   pages:
     - exercises:
-        - /reaktionen/reaktionen/#beobachtung-hinweis
-        - /reaktionen/reaktionen/#sicheres-zeichen
-        - /reaktionen/zustandsaenderung/#vorgang-art
-        - /reaktionen/zustandsaenderung/#kerzenwachs
+        - /reaktionen/reaktionen/#silberloeffel-tafel
+        - /reaktionen/reaktionen/#zucker-zeichen
+        - /reaktionen/zustandsaenderung/#vorgang-neuer-stoff
+        - /reaktionen/zustandsaenderung/#glas-ueber-flamme
     - exercises:
-        - /reaktionen/massenerhaltung/#waage-geschlossen
-        - /reaktionen/massenerhaltung/#masse-magnesium
-        - /reaktionen/reaktionsgleichungen/#koeffizient-wasser
-        - /reaktionen/reaktionsgleichungen/#koeffizient-methan
+        - /reaktionen/wortgleichung/#gleichung-wahl
+        - /reaktionen/wortgleichung/#gleichung-luecken
+        - /reaktionen/massenerhaltung/#magnesium-sauerstoff
+        - /reaktionen/massenerhaltung/#waage-beide-gase

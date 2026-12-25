@@ -1,0 +1,329 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# Sources (opened 2026-12-23): Wikipedia "Synthese (Chemie)", "Zersetzung (Chemie)", "Silber(I)-oxid", "Glimmspanprobe",
+# "Knallgas". Hazards of silver oxide: safety data sheet Avantor SS0188 (H271, H318, H410), "Silver(I) oxide".
+# The experiment shows example observations; it is a teacher demonstration.
+title:
+  de: Synthese und Analyse
+  en: Synthesis and decomposition
+description:
+  de: Bei der Synthese verbinden sich Stoffe zu einem neuen Stoff. Bei der Analyse zerfällt ein Stoff in mehrere neue Stoffe.
+  en: In a synthesis substances join into one new substance. In a decomposition one substance splits into several new ones.
+competencies: [synthese-und-analyse]
+blocks:
+  - type: section
+    id: versuch
+    title:
+      de: Versuch
+      en: Experiment
+    blocks:
+      - type: text
+        text:
+          de: "Im Labor liegt heute ein dunkelbraunes Pulver im Reagenzglas. Es heißt Silberoxid. Eine Lehrkraft erhitzt es. Was entsteht, schreibst du in dein Laborbuch.\n\nÜber das Glas hält sie einen glimmenden Holzspan. Er glüht nur noch. Flammt er auf, ist viel Sauerstoff da. Das ist die Glimmspanprobe. Mach diesen Versuch nicht selbst. Silberoxid kann einen Brand verstärken, schadet den Augen und ist sehr giftig für Wasserlebewesen.\n\n**Vermute und merk es dir:** Entsteht beim Erhitzen ein neuer Stoff, oder sind es mehrere?"
+          en: "In the lab a dark brown powder lies in a test tube today. It is called silver oxide. A teacher heats it. You write what is formed into your lab notebook.\n\nAbove the tube they hold a wooden splint. It only glows. If it bursts into flame, there is a lot of oxygen. This is the glowing splint test. Do not do this experiment yourself. Silver oxide can make a fire stronger and damages the eyes. It is very toxic to water life.\n\n**Make a guess and remember it:** Does heating form one new substance, or several?"
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: [brenner, glimmspan]
+          sicherheit: [schutzbrille, ghs03, ghs05]
+          texte:
+            bild:
+              de: Ein Reagenzglas über einem Brenner und ein Holzspan. Was man sieht, steht im Satz darunter.
+              en: A test tube above a burner and a wooden splint. The sentence below says what you see.
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs03: { de: brandfördernd, en: oxidising }
+              ghs05: { de: ätzend, en: corrosive }
+            brennerAn: { de: Brenner an, en: Burner on }
+            brennerAus: { de: Brenner aus, en: Burner off }
+            spanGlimmt: { de: Span glimmt, en: Splint glows }
+            spanFlammt: { de: Span flammt, en: Splint flames }
+            spanAus: { de: Span ist aus, en: Splint is out }
+          schritte:
+            - satz:
+                de: Ein Reagenzglas ist ein Glasröhrchen. Darin liegt ein dunkelbraunes Pulver. Der Span darüber glimmt nur.
+                en: A test tube is a small glass tube. A dark brown powder lies in it. The splint above it only glows.
+              inhalt: { feststoff: braun }
+              stand: { brenner: false, span: glimmt, spanOben: true }
+            - satz:
+                de: Der Brenner ist an. Das Pulver wird grau.
+                en: The burner is on. The powder turns grey.
+              inhalt: { feststoff: grau }
+              stand: { brenner: true, span: glimmt, spanOben: true }
+            - satz:
+                de: Der Span steckt im Reagenzglas. Er flammt hell auf.
+                en: The splint is in the test tube. It bursts into a bright flame.
+              inhalt: { feststoff: grau }
+              stand: { brenner: true, span: flammt }
+            - satz:
+                de: Der Brenner ist aus. Am Boden liegt ein grauer Feststoff.
+                en: The burner is off. A grey solid lies at the bottom.
+              inhalt: { feststoff: grau }
+              stand: { brenner: false, span: aus, spanOben: true }
+        nojs:
+          de: "Bild: Ein dunkelbraunes Pulver wird in einem Reagenzglas erhitzt und grau. Ein glimmender Span flammt im Glas hell auf. Am Ende bleibt ein grauer Feststoff."
+          en: "Picture: a dark brown powder is heated in a test tube and turns grey. A glowing splint bursts into flame in the tube. A grey solid remains."
+  - type: section
+    id: warum
+    title:
+      de: Warum
+      en: Why
+    blocks:
+      - type: text
+        text:
+          de: |
+            Zu deiner Vermutung: Aus einem Stoff sind mehrere geworden.
+
+            Bisher hast du gesehen, wie aus zwei Stoffen ein neuer entsteht, zum Beispiel [Kupfersulfid aus Kupfer und Schwefel](/reaktionen/reaktionen/#beispiel). Geht es auch andersherum: aus einem Stoff zwei? Im Versuch blieb ein grauer Feststoff, das ist Silber. Der Span zeigte außerdem Sauerstoff.
+          en: |
+            About your guess: one substance became several.
+
+            So far you have seen two substances form a new one, for example [copper sulfide from copper and sulfur](/reaktionen/reaktionen/#beispiel). Does it also work the other way round: two from one? In the experiment a grey solid remained, that is silver. The splint also showed oxygen.
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: definition
+        term:
+          de: Synthese
+          en: Synthesis
+        explanation:
+          de: Bei einer Synthese entsteht aus mehreren Stoffen, oft Elementen, ein neuer Stoff, meist eine Verbindung.
+          en: In a synthesis several substances, often elements, form one new substance, usually a compound.
+      - type: definition
+        term:
+          de: Analyse
+          en: Decomposition (analysis)
+        explanation:
+          de: Bei einer Analyse zerfällt eine Verbindung in mehrere neue Stoffe, zum Beispiel in ihre Elemente. Man sagt auch Zersetzung.
+          en: In a decomposition one compound splits into several new substances, for example into its elements.
+      - type: text
+        text:
+          de: |
+            In der Vorher-Nachher-Tafel zählst du die Stoffe links und rechts. Bei der Synthese stehen links mehrere und rechts einer. Bei der Analyse ist es umgekehrt. Ein Stoff, der sich so zerlegen lässt, war eine Verbindung und kein Element.
+          en: |
+            In the before-and-after board you count the substances on the left and on the right. In a synthesis there are several on the left and one on the right. In a decomposition it is the other way round. A substance that can be split like this was a compound, not an element.
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Zwei Tafeln nebeneinander
+          en: Two boards side by side
+        blocks:
+          - type: table
+            caption:
+              de: "Stoff · Synthese: Kupfer und Schwefel"
+              en: "Substance · synthesis: copper and sulfur"
+            header:
+              - { de: Was, en: What }
+              - { de: Vorher, en: Before }
+              - { de: Nachher, en: After }
+            rowHeaders: true
+            rows:
+              - - { de: Name, en: Name }
+                - de: |-
+                    Kupfer\
+                    + Schwefel
+                  en: |-
+                    copper\
+                    + sulfur
+                - { de: Kupfer­sulfid, en: copper sulfide }
+              - - { de: Farbe, en: Colour }
+                - de: |-
+                    rötlich\
+                    + gelb
+                  en: |-
+                    reddish\
+                    + yellow
+                - { de: blau­schwarz, en: blue-black }
+          - type: table
+            caption:
+              de: "Stoff · Analyse: Silberoxid wird erhitzt"
+              en: "Substance · decomposition: silver oxide is heated"
+            header:
+              - { de: Was, en: What }
+              - { de: Vorher, en: Before }
+              - { de: Nachher, en: After }
+            rowHeaders: true
+            rows:
+              - - { de: Name, en: Name }
+                - { de: Silberoxid, en: silver oxide }
+                - de: |-
+                    Silber\
+                    + Sauerstoff
+                  en: |-
+                    silver\
+                    + oxygen
+              - - { de: Farbe, en: Colour }
+                - { de: braun, en: brown }
+                - de: |-
+                    grau\
+                    + farblos
+                  en: |-
+                    grey\
+                    + colourless
+          - type: text
+            text:
+              de: |
+                **Wortgleichung:** Silberoxid → Silber + Sauerstoff
+
+                Auch Wasser lässt sich zerlegen, mit elektrischem Strom: Wasser → Wasserstoff + Sauerstoff. Umgekehrt ist die Bildung von Wasser aus diesen beiden Gasen eine Synthese. Mischt man sie, entsteht **Knallgas**: Ein Funke genügt für einen lauten Knall. Das zeigt nur eine Lehrkraft, mach es niemals nach.
+              en: |
+                **Word equation:** silver oxide → silver + oxygen
+
+                Water can be split too, with electric current: water → hydrogen + oxygen. The other way round, forming water from these two gases is a synthesis. Mixed, they make **oxyhydrogen**: one spark is enough for a loud bang. Only a teacher shows this, never try it.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: tafel-art
+        hint:
+          de: "Prüfe zuerst, ob ein neuer Stoff entsteht. Zähle dann die Stoffe links und rechts."
+          en: "First check whether a new substance is formed. Then count the substances on each side."
+        text:
+          de: Zu welcher Art gehört welche Tafel?
+          en: Which kind does each board belong to?
+        pairs:
+          - left:
+              de: "Links Eisen und Schwefel, rechts Eisensulfid"
+              en: "Left iron and sulfur, right iron sulfide"
+            right: { de: Synthese, en: synthesis }
+          - left:
+              de: "Links ein roter Stoff, rechts ein Metall und ein Gas"
+              en: "Left a red substance, right a metal and a gas"
+            right: { de: Analyse, en: decomposition }
+          - left:
+              de: "Links Eis, rechts Wasser"
+              en: "Left ice, right water"
+            right: { de: keine Reaktion, en: no reaction }
+        explanation:
+          de: Zähle zuerst, ob neue Stoffe entstehen. Eis und Wasser sind derselbe Stoff. Danach zählst du die Stoffe links und rechts.
+          en: First check whether new substances are formed. Ice and water are the same substance. Then count the substances on both sides.
+      - type: multiple-choice
+        id: welche-analyse
+        hint:
+          de: "Zähle bei jedem Vorgang: Wie viele Stoffe vorher, wie viele neue nachher? Auch Strom kann etwas antreiben."
+          en: "Count for each process: how many substances before, how many new ones after? Electric current can drive a process too."
+        text:
+          de: Welche Vorgänge sind Analysen?
+          en: Which processes are decompositions?
+        options:
+          - text:
+              de: Ein weißer Stoff wird erhitzt. Es entstehen ein anderer Feststoff und ein Gas.
+              en: A white substance is heated. A different solid and a gas are formed.
+            correct: true
+            info:
+              de: Aus einem Stoff sind zwei neue geworden. Das ist eine Analyse.
+              en: One substance has become two new ones. That is a decomposition.
+          - text:
+              de: Elektrischer Strom macht aus Wasser zwei Gase.
+              en: Electric current turns water into two gases.
+            correct: true
+            info:
+              de: Ein Stoff wird zu zwei neuen Stoffen. Auch Strom kann eine Analyse antreiben.
+              en: One substance becomes two new substances. Current can drive a decomposition too.
+          - text:
+              de: Zink und Schwefel reagieren zu Zinksulfid.
+              en: Zinc and sulfur react to form zinc sulfide.
+            correct: false
+            info:
+              de: Aus zwei Stoffen wird einer. Das ist eine Synthese.
+              en: Two substances become one. That is a synthesis.
+          - text:
+              de: Wasser mit Kochsalz (Natriumchlorid) wird eingedampft, und Kochsalz bleibt zurück.
+              en: Water with table salt (sodium chloride) is evaporated and the salt stays behind.
+            correct: false
+            info:
+              de: Kochsalz und Wasser waren nur gemischt. Es entsteht kein neuer Stoff, also ist es keine Reaktion.
+              en: Salt and water were only mixed. No new substance is formed, so it is not a reaction.
+        explanation:
+          de: "Bei der Analyse steht links ein Stoff und rechts mehrere neue."
+          en: "In a decomposition there is one substance on the left and several new ones on the right."
+        links:
+          - title:
+              de: Zersetzung (Wikipedia)
+              en: Chemical decomposition (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Zersetzung_(Chemie)
+      - type: single-choice
+        id: element-oder-verbindung
+        text:
+          de: "Ein Stoff X wird erhitzt. Nachher liegen ein silbriger Feststoff und ein Gas vor, beide neu. Was weißt du jetzt über X?"
+          en: "A substance X is heated. Afterwards there is a silvery solid and a gas, both new. What do you now know about X?"
+        options:
+          - text:
+              de: X war ein Element.
+              en: X was an element.
+            correct: false
+            info:
+              de: Ein Element lässt sich durch Reaktionen nicht in andere Stoffe zerlegen.
+              en: An element cannot be split into other substances by reactions.
+          - text:
+              de: X war ein Gemisch aus dem Feststoff und dem Gas.
+              en: X was a mixture of the solid and the gas.
+            correct: false
+            info:
+              de: Die Aufgabe sagt, dass beide neu sind. In einem Gemisch wären sie schon vorher da gewesen.
+              en: The task says both are new. In a mixture they would already have been there before.
+          - text:
+              de: X war eine Verbindung.
+              en: X was a compound.
+            correct: true
+            info:
+              de: Nur eine Verbindung kann durch eine Reaktion in mehrere Stoffe zerfallen.
+              en: Only a compound can split into several substances in a reaction.
+        explanation:
+          de: Zerfällt ein Stoff in neue Stoffe, war er eine Verbindung.
+          en: If a substance splits into new substances, it was a compound.
+      - type: true-false
+        id: wasser-gase-darin
+        hint:
+          de: "Ist Wasser ein Gemisch oder eine Verbindung?"
+          en: "Is water a mixture or a compound?"
+        text:
+          de: "Zerlegt man Wasser mit Strom, kommen nur Gase heraus, die vorher als Gase im Wasser eingeschlossen waren."
+          en: "When water is split with current, only gases come out that were trapped in the water as gases before."
+        answer: false
+        explanation:
+          de: Wasser ist eine Verbindung, kein Gemisch mit Gasen darin. Wasserstoff und Sauerstoff sind neue Stoffe mit anderen Eigenschaften.
+          en: Water is a compound, not a mixture with gases inside. Hydrogen and oxygen are new substances with other properties.
+        links:
+          - title:
+              de: Wasserelektrolyse (Wikipedia)
+              en: Electrolysis of water (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Wasserelektrolyse
+      - type: number
+        id: silberoxid-sauerstoff
+        text:
+          de: "Aus 23,2 g Silberoxid entstehen 21,6 g Silber. Sonst entsteht nur Sauerstoff. Wie viel Gramm Sauerstoff sind das?"
+          en: "23.2 g of silver oxide give 21.6 g of silver. The only other product is oxygen. How many grams of oxygen is that?"
+        answer: 1.6
+        tolerance: 0
+        unit: { de: g, en: g }
+        mistakes:
+          - answer: 44.8
+            message:
+              de: Du hast addiert. Silber und Sauerstoff zusammen sind so schwer wie das Silberoxid vorher.
+              en: You added. Silver and oxygen together weigh as much as the silver oxide before.
+        hint:
+          de: Was weißt du über die Gesamtmasse bei einer Reaktion?
+          en: What do you know about the total mass in a reaction?
+        explanation:
+          de: Die Gesamtmasse bleibt gleich. Deshalb ist der Sauerstoff die Differenz 23,2 g − 21,6 g = 1,6 g.
+          en: The total mass stays the same. So the oxygen is the difference 23.2 g − 21.6 g = 1.6 g.
+      - type: text
+        text:
+          de: "Weiter geht es mit Reaktionen, die heiß und hell werden können: [Verbrennungen](/verbinden-zerlegen/verbrennung/)."
+          en: "Next come reactions that can get hot and bright: [combustions](/verbinden-zerlegen/verbrennung/)."

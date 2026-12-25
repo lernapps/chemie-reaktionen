@@ -1,12 +1,178 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# Sources: conservation of mass in a closed vessel by precipitation: https://www.phywe.com/a-9389/ ; steel wool gets
+# heavier in open air: de.wikibooks.org, "Erforschen des Verbrennungsvorgangs"; H319 of calcium chloride and sodium
+# carbonate: safety data sheets (TU Braunschweig zl4100; ITW Reagents 131648). Silver nitrate solution 0.1 mol/L (GHS07,
+# H315, H319, H412): safety data sheet ITW Reagents 6983, version 7.08, 2026-12-08,
+# https://www.itwreagents.com/download_file/sds/186983/de/sds_186983_de.pdf. Masses are example values.
 title:
   de: Die Masse bleibt gleich
   en: Mass stays the same
 description:
-  de: Bei einer Reaktion bleibt die Gesamtmasse gleich. Das zeigt ein Versuch mit der Waage, und die Atome erklären es.
-  en: In a reaction the total mass stays the same. A balance experiment shows it, and atoms explain it.
-competencies: [massenerhaltung]
+  de: Bei einer Reaktion bleibt die Gesamtmasse gleich. Das zeigt ein Versuch mit der Waage im geschlossenen Gefäß.
+  en: In a reaction the total mass stays the same. A balance experiment in a closed vessel shows it.
+competencies:
+  - massenerhaltung
 blocks:
+  - type: section
+    id: versuch
+    title:
+      de: Versuch
+      en: Experiment
+    blocks:
+      - type: text
+        text:
+          de: "Im Labor steht heute eine Waage. Bei einer chemischen Reaktion entstehen neue Stoffe. Wird dabei etwas schwerer oder leichter? Das schreibst du in dein Laborbuch.\n\nNach dieser Seite kannst du mit einem Versuch zeigen, was mit der Masse geschieht. Du kannst es auch erklären. Zuerst verbrennt eine Lehrkraft Stahlwolle. Das sind dünne Fäden aus Eisen. Mach diesen Versuch nicht selbst.\n\n**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?"
+          en: "In the lab there is a balance today. In a chemical reaction new substances are formed. Does something get heavier or lighter then? You write it into your lab notebook.\n\nAfter this page you can show with an experiment what happens to the mass. You can also explain it. First a teacher burns steel wool. It is made of thin threads of iron. Do not do this experiment yourself.\n\n**Make a guess and remember it:** What does the balance show after burning?"
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: erlenmeyerkolben
+          geraete:
+            - waage
+          sicherheit:
+            - schutzbrille
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            waage:
+              de: Die Waage zeigt {m} g
+              en: The balance shows {m} g
+            dezimal:
+              de: ","
+              en: .
+            offen:
+              de: Der Kolben ist offen
+              en: The flask is open
+          schritte:
+            - satz:
+                de: Ein Kolben ist ein bauchiges Glasgefäß. Im offenen Kolben liegt graue Stahlwolle. Die Waage zeigt 120,0 g.
+                en: A flask is a round glass vessel. Grey steel wool lies in the open flask. The balance shows 120.0 g.
+              inhalt:
+                feststoff: grau
+              stand:
+                waage: 120
+            - satz:
+                de: Die Lehrkraft hat die Stahlwolle angezündet. Sie glüht.
+                en: The teacher has lit the steel wool. It glows.
+              inhalt:
+                feststoff: grau
+                glut: true
+              stand:
+                waage: 120.2
+            - satz:
+                de: Die Stahlwolle glüht nicht mehr und ist schwarz. Die Waage zeigt 120,4 g.
+                en: The steel wool no longer glows and is black. The balance shows 120.4 g.
+              inhalt:
+                feststoff: schwarz
+              stand:
+                waage: 120.4
+        nojs:
+          de: "Bild: Stahlwolle in einem offenen Kolben auf einer Waage. Sie glüht und wird schwarz. Die Waage zeigt erst 120,0 g, am Ende 120,4 g."
+          en: "Picture: steel wool in an open flask on a balance. It glows and turns black. The balance shows 120.0 g first and 120.4 g at the end."
+      - type: text
+        text:
+          de: "Zu deiner Vermutung: Die Waage zeigt am Ende mehr an als vorher. Der Kolben war offen: Luft konnte hinein. Nun der zweite Versuch mit geschlossenem Kolben. Hier wird nichts erhitzt: Eine Lehrkraft lässt zwei Lösungen miteinander reagieren: Calciumchlorid-Lösung und Natriumcarbonat-Lösung. Die zweite steckt in einem kleinen Röhrchen im Kolben. Das Röhrchen ist im Bild nicht gezeichnet. Alle Massen auf dieser Seite sind Beispielwerte."
+          en: "About your guess: at the end the balance shows more than before. The flask was open: air could get in. Now the second experiment with a closed flask. Nothing is heated here. A teacher lets two solutions react: calcium chloride solution and sodium carbonate solution. The second one sits in a small tube inside the flask. The tube is not drawn in the picture. All masses on this page are example values."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: erlenmeyerkolben
+          geraete:
+            - waage
+          sicherheit:
+            - schutzbrille
+            - ghs07
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              ghs07:
+                de: Die Lösungen reizen die Augen
+                en: The solutions irritate the eyes
+            waage:
+              de: Die Waage zeigt {m} g
+              en: The balance shows {m} g
+            dezimal:
+              de: ","
+              en: .
+            stopfen:
+              de: Ein Stopfen verschließt den Kolben
+              en: A stopper closes the flask
+          schritte:
+            - satz:
+                de: Im verschlossenen Kolben ist Calciumchlorid-Lösung, daneben in einem Röhrchen (nicht gezeichnet) Natriumcarbonat-Lösung. Die Waage zeigt 150,0 g.
+                en: The closed flask holds calcium chloride solution and, in a tube (not drawn), sodium carbonate solution. The balance shows 150.0 g.
+              inhalt:
+                fluessig: 0.4
+                farbe: farblos
+              stand:
+                waage: 150
+                stopfen: true
+            - satz:
+                de: Die Lehrkraft kippt den Kolben, sodass sich die Lösungen mischen. Die Flüssigkeit wird trüb.
+                en: The teacher tilts the flask so that the solutions mix. The liquid turns cloudy.
+              inhalt:
+                fluessig: 0.5
+                farbe: farblos
+                trueb: true
+              stand:
+                waage: 150
+                stopfen: true
+            - satz:
+                de: Am Boden liegt ein weißer Feststoff. Die Waage zeigt 150,0 g.
+                en: A white solid lies at the bottom. The balance shows 150.0 g.
+              inhalt:
+                fluessig: 0.5
+                farbe: farblos
+                feststoff: weiss
+              stand:
+                waage: 150
+                stopfen: true
+        nojs:
+          de: "Bild: Ein mit Stopfen verschlossener Kolben mit zwei farblosen Lösungen auf einer Waage. Beim Mischen entsteht ein weißer Feststoff. Die Waage zeigt vorher und nachher 150,0 g."
+          en: "Picture: a flask closed with a stopper, holding two colourless solutions, on a balance. Mixing them forms a white solid. The balance shows 150.0 g before and after."
+      - type: note
+        title:
+          de: Gefahr
+          en: Danger
+        blocks:
+          - type: text
+            text:
+              de: Erhitze nie ein verschlossenes Gefäß. Verschließe auch kein Gefäß, in dem ein Gas entsteht. Der Druck steigt, und es kann platzen. Versuche mit Feuer zeigt nur die Lehrkraft.
+              en: Never heat a closed vessel. Do not close a vessel in which a gas is formed either. The pressure rises and it can burst. Only the teacher shows experiments with fire.
   - type: section
     id: warum
     title:
@@ -15,10 +181,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Wenn Holz verbrennt, bleibt nur wenig Asche übrig. Ist der Rest verschwunden? Oder ist er nur nicht mehr zu sehen? Mit einer Waage kannst du das herausfinden.
-          en: |
-            When wood burns, only a little ash is left. Has the rest vanished? Or can you just no longer see it? With a balance you can find out.
+          de: Im offenen Kolben (einem Glasgefäß) wurde die Stahlwolle schwerer, im geschlossenen Kolben blieb die Masse gleich, obwohl auch dort ein neuer Stoff entstand. Wie passt das zusammen? Beim offenen Versuch kann Gas aus der Luft dazukommen, beim geschlossenen nicht. Das Eisen hat Sauerstoff aus der Luft aufgenommen. Dieser lag vorher nicht auf der Waage.
+          en: In the open flask (a glass vessel) the steel wool got heavier, in the closed flask the mass stayed the same, although a new substance was formed there too. How does that fit? In the open experiment gas from the air can join, in the closed one it cannot. The iron took up oxygen from the air. That oxygen was not on the balance before.
   - type: section
     id: regel
     title:
@@ -30,20 +194,12 @@ blocks:
           de: Massenerhaltung
           en: Conservation of mass
         explanation:
-          de: Bei einer chemischen Reaktion ist die Gesamtmasse der Stoffe nachher genauso groß wie vorher.
-          en: In a chemical reaction the total mass of the substances afterwards is just as large as before.
+          de: Bei einer chemischen Reaktion ist die Masse aller Produkte zusammen so groß wie die Masse aller Ausgangsstoffe zusammen.
+          en: In a chemical reaction the mass of all products together equals the mass of all starting substances together.
       - type: text
         text:
-          de: |
-            Das gilt nur, wenn du alle beteiligten Stoffe mitwiegst. Läuft die Reaktion in einem geschlossenen Gefäß ab, kann kein Gas hinein oder hinaus, und die Waage zeigt vorher und nachher dasselbe an. In einem offenen Gefäß kann die Masse zunehmen (ein Gas aus der Luft wird aufgenommen) oder abnehmen (ein Gas entweicht).
-          en: |
-            This holds only if you weigh all the substances involved. If the reaction takes place in a closed vessel, no gas can get in or out, and the balance shows the same before and after. In an open vessel the mass can increase (a gas from the air is taken up) or decrease (a gas escapes).
-      - type: text
-        text:
-          de: |
-            Die Erklärung steht im Teilchenmodell: Bei einer Reaktion ordnen sich die Atome neu an. Es kommen keine Atome dazu und keine gehen verloren. Jedes Atom behält seine Masse, also bleibt auch die Gesamtmasse gleich.
-          en: |
-            The explanation lies in the particle model: in a reaction the atoms rearrange. No atoms are added and none are lost. Every atom keeps its mass, so the total mass stays the same too.
+          de: "Zähle deshalb **alle** Stoffe, auch die Gase. In einem offenen Gefäß zeigt die Waage mehr an, wenn ein Gas aus der Luft aufgenommen wird, und weniger, wenn ein Gas entweicht. In einem starren, geschlossenen Gefäß zeigt sie dasselbe."
+          en: "So count **all** substances, gases too. In an open vessel the balance shows more if a gas from the air is taken up, and less if a gas escapes. In a rigid closed vessel it shows the same."
   - type: section
     id: beispiel
     title:
@@ -52,119 +208,244 @@ blocks:
     blocks:
       - type: example
         title:
-          de: Der Versuch mit der Waage
-          en: The balance experiment
+          de: Brausetablette im offenen Glas
+          en: Effervescent tablet in an open glass
         blocks:
+          - type: table
+            caption:
+              de: "Stoff · Vorher-Nachher-Tafel: Brausetablette in Wasser, Glas offen"
+              en: "Substance · before-and-after board: effervescent tablet in water, open glass"
+            header:
+              - de: Was
+                en: What
+              - de: Vorher
+                en: Before
+              - de: Nachher
+                en: After
+            rowHeaders: true
+            rows:
+              - - de: Stoffe
+                  en: Sub­stances
+                - de: |-
+                    Tab­lette\
+                    + Wasser
+                  en: |-
+                    tablet\
+                    + water
+                - de: |-
+                    Lösung\
+                    + Kohlen­stoff­di­oxid
+                  en: |-
+                    solution\
+                    + carbon di­oxide
+              - - de: Gewogen
+                  en: Weighed
+                - de: alles
+                  en: all
+                - de: Gas entweicht
+                  en: gas leaves
+              - - de: Waage
+                  en: Balance
+                - de: 152,0 g
+                  en: 152.0 g
+                - de: 151,2 g
+                  en: 151.2 g
           - type: text
             text:
-              de: |
-                1. Du stellst eine Flasche mit Wasser und einer Brausetablette auf die Waage, verschlossen mit einem Luftballon. Die Waage zeigt eine Zahl.
-                2. Du lässt die Tablette ins Wasser fallen. Sie löst sich unter Sprudeln auf, ein Gas entsteht und bläht den Ballon auf. Das ist eine Reaktion.
-                3. Die Waage zeigt dieselbe Zahl wie vorher. Das Gas ist im Ballon geblieben und wird mitgewogen.
-                4. Öffnest du die Flasche, entweicht das Gas, und die Waage zeigt weniger an. Die Masse ist nicht verschwunden, das Gas ist nur nicht mehr auf der Waage.
-              en: |
-                1. You put a bottle with water and an effervescent tablet on the balance, closed with a balloon. The balance shows a number.
-                2. You let the tablet fall into the water. It dissolves with fizzing; a gas forms and inflates the balloon. That is a reaction.
-                3. The balance shows the same number as before. The gas stayed in the balloon and is weighed too.
-                4. If you open the bottle, the gas escapes and the balance shows less. The mass has not vanished; the gas is just no longer on the balance.
+              de: Die 0,8 g sind nicht verschwunden. Mit Lösung ist hier das Wasser samt den darin gelösten Stoffen gemeint. Sie sind als Gas aus dem Glas in die Luft entwichen. Die Lösung und das Gas haben zusammen so viel Masse wie Tablette und Wasser vorher.
+              en: The 0.8 g have not vanished. Solution here means the water together with the substances dissolved in it. They left the glass as gas into the air. The solution and the gas together have as much mass as the tablet and the water before.
   - type: section
     id: uebung
     title:
       de: Übung
       en: Practice
     blocks:
+      - type: figure
+        image: images/ghs07.svg
+        alt:
+          de: "Gefahrenzeichen: rot umrandete Raute mit Ausrufezeichen."
+          en: "Hazard sign: red-bordered diamond with an exclamation mark."
+        caption:
+          de: "Stoff · Silbernitrat-Lösung (0,1 mol/L) reizt Haut und Augen und schadet Wasserlebewesen. Alle Reste kommen in einen Sammelbehälter, nicht in den Ausguss."
+          en: "Substance · Silver nitrate solution (0.1 mol/L) irritates skin and eyes and harms water life. All residues go into a collection container, not down the sink."
+        source: { de: Wikimedia Commons (GHS07), en: Wikimedia Commons (GHS07) }
+        licence: public domain
       - type: single-choice
-        id: waage-geschlossen
+        id: waage-niederschlag
         text:
-          de: In einem fest verschlossenen Gefäß läuft eine Reaktion ab, bei der ein Gas entsteht. Was zeigt die Waage vorher und nachher?
-          en: A reaction that forms a gas takes place in a tightly closed vessel. What does the balance show before and after?
+          de: "Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung (0,1 mol/L) und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)"
+          en: "A teacher puts an open glass of silver nitrate solution (0.1 mol/L) and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)"
         options:
           - text:
-              de: Dieselbe Masse.
-              en: The same mass.
+              de: Mehr als vorher, weil ein Feststoff entstanden ist.
+              en: More than before, because a solid has formed.
+            correct: false
+            info:
+              de: Der Feststoff ist aus Stoffen entstanden, die schon auf der Waage lagen. Es kam nichts von außen dazu.
+              en: The solid formed from substances that were already on the balance. Nothing came from outside.
+          - text:
+              de: Es lässt sich nicht sagen, weil die Gläser offen sind.
+              en: It cannot be said, because the glasses are open.
+            correct: false
+            info:
+              de: Ein offenes Glas ändert die Anzeige, wenn ein Stoff hinein- oder hinausgeht. Prüfe, ob das hier passiert.
+              en: An open glass changes the reading if a substance gets in or out. Check whether that happens here.
+          - text:
+              de: Dieselbe Masse wie vorher.
+              en: The same mass as before.
             correct: true
             info:
-              de: Das Gas kann nicht entweichen. Alle Stoffe bleiben auf der Waage.
-              en: The gas cannot escape. All substances stay on the balance.
+              de: Kein Gas entweicht und keines wird aufgenommen. Alle Stoffe liegen noch auf der Waage.
+              en: No gas escapes and none is taken up. All substances are still on the balance.
           - text:
-              de: Nachher weniger Masse, weil Gas leichter ist als ein Feststoff.
-              en: Less mass afterwards, because gas is lighter than a solid.
+              de: Weniger als vorher, weil sich zwei Lösungen verbraucht haben.
+              en: Less than before, because two solutions have been used up.
             correct: false
             info:
-              de: Auch ein Gas hat Masse. Solange es im Gefäß bleibt, wird es mitgewogen.
-              en: A gas has mass too. As long as it stays in the vessel, it is weighed.
-          - text:
-              de: Nachher mehr Masse, weil ein neuer Stoff entstanden ist.
-              en: More mass afterwards, because a new substance was formed.
-            correct: false
-            info:
-              de: Ein neuer Stoff bedeutet nicht mehr Masse. Aus den alten Stoffen wird nur Neues zusammengesetzt.
-              en: A new substance does not mean more mass. The old substances are only put together anew.
+              de: Verbraucht heißt nicht verschwunden. Frage, wo die Stoffe jetzt sind.
+              en: Used up does not mean gone. Ask where the substances are now.
         explanation:
-          de: Im geschlossenen Gefäß bleibt die Gesamtmasse gleich.
-          en: In a closed vessel the total mass stays the same.
-        links: &a1
+          de: Kein Stoff kommt hinein oder hinaus, deshalb bleibt die Gesamtmasse gleich, auch in offenen Gläsern.
+          en: No substance gets in or out, so the total mass stays the same, even in open glasses.
+        links:
+          - title:
+              de: Silberchlorid (Wikipedia)
+              en: Silver chloride (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Silberchlorid
+      - type: single-choice
+        id: kerze-waage
+        text:
+          de: Eine Kerze brennt auf der Waage. Die Anzeige wird kleiner. Wie passt das zur Massenerhaltung?
+          en: A candle burns on the balance. The reading gets smaller. How does this fit conservation of mass?
+        options:
+          - text:
+              de: Beim Verbrennen wird ein Teil des Wachses vernichtet.
+              en: Part of the wax is destroyed by burning.
+            correct: false
+            info:
+              de: Stoff wird nicht vernichtet. Frage, wohin die Produkte gehen.
+              en: Matter is not destroyed. Ask where the products go.
+          - text:
+              de: Die neuen Stoffe sind Gase und entweichen in die Luft.
+              en: The new substances are gases and escape into the air.
+            correct: true
+            info:
+              de: Kohlenstoffdioxid und Wasserdampf verlassen die Waage.
+              en: Carbon dioxide and water vapour leave the balance.
+          - text:
+              de: Die Flamme nimmt Sauerstoff auf, deshalb wird die Kerze leichter.
+              en: The flame takes up oxygen, so the candle gets lighter.
+            correct: false
+            info:
+              de: Der Sauerstoff lag nie auf der Waage. Er erklärt keine kleinere Anzeige.
+              en: The oxygen was never on the balance. It does not explain a smaller reading.
+        explanation:
+          de: Beim Verbrennen von Wachs entstehen Gase. Sie ziehen weg und werden nicht mitgewogen, anders als bei der Stahlwolle, deren neuer Stoff fest auf der Waage liegt.
+          en: Burning wax forms gases. They drift away and are not weighed, unlike steel wool, whose new substance stays on the balance as a solid.
+        links:
+          - title:
+              de: Kerze (Wikipedia)
+              en: Candle (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Kerze
+      - type: true-false
+        id: masse-aus-nichts
+        hint:
+          de: "Woraus besteht die Umgebung der Stahlwolle im offenen Kolben?"
+          en: "What surrounds the steel wool in the open flask?"
+        text:
+          de: Die Waage zeigt nach dem Verbrennen von Stahlwolle mehr an. Also ist bei der Reaktion neue Masse aus dem Nichts entstanden.
+          en: After burning steel wool the balance shows more. So new mass was created out of nothing in the reaction.
+        answer: false
+        explanation:
+          de: Das Mehr an Masse ist der Sauerstoff aus der Luft. Er ist jetzt Teil des neuen Stoffs.
+          en: The extra mass is the oxygen from the air. It is now part of the new substance.
+        links:
           - title:
               de: Massenerhaltungssatz (Wikipedia)
               en: Law of conservation of mass (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Massenerhaltungssatz
-      - type: single-choice
-        id: stahlwolle-offen
-        text:
-          de: Stahlwolle verbrennt in offener Luft auf einer Waage. Nachher zeigt die Waage mehr an. Warum?
-          en: Steel wool burns in open air on a balance. Afterwards the balance shows more. Why?
-        options:
-          - text:
-              de: Das Eisen hat Sauerstoff aus der Luft aufgenommen.
-              en: The iron has taken up oxygen from the air.
-            correct: true
-            info:
-              de: Der Sauerstoff steckt jetzt im neuen Stoff und wird mitgewogen. Die Luft lag vorher nicht auf der Waage.
-              en: The oxygen is now in the new substance and is weighed. The air was not on the balance before.
-          - text:
-              de: Aus dem Nichts sind neue Atome entstanden.
-              en: New atoms have appeared out of nothing.
-            correct: false
-            info:
-              de: Atome entstehen bei einer Reaktion nicht neu. Das widerspräche der Massenerhaltung.
-              en: Atoms are not newly created in a reaction. That would contradict conservation of mass.
-          - text:
-              de: Die Wärme hat eine große Masse.
-              en: The heat has a large mass.
-            correct: false
-            info:
-              de: Wärme macht die Masse nicht messbar größer. Die Zunahme kommt vom Sauerstoff.
-              en: Heat does not measurably raise the mass. The increase comes from the oxygen.
-        explanation:
-          de: Die Gesamtmasse bleibt gleich, wenn du den Sauerstoff aus der Luft mitzählst. Auf der Waage lag nur das Eisen.
-          en: The total mass stays the same when you count the oxygen from the air. Only the iron was on the balance.
-        links: *a1
       - type: number
-        id: masse-magnesium
+        id: magnesium-sauerstoff
+        hint:
+          de: "Was weißt du über die Masse vorher und nachher? Ein Teil des Produkts war schon da."
+          en: "What do you know about the mass before and after? Part of the product was there before."
         text:
-          de: 3 g Magnesium verbrennen mit 2 g Sauerstoff vollständig zu Magnesiumoxid. Wie viel Gramm Magnesiumoxid entstehen?
-          en: 3 g of magnesium burn completely with 2 g of oxygen to magnesium oxide. How many grams of magnesium oxide are formed?
-        answer: 5
+          de: 3 g Magnesium verbrennen vollständig. Dabei entstehen 5 g Magnesiumoxid. Wie viel Gramm Sauerstoff hat das Magnesium aus der Luft aufgenommen?
+          en: 3 g of magnesium burn completely and form 5 g of magnesium oxide. How many grams of oxygen did the magnesium take from the air?
+        answer: 2
         tolerance: 0
         unit:
           de: g
           en: g
         mistakes:
-          - answer: 3
+          - answer: 8
             message:
-              de: Das ist nur die Masse des Magnesiums. Der Sauerstoff steckt im Magnesiumoxid mit drin.
-              en: That is only the mass of the magnesium. The oxygen is part of the magnesium oxide.
+              de: Du hast addiert. Das Magnesiumoxid ist schon die Summe aus beiden Ausgangsstoffen.
+              en: You added. The magnesium oxide already is the sum of both starting substances.
+          - answer: 5
+            message:
+              de: Das ist das ganze Produkt. Ein Teil davon war vorher Magnesium.
+              en: That is the whole product. Part of it was magnesium before.
         explanation:
-          de: Die Gesamtmasse bleibt gleich. Vorher 3 g + 2 g = 5 g, also entstehen 5 g Magnesiumoxid.
-          en: The total mass stays the same. Before, 3 g + 2 g = 5 g, so 5 g of magnesium oxide are formed.
-        links: *a1
-      - type: true-false
-        id: atome-entstehen
+          de: "Magnesium und Sauerstoff zusammen haben so viel Masse wie das Magnesiumoxid: 3 g + 2 g = 5 g."
+          en: "Magnesium and oxygen together have as much mass as the magnesium oxide: 3 g + 2 g = 5 g."
+        links:
+          - title:
+              de: Magnesiumoxid (Wikipedia)
+              en: Magnesium oxide (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Magnesiumoxid
+      - type: number
+        id: gas-entweicht
+        hint:
+          de: "Vergleiche die beiden Anzeigen. Was hat das Glas verlassen?"
+          en: "Compare the two readings. What has left the glass?"
         text:
-          de: Bei einer chemischen Reaktion entstehen neue Atome.
-          en: In a chemical reaction new atoms are created.
-        answer: false
+          de: Eine Tablette und ein offenes Glas mit Wasser wiegen zusammen 203,5 g. Nach dem Sprudeln zeigt die Waage 202,9 g. Wie viel Gramm Gas sind entwichen?
+          en: A tablet and an open glass of water together weigh 203.5 g. After the fizzing the balance shows 202.9 g. How many grams of gas escaped?
+        answer: 0.6
+        tolerance: 0.01
+        unit:
+          de: g
+          en: g
+        mistakes:
+          - answer: 0
+            message:
+              de: Die Massenerhaltung gilt für alle Stoffe zusammen. Auf der Waage liegen nach dem Sprudeln nicht mehr alle.
+              en: Conservation of mass holds for all substances together. After the fizzing not all of them are on the balance.
         explanation:
-          de: Die Atome bleiben erhalten. Sie sind nach der Reaktion nur anders angeordnet. Darum entstehen neue Stoffe, aber keine neuen Atome.
-          en: The atoms are kept. After the reaction they are just arranged differently. That is why new substances are formed, but no new atoms.
-        links: *a1
+          de: "Der Unterschied ist die Masse des Gases, das die Waage verlassen hat: 203,5 g − 202,9 g = 0,6 g."
+          en: "The difference is the mass of the gas that left the balance: 203.5 g − 202.9 g = 0.6 g."
+        links:
+          - title:
+              de: Brausetablette (Wikipedia)
+              en: Effervescent tablet (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Brausetablette
+      - type: number
+        id: waage-beide-gase
+        hint:
+          de: Rechne nacheinander. Was kommt auf die Waage dazu, was verlässt sie?
+          en: Work step by step. What is added to the balance, what leaves it?
+        text:
+          de: In einem offenen Gefäß auf der Waage läuft eine Reaktion ab. Das Gefäß mit allem darin wiegt vorher 80,0 g. Dabei nehmen die Stoffe 1,2 g Sauerstoff aus der Luft auf, und 0,5 g eines anderen Gases entweichen. Was zeigt die Waage danach?
+          en: A reaction runs in an open vessel on a balance. The vessel with everything in it weighs 80.0 g before. The substances take up 1.2 g of oxygen from the air, and 0.5 g of another gas escape. What does the balance show afterwards?
+        answer: 80.7
+        tolerance: 0.01
+        unit:
+          de: g
+          en: g
+        mistakes:
+          - answer: 81.7
+            message:
+              de: Du hast beide Gase addiert. Ein Gas, das entweicht, liegt nicht mehr auf der Waage.
+              en: You added both gases. A gas that escapes is no longer on the balance.
+          - answer: 79.3
+            message:
+              de: Prüfe jede Richtung einzeln. Was aufgenommen wird, kommt auf die Waage dazu.
+              en: Check each direction separately. What is taken up is added to the balance.
+        explanation:
+          de: "Der Sauerstoff kommt dazu, das andere Gas geht weg: 80,0 g + 1,2 g − 0,5 g = 80,7 g. Zählst du alle Stoffe mit, bleibt die Gesamtmasse gleich."
+          en: "The oxygen is added, the other gas leaves: 80.0 g + 1.2 g − 0.5 g = 80.7 g. If you count all substances, the total mass stays the same."
+      - type: text
+        text:
+          de: Masse geprüft, Eintrag fertig. Wie man Reaktionen auch mit Formeln schreibt, zeigt die Seite [Reaktionsgleichungen](/reaktionen/reaktionsgleichungen/).
+          en: Mass checked, entry done. The page [reaction equations](/reaktionen/reaktionsgleichungen/) shows how to write reactions with formulas.

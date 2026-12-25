@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+# Sources: Wikipedia "Chemisches Element", "Chemische Verbindung" (opened 2026-12-23).
+title:
+  de: Elemente und Verbindungen – kurz wiederholt
+  en: Elements and compounds – a short recap
+description:
+  de: "Element oder Verbindung? Beides sind Reinstoffe, aber nur eine Verbindung kann man chemisch zerlegen."
+  en: "Element or compound? Both are pure substances, but only a compound can be split chemically."
+recap: chemie/elemente-und-verbindungen
+recapTitles:
+  chemie/elemente-und-verbindungen: { de: "Elemente und Verbindungen", en: "Elements and compounds" }
+blocks:
+  - type: text
+    text:
+      de: "Kannst du das schon? Ich kann Elemente und Verbindungen als Reinstoffe unterscheiden."
+      en: "Can you do this already? I can tell elements and compounds apart as pure substances."
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: definition
+        term:
+          de: Element
+          en: Element
+        explanation:
+          de: Ein Element ist ein Reinstoff, den man durch chemische Reaktionen nicht in andere Stoffe zerlegen kann. Beispiele sind Kupfer, Schwefel und Sauerstoff.
+          en: An element is a pure substance that cannot be split into other substances by chemical reactions. Examples are copper, sulfur and oxygen.
+      - type: text
+        text:
+          de: |
+            Ein **Reinstoff** ist ein einziger Stoff, kein Gemisch. Eine **Verbindung** ist auch ein Reinstoff, aber in ihr sind mehrere Elemente fest miteinander verbunden. Deshalb hat sie eigene Eigenschaften, und man kann sie durch eine chemische Reaktion zerlegen.
+          en: |
+            A **pure substance** is one single substance, not a mixture. A **compound** is a pure substance too, but in it several elements are firmly joined. That is why it has properties of its own, and a chemical reaction can split it.
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Wasser und seine Elemente
+          en: Water and its elements
+        blocks:
+          - type: table
+            caption:
+              de: "Stoff · Element oder Verbindung?"
+              en: "Substance · element or compound?"
+            header:
+              - { de: Stoff, en: Substance }
+              - { de: Art, en: Kind }
+              - { de: Zer­legbar?, en: Can be split? }
+            rowHeaders: true
+            rows:
+              - - { de: Wasser­stoff, en: hydrogen }
+                - { de: Element, en: element }
+                - { de: "nein", en: "no" }
+              - - { de: Sauer­stoff, en: oxygen }
+                - { de: Element, en: element }
+                - { de: "nein", en: "no" }
+              - - { de: Wasser, en: water }
+                - { de: Ver­bindung, en: compound }
+                - { de: "ja", en: "yes" }
+      - type: self-test
+        question:
+          de: "Ein Reinstoff lässt sich durch eine Reaktion in zwei Stoffe zerlegen. Was war er?"
+          en: "A pure substance can be split into two substances by a reaction. What was it?"
+        options:
+          - text:
+              de: "Eine Verbindung"
+              en: "A compound"
+            correct: true
+            info:
+              de: "Nur Verbindungen lassen sich so zerlegen."
+              en: "Only compounds can be split like this."
+          - text:
+              de: "Ein Element"
+              en: "An element"
+            correct: false
+            info:
+              de: "Ein Element lässt sich nicht zerlegen."
+              en: "An element cannot be split."
+          - text:
+              de: "Ein Gemisch"
+              en: "A mixture"
+            correct: false
+            info:
+              de: "Die Frage nennt einen Reinstoff."
+              en: "The question names a pure substance."
